@@ -55,11 +55,15 @@ async def stream_llm_completion(prompt: str):
 - Highlight that TLS handshake elimination directly improves Time-to-First-Token (TTFT) SLAs in client applications.
 - Discuss socket exhaustion risks (FIN_WAIT_2 / TIME_WAIT states) when connection pools are improperly configured.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is synchronous vs asynchronous tool execution in AI agents?]] (`#134`): [What is synchronous vs asynchronous tool execution in AI agents?](../ai-agents-and-mcp/what-is-synchronous-vs-asynchronous-tool-execution-in-ai-agents.md)
 - [[How does MCP handle streaming updates and progress reporting from long-running tools?]] (`#138`): [How does MCP handle streaming updates and progress reporting from long-running tools?](../ai-agents-and-mcp/how-does-mcp-handle-streaming-updates-and-progress-reporting-from-long-running-tools.md)
 - [[What is SLA/SLO monitoring for Time-to-First-Token (TTFT) and throughput (Tokens/sec)?]] (`#163`): [What is SLA/SLO monitoring for Time-to-First-Token (TTFT) and throughput (Tokens/sec)?](../llmops-and-production-ai/what-is-sla-slo-monitoring-for-time-to-first-token-ttft-and-throughput-tokens-sec.md)
+
+<!-- RELATED:END -->
 
 ---
 

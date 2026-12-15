@@ -61,6 +61,16 @@ def stream_llm_response():
 - Compare SSE vs WebSockets: SSE is lightweight, operates over standard HTTP/1.1 or HTTP/2, and is unidirectional (server-to-client), making it ideal for LLM streaming.
 - Mention client UI handling: handling chunk buffering, SSE reconnects, and auto-scrolling terminal/chat UIs.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How does MCP handle streaming updates and progress reporting from long-running tools?]] (`#138`): [How does MCP handle streaming updates and progress reporting from long-running tools?](../ai-agents-and-mcp/how-does-mcp-handle-streaming-updates-and-progress-reporting-from-long-running-tools.md)
+- [[What is connection pooling and keep-alive strategy for high-throughput LLM streaming APIs?]] (`#154`): [What is connection pooling and keep-alive strategy for high-throughput LLM streaming APIs?](../ai-system-design/what-is-connection-pooling-and-keep-alive-strategy-for-high-throughput-llm-streaming-apis.md)
+- [[How do you optimize Time to First Token (TTFT) vs Time Per Output Token (TPOT)?]] (`#7`): [How do you optimize Time to First Token (TTFT) vs Time Per Output Token (TPOT)?](../ai-system-design/how-do-you-optimize-time-to-first-token-ttft-vs-time-per-output-token-tpot.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI System Design](./README.md) · [All topics](../README.md)

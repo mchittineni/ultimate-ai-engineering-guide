@@ -57,6 +57,16 @@ print(f"Max single-stream decoding speed: {tok_per_sec:.1f} tokens/sec")
 - Explain how increasing batch size (continuous batching) or model quantization (INT4) improves arithmetic intensity and decoding throughput.
 - Connect memory bandwidth constraints to speculative decoding.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is KV Cache and how does it speed up inference?]] (`#1`): [What is KV Cache and how does it speed up inference?](../llm-fundamentals/what-is-kv-cache-and-how-does-it-speed-up-inference.md)
+- [[What is quantization and how do INT8 and INT4 reduce LLM footprint?]] (`#28`): [What is quantization and how do INT8 and INT4 reduce LLM footprint?](../fine-tuning-and-adaptation/what-is-quantization-and-how-do-int8-and-int4-reduce-llm-footprint.md)
+- [[How does FlashAttention optimize memory and speed via tiling?]] (`#55`): [How does FlashAttention optimize memory and speed via tiling?](../llm-fundamentals/how-does-flashattention-optimize-memory-and-speed-via-tiling.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI System Design](./README.md) · [All topics](../README.md)

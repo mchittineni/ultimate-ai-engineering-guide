@@ -63,10 +63,15 @@ class PagedKVCacheManager:
 - Highlight that PagedAttention allows serving $2-4\times$ larger batch sizes on the same GPU hardware compared to traditional engines.
 - Connect PagedAttention to prefix caching and parallel beam search efficiency.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
+- [[What is linear attention and how does it attempt to solve quadratic complexity?]] (`#107`): [What is linear attention and how does it attempt to solve quadratic complexity?](../llm-fundamentals/what-is-linear-attention-and-how-does-it-attempt-to-solve-quadratic-complexity.md)
 - [[What is prefix caching (prompt caching) and how does it eliminate redundant KV computation?]] (`#152`): [What is prefix caching (prompt caching) and how does it eliminate redundant KV computation?](../ai-system-design/what-is-prefix-caching-prompt-caching-and-how-does-it-eliminate-redundant-kv-computation.md)
 - [[How does Chunked Prefill prevent decoding latency spikes during concurrent batch processing?]] (`#156`): [How does Chunked Prefill prevent decoding latency spikes during concurrent batch processing?](../ai-system-design/how-does-chunked-prefill-prevent-decoding-latency-spikes-during-concurrent-batch-processing.md)
+
+<!-- RELATED:END -->
 
 ---
 

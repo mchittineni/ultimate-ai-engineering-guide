@@ -79,6 +79,16 @@ if len(token_timestamps) > 1:
 - Always explain why prefill is compute-bound: all $N$ prompt tokens go through in one pass, so each weight load from HBM is amortized across $N$ tokens ($O(N)$ FLOPs in the linear layers, $O(N^2)$ in attention) — high arithmetic intensity, tensor cores saturated. Decoding is memory-bandwidth bound because each sequential step reloads the full weight set to produce a single token.
 - Mention Chunked Prefills (Sarathi/vLLM) as the solution to prevent long prompt prefills from starving ongoing decode streams (eliminating tail latency spikes).
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is SLA/SLO monitoring for Time-to-First-Token (TTFT) and throughput (Tokens/sec)?]] (`#163`): [What is SLA/SLO monitoring for Time-to-First-Token (TTFT) and throughput (Tokens/sec)?](../llmops-and-production-ai/what-is-sla-slo-monitoring-for-time-to-first-token-ttft-and-throughput-tokens-sec.md)
+- [[What is the difference between prefill phase and decoding phase?]] (`#77`): [What is the difference between prefill phase and decoding phase?](../ai-system-design/what-is-the-difference-between-prefill-phase-and-decoding-phase.md)
+- [[What is Server-Sent Events (SSE) streaming for LLM responses?]] (`#31`): [What is Server-Sent Events (SSE) streaming for LLM responses?](../ai-system-design/what-is-server-sent-events-sse-streaming-for-llm-responses.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI System Design](./README.md) · [All topics](../README.md)
