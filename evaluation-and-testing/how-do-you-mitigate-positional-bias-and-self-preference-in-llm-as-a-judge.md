@@ -58,6 +58,16 @@ def evaluate_pairwise_unbiased(llm_judge_fn, prompt: str, resp_a: str, resp_b: s
 - Highlight Cohen's Kappa ($\kappa$) or Spearman rank correlation to measure inter-annotator agreement between LLM judges and human annotators.
 - Explain how calibration datasets (ground-truth human preferences) establish baseline judge reliability.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is LLM-as-a-Judge and how is it used for automated evaluations?]] (`#39`): [What is LLM-as-a-Judge and how is it used for automated evaluations?](../evaluation-and-testing/what-is-llm-as-a-judge-and-how-is-it-used-for-automated-evaluations.md)
+- [[How to mitigate Verbosity Bias and Position Bias in LLM-as-a-Judge evaluations?]] (`#177`): [How to mitigate Verbosity Bias and Position Bias in LLM-as-a-Judge evaluations?](../evaluation-and-testing/how-to-mitigate-verbosity-bias-and-position-bias-in-llm-as-a-judge-evaluations.md)
+- [[How do you design few-shot examples to prevent label bias?]] (`#59`): [How do you design few-shot examples to prevent label bias?](../prompt-engineering/how-do-you-design-few-shot-examples-to-prevent-label-bias.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Evaluation and Testing](./README.md) · [All topics](../README.md)

@@ -67,11 +67,15 @@ print("Metrics:", calculate_em_and_f1("San Francisco, CA", "San Francisco, Calif
 - Emphasize text normalization (lowercasing, removing punctuation, stripping extra whitespace) prior to calculating EM and F1 scores.
 - Discuss when EM is required (e.g. SQL query output or API key extraction) vs F1 (free-text summary extraction).
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is BLEU and ROUGE scoring and why are they inadequate for modern LLM evaluation?]] (`#172`): [What is BLEU and ROUGE scoring and why are they inadequate for modern LLM evaluation?](../evaluation-and-testing/what-is-bleu-and-rouge-scoring-and-why-are-they-inadequate-for-modern-llm-evaluation.md)
 - [[What is assertion testing in LLM unit tests?]] (`#173`): [What is assertion testing in LLM unit tests?](../evaluation-and-testing/what-is-assertion-testing-in-llm-unit-tests.md)
 - [[How to build an automated RAG evaluation harness measuring Context Precision and Recall?]] (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
+
+<!-- RELATED:END -->
 
 ---
 

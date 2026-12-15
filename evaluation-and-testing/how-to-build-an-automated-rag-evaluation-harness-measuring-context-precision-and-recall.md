@@ -60,11 +60,15 @@ dataset = Dataset.from_dict(eval_data)
 - Walk through the Ragas evaluation trilemma.
 - Explain how Context Recall guides retriever chunking/hybrid search parameters while Faithfulness guides system prompt guardrails.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is single-representation vs multi-representation document retrieval?]] (`#124`): [What is single-representation vs multi-representation document retrieval?](../rag-and-vector-databases/what-is-single-representation-vs-multi-representation-document-retrieval.md)
 - [[How does Parent-Document Retrieval link fine-grained vector chunks back to full parent context?]] (`#126`): [How does Parent-Document Retrieval link fine-grained vector chunks back to full parent context?](../rag-and-vector-databases/how-does-parent-document-retrieval-link-fine-grained-vector-chunks-back-to-full-parent-context.md)
 - [[How to measure model hallucination rate using NLI (Natural Language Inference) entailment models?]] (`#176`): [How to measure model hallucination rate using NLI (Natural Language Inference) entailment models?](../evaluation-and-testing/how-to-measure-model-hallucination-rate-using-nli-natural-language-inference-entailment-models.md)
+
+<!-- RELATED:END -->
 
 ---
 

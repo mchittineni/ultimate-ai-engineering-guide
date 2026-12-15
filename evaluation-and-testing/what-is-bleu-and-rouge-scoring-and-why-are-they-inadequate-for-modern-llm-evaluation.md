@@ -49,11 +49,15 @@ print("Modern LLM evaluation uses Model-based Evals (LLM-as-a-Judge) instead.")
 - Contrast n-gram overlap metrics (BLEU/ROUGE) with model-based semantic evaluations (BERTScore, Ragas, LLM-as-a-Judge).
 - Explain why BLEU/ROUGE remain useful only for ultra-fast, low-cost baseline smoke tests.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is exact match (EM) vs F1 score in extraction and classification evals?]] (`#171`): [What is exact match (EM) vs F1 score in extraction and classification evals?](../evaluation-and-testing/what-is-exact-match-em-vs-f1-score-in-extraction-and-classification-evals.md)
 - [[How to measure model hallucination rate using NLI (Natural Language Inference) entailment models?]] (`#176`): [How to measure model hallucination rate using NLI (Natural Language Inference) entailment models?](../evaluation-and-testing/how-to-measure-model-hallucination-rate-using-nli-natural-language-inference-entailment-models.md)
 - [[How to build an automated RAG evaluation harness measuring Context Precision and Recall?]] (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
+
+<!-- RELATED:END -->
 
 ---
 

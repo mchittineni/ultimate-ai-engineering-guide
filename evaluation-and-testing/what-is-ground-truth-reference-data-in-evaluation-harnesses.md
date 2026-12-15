@@ -54,6 +54,16 @@ JSON structure for an evaluation dataset item:
 - Discuss dataset version control: storing golden eval datasets in Git alongside code.
 - Highlight the risk of golden dataset stale drift when business policies change.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is synthetic evaluation dataset generation and when should you use it?]] (`#174`): [What is synthetic evaluation dataset generation and when should you use it?](../evaluation-and-testing/what-is-synthetic-evaluation-dataset-generation-and-when-should-you-use-it.md)
+- [[What is exact match (EM) vs F1 score in extraction and classification evals?]] (`#171`): [What is exact match (EM) vs F1 score in extraction and classification evals?](../evaluation-and-testing/what-is-exact-match-em-vs-f1-score-in-extraction-and-classification-evals.md)
+- [[How does Active Prompting dynamically select the best exemplars for few-shot learning?]] (`#117`): [How does Active Prompting dynamically select the best exemplars for few-shot learning?](../prompt-engineering/how-does-active-prompting-dynamically-select-the-best-exemplars-for-few-shot-learning.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Evaluation and Testing](./README.md) · [All topics](../README.md)
