@@ -75,6 +75,16 @@ rails:
 - Know all five rail types and where each fires. "Input and output rails" is the incomplete answer — retrieval and execution rails are where RAG-borne injection and tool abuse get caught.
 - For flow mechanics (actions, variable binding, and the limits of Colang's determinism), see [How do NeMo Guardrails use Colang state flows to strictly control conversation trajectories?](./how-do-nemo-guardrails-use-colang-state-flows-to-strictly-control-conversation-trajectories.md) (`#189`).
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How do NeMo Guardrails use Colang state flows to strictly control conversation trajectories?]] (`#189`): [How do NeMo Guardrails use Colang state flows to strictly control conversation trajectories?](../ai-safety-and-governance/how-do-nemo-guardrails-use-colang-state-flows-to-strictly-control-conversation-trajectories.md)
+- [[What is an agent state machine and how does state persist across multi-step execution?]] (`#132`): [What is an agent state machine and how does state persist across multi-step execution?](../ai-agents-and-mcp/what-is-an-agent-state-machine-and-how-does-state-persist-across-multi-step-execution.md)
+- [[How do input and output guardrails prevent jailbreaks and data leaks?]] (`#10`): [How do input and output guardrails prevent jailbreaks and data leaks?](../ai-safety-and-governance/how-do-input-and-output-guardrails-prevent-jailbreaks-and-data-leaks.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI Safety and Governance](./README.md) · [All topics](../README.md)

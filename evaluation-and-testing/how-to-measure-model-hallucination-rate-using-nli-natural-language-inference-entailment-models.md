@@ -65,10 +65,15 @@ print(f"Contradiction Probability: {probs[0][0].item():.4f}") # High contradicti
 - Highlight that NLI models provide fast, objective, reproducible hallucination scores without prompt engineering variability.
 - Explain claim-level decomposition: splitting long LLM responses into atomic sentence claims before running NLI checks.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
+- [[How does Differential Attention work to suppress noise and improve long-context focus?]] (`#110`): [How does Differential Attention work to suppress noise and improve long-context focus?](../llm-fundamentals/how-does-differential-attention-work-to-suppress-noise-and-improve-long-context-focus.md)
 - [[How does Self-RAG train models to dynamically decide when to retrieve, evaluate, and critique documents?]] (`#130`): [How does Self-RAG train models to dynamically decide when to retrieve, evaluate, and critique documents?](../rag-and-vector-databases/how-does-self-rag-train-models-to-dynamically-decide-when-to-retrieve-evaluate-and-critique-documents.md)
 - [[How to build an automated RAG evaluation harness measuring Context Precision and Recall?]] (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
+
+<!-- RELATED:END -->
 
 ---
 

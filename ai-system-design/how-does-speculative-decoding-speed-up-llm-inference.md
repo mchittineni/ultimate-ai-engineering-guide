@@ -64,6 +64,16 @@ def speculative_decoding_step(draft_model, target_model, context, K=4):
 - Emphasize that speculative decoding produces **mathematically identical** output sampling distributions as calling the target LLM alone.
 - Note alternative draft generation methods: Medusa heads (adding multi-head draft predictions on top of the target model itself without needing a separate draft model).
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is the difference between greedy decoding and beam search?]] (`#52`): [What is the difference between greedy decoding and beam search?](../llm-fundamentals/what-is-the-difference-between-greedy-decoding-and-beam-search.md)
+- [[How does Medusa multi-head decoding accelerate inference without a separate draft model?]] (`#158`): [How does Medusa multi-head decoding accelerate inference without a separate draft model?](../ai-system-design/how-does-medusa-multi-head-decoding-accelerate-inference-without-a-separate-draft-model.md)
+- [[How does Skeleton-of-Thought (SoT) speed up generation via parallel decoding?]] (`#60`): [How does Skeleton-of-Thought (SoT) speed up generation via parallel decoding?](../prompt-engineering/how-does-skeleton-of-thought-sot-speed-up-generation-via-parallel-decoding.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI System Design](./README.md) · [All topics](../README.md)

@@ -61,6 +61,16 @@ print("Parsed ReAct Step:", parse_react_step(sample_llm_step))
 - Highlight how ReAct enables error recovery: if an Action returns an error Observation, the next Thought can analyze the error and attempt a different tool call.
 - Contrast ReAct loops with zero-shot function calling.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How does ReAct (Reasoning and Acting) prompting work?]] (`#3`): [How does ReAct (Reasoning and Acting) prompting work?](../prompt-engineering/how-does-react-reasoning-and-acting-prompting-work.md)
+- [[How does Chain-of-Thought (CoT) prompting improve LLM reasoning?]] (`#16`): [How does Chain-of-Thought (CoT) prompting improve LLM reasoning?](../prompt-engineering/how-does-chain-of-thought-cot-prompting-improve-llm-reasoning.md)
+- [[How do you prevent infinite agentic loops and runaway execution?]] (`#70`): [How do you prevent infinite agentic loops and runaway execution?](../ai-agents-and-mcp/how-do-you-prevent-infinite-agentic-loops-and-runaway-execution.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI Agents and MCP](./README.md) · [All topics](../README.md)

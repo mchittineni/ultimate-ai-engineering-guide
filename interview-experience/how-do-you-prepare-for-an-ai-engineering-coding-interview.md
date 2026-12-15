@@ -61,6 +61,16 @@ print(f"Generated {len(chunks)} overlapping chunks.")
 - Avoid importing heavy abstractions like LangChain during live coding interviews; write raw API/Python implementations to demonstrate deep foundational understanding.
 - Always handle edge cases: empty strings, token limits, and API timeout exceptions.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How to prepare for an AI Engineer coding interview (raw SDK vs frameworks)?]] (`#191`): [How to prepare for an AI Engineer coding interview (raw SDK vs frameworks)?](../interview-experience/how-to-prepare-for-an-ai-engineer-coding-interview-raw-sdk-vs-frameworks.md)
+- [[How do you enforce structured JSON outputs from an LLM?]] (`#17`): [How do you enforce structured JSON outputs from an LLM?](../prompt-engineering/how-do-you-enforce-structured-json-outputs-from-an-llm.md)
+- [[How does LLM tool use and function calling work?]] (`#24`): [How does LLM tool use and function calling work?](../ai-agents-and-mcp/how-does-llm-tool-use-and-function-calling-work.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Interview Experience](./README.md) · [All topics](../README.md)

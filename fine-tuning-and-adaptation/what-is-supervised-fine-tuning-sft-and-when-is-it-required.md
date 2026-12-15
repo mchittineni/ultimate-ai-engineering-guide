@@ -55,6 +55,16 @@ training_args = TrainingArguments(
 - Contrast SFT with RAG: SFT teaches **style, tone, and format**, while RAG provides **dynamic external facts**.
 - Emphasize dataset quality over quantity: 1,000 high-quality, verified instruction pairs often outperform 100,000 noisy scraped pairs (LIMA paper finding).
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is the difference between pre-training, fine-tuning, and in-context learning?]] (`#27`): [What is the difference between pre-training, fine-tuning, and in-context learning?](../fine-tuning-and-adaptation/what-is-the-difference-between-pre-training-fine-tuning-and-in-context-learning.md)
+- [[What is dataset formatting for instruction tuning (Alpaca vs ShareGPT formats)?]] (`#141`): [What is dataset formatting for instruction tuning (Alpaca vs ShareGPT formats)?](../fine-tuning-and-adaptation/what-is-dataset-formatting-for-instruction-tuning-alpaca-vs-sharegpt-formats.md)
+- [[How to answer scenario questions about trade-offs between RAG and Fine-Tuning?]] (`#194`): [How to answer scenario questions about trade-offs between RAG and Fine-Tuning?](../interview-experience/how-to-answer-scenario-questions-about-trade-offs-between-rag-and-fine-tuning.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Fine-Tuning and Adaptation](./README.md) · [All topics](../README.md)

@@ -64,6 +64,16 @@ def kto_loss(policy_logps, ref_logps, is_desirable: torch.Tensor, beta=0.1, kl_b
 - Highlight that KTO allows companies to leverage raw production telemetry (clicks, edits, copies) directly for alignment without paying for manual pairwise annotation.
 - Connect KTO to Prospect Theory loss aversion principles.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How does Direct Preference Optimization (DPO) differ from RLHF?]] (`#29`): [How does Direct Preference Optimization (DPO) differ from RLHF?](../fine-tuning-and-adaptation/how-does-direct-preference-optimization-dpo-differ-from-rlhf.md)
+- [[What is human evaluation (RLHF human rating) and how do you design annotation rubrics?]] (`#175`): [What is human evaluation (RLHF human rating) and how do you design annotation rubrics?](../evaluation-and-testing/what-is-human-evaluation-rlhf-human-rating-and-how-do-you-design-annotation-rubrics.md)
+- [[How does ORPO perform SFT and alignment in a single step without reference models?]] (`#149`): [How does ORPO perform SFT and alignment in a single step without reference models?](../fine-tuning-and-adaptation/how-does-orpo-perform-sft-and-alignment-in-a-single-step-without-reference-models.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Fine-Tuning and Adaptation](./README.md) · [All topics](../README.md)

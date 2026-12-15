@@ -63,11 +63,15 @@ print(outputs[0].outputs[0].text)
 - Emphasize that AWQ is hardware-friendly: because it applies per-channel scale factors without sparse matrix structures, it executes with high throughput on NVIDIA Tensor Cores.
 - Highlight AWQ as the default 4-bit quantization format supported in vLLM for production GPU serving.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[How does GGUF format enable quantization and CPU/GPU offloading in llama.cpp?]] (`#147`): [How does GGUF format enable quantization and CPU/GPU offloading in llama.cpp?](../fine-tuning-and-adaptation/how-does-gguf-format-enable-quantization-and-cpu-gpu-offloading-in-llama-cpp.md)
 - [[How do tensor parallelism (TP) and pipeline parallelism (PP) split large model weights across multi-GPU nodes?]] (`#157`): [How do tensor parallelism (TP) and pipeline parallelism (PP) split large model weights across multi-GPU nodes?](../ai-system-design/how-do-tensor-parallelism-tp-and-pipeline-parallelism-pp-split-large-model-weights-across-multi-gpu-nodes.md)
 - [[How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?]] (`#159`): [How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?](../ai-system-design/how-does-vllm-pagedattention-manage-virtual-memory-pages-to-eliminate-kv-cache-fragmentation.md)
+
+<!-- RELATED:END -->
 
 ---
 

@@ -56,6 +56,16 @@ print("Most frequent adjacent pair to merge:", most_frequent)
 - Mention tokenization edge cases: non-English languages and code often tokenize into more tokens per word, increasing latency and API costs.
 - Note how BPE affects arithmetic performance (e.g., numbers being tokenized into irregular digit chunks).
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How do you monitor LLM token usage, latency, and costs in production?]] (`#36`): [How do you monitor LLM token usage, latency, and costs in production?](../llmops-and-production-ai/how-do-you-monitor-llm-token-usage-latency-and-costs-in-production.md)
+- [[What is a context window and how does it limit LLM processing?]] (`#53`): [What is a context window and how does it limit LLM processing?](../llm-fundamentals/what-is-a-context-window-and-how-does-it-limit-llm-processing.md)
+- [[What is an embedding model and how does vector dimension affect search quality?]] (`#121`): [What is an embedding model and how does vector dimension affect search quality?](../rag-and-vector-databases/what-is-an-embedding-model-and-how-does-vector-dimension-affect-search-quality.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to LLM Fundamentals](./README.md) · [All topics](../README.md)

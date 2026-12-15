@@ -53,6 +53,16 @@ lora_config = LoraConfig(
 - Say "reduces", not "prevents". LoRA constrains the update to a low-rank subspace and leaves the stored weights intact, which limits the damage — but a high rank, an aggressive learning rate, or many epochs on narrow data still degrades general capability. Claiming LoRA makes forgetting impossible is a trap; the honest answer is that it bounds and reverses it cheaply.
 - Discuss testing fine-tuned models against standard benchmark suites (MMLU, HumanEval) to detect degradation — measuring it is the only way to know, which is itself the reason not to assert immunity.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What are standard LLM benchmarks like MMLU, GSM8K, and HumanEval?]] (`#40`): [What are standard LLM benchmarks like MMLU, GSM8K, and HumanEval?](../evaluation-and-testing/what-are-standard-llm-benchmarks-like-mmlu-gsm8k-and-humaneval.md)
+- [[What is the alignment tax and how does it impact model reasoning?]] (`#46`): [What is the alignment tax and how does it impact model reasoning?](../ai-safety-and-governance/what-is-the-alignment-tax-and-how-does-it-impact-model-reasoning.md)
+- [[What is weight merging in LoRA and why does it eliminate inference latency penalties?]] (`#145`): [What is weight merging in LoRA and why does it eliminate inference latency penalties?](../fine-tuning-and-adaptation/what-is-weight-merging-in-lora-and-why-does-it-eliminate-inference-latency-penalties.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Fine-Tuning and Adaptation](./README.md) · [All topics](../README.md)

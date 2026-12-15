@@ -58,10 +58,15 @@ class PrefixKVCacheManager:
 - Highlight latency and cost savings: Anthropic and OpenAI offer prompt caching API discounts (e.g. 50–90% cost reduction for cached prompt tokens).
 - Connect prefix caching to PagedAttention virtual block memory management.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
+- [[How does sliding window attention (SWA) reduce memory usage in long-context models?]] (`#108`): [How does sliding window attention (SWA) reduce memory usage in long-context models?](../llm-fundamentals/how-does-sliding-window-attention-swa-reduce-memory-usage-in-long-context-models.md)
 - [[How does Parent-Document Retrieval link fine-grained vector chunks back to full parent context?]] (`#126`): [How does Parent-Document Retrieval link fine-grained vector chunks back to full parent context?](../rag-and-vector-databases/how-does-parent-document-retrieval-link-fine-grained-vector-chunks-back-to-full-parent-context.md)
 - [[How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?]] (`#159`): [How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?](../ai-system-design/how-does-vllm-pagedattention-manage-virtual-memory-pages-to-eliminate-kv-cache-fragmentation.md)
+
+<!-- RELATED:END -->
 
 ---
 

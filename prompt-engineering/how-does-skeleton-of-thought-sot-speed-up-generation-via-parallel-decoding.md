@@ -64,6 +64,16 @@ async def skeleton_of_thought_pipeline(user_query: str):
 - Highlight latency savings: SoT trades sequential time $O(N_1 + N_2 + \dots + N_k)$ for parallel time $O(\max(N_i))$, achieving dramatic speedups.
 - Discuss limitations: SoT works best for structured, multi-point topics, but is unsuitable for tight sequential reasoning where step 2 depends strictly on step 1 output.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How does speculative decoding speed up LLM inference?]] (`#34`): [How does speculative decoding speed up LLM inference?](../ai-system-design/how-does-speculative-decoding-speed-up-llm-inference.md)
+- [[How do DAG-based Multi-Agent Orchestrators prevent state deadlocks?]] (`#139`): [How do DAG-based Multi-Agent Orchestrators prevent state deadlocks?](../ai-agents-and-mcp/how-do-dag-based-multi-agent-orchestrators-prevent-state-deadlocks.md)
+- [[How do you optimize Time to First Token (TTFT) vs Time Per Output Token (TPOT)?]] (`#7`): [How do you optimize Time to First Token (TTFT) vs Time Per Output Token (TPOT)?](../ai-system-design/how-do-you-optimize-time-to-first-token-ttft-vs-time-per-output-token-tpot.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Prompt Engineering](./README.md) · [All topics](../README.md)

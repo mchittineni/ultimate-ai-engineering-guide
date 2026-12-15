@@ -105,11 +105,15 @@ print(result)
 - Say plainly that **fine-tuning is not access control**. Any user who can query the model can potentially reach anything in its training data, so per-user authorization has to live in retrieval, not in the weights.
 - Connect it to regulation: successful membership inference on a health or finance model is a personal-data disclosure, reportable under GDPR Art. 33 regardless of the fact that no system was "hacked."
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is system prompt exfiltration and how to prevent it?]] (`#91`): [What is system prompt exfiltration and how to prevent it?](../ai-safety-and-governance/what-is-system-prompt-exfiltration-and-how-to-prevent-it.md)
 - [[What is data lineage tracking for RAG documents and enterprise vector stores?]] (`#185`): [What is data lineage tracking for RAG documents and enterprise vector stores?](../ai-safety-and-governance/what-is-data-lineage-tracking-for-rag-documents-and-enterprise-vector-stores.md)
 - [[What is training data poisoning and how do backdoor triggers survive fine-tuning?]] (`#202`): [What is training data poisoning and how do backdoor triggers survive fine-tuning?](../ai-safety-and-governance/what-is-training-data-poisoning-and-how-do-backdoor-triggers-survive-fine-tuning.md)
+
+<!-- RELATED:END -->
 
 ---
 

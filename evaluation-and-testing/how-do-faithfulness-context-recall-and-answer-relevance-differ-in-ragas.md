@@ -109,6 +109,16 @@ Pin your Ragas version in the eval suite. The metric objects were renamed and re
 - Highlight the "RAG Triad" (the TruLens framing): Context Relevance, Groundedness, and Answer Relevance — where Groundedness is what Ragas calls Faithfulness.
 - Explain how to fix failures based on metric signals: low Faithfulness means prompt tuning or system prompt guardrails needed; low Context Recall means embedding model, chunk size, or top-k retrieval strategy needs tuning.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is faithfulness vs answer relevance in LLM evals?]] (`#87`): [What is faithfulness vs answer relevance in LLM evals?](../evaluation-and-testing/what-is-faithfulness-vs-answer-relevance-in-llm-evals.md)
+- [[What is Retrieval-Augmented Generation (RAG) and why is it used?]] (`#19`): [What is Retrieval-Augmented Generation (RAG) and why is it used?](../rag-and-vector-databases/what-is-retrieval-augmented-generation-rag-and-why-is-it-used.md)
+- [[How to measure model hallucination rate using NLI (Natural Language Inference) entailment models?]] (`#176`): [How to measure model hallucination rate using NLI (Natural Language Inference) entailment models?](../evaluation-and-testing/how-to-measure-model-hallucination-rate-using-nli-natural-language-inference-entailment-models.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Evaluation and Testing](./README.md) · [All topics](../README.md)

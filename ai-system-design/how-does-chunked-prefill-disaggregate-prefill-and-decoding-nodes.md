@@ -62,6 +62,16 @@ def interleave_chunked_prefill(prompt_tokens: list[int], active_decode_reqs: lis
 - Emphasize that disaggregation eliminates inter-phase interference, keeping TPOT stable under heavy prompt loads.
 - Discuss RDMA network transfer bandwidth requirements when transmitting multi-gigabyte KV caches across GPU nodes.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is the difference between prefill phase and decoding phase?]] (`#77`): [What is the difference between prefill phase and decoding phase?](../ai-system-design/what-is-the-difference-between-prefill-phase-and-decoding-phase.md)
+- [[What is KV Cache and how does it speed up inference?]] (`#1`): [What is KV Cache and how does it speed up inference?](../llm-fundamentals/what-is-kv-cache-and-how-does-it-speed-up-inference.md)
+- [[How does Chunked Prefill prevent decoding latency spikes during concurrent batch processing?]] (`#156`): [How does Chunked Prefill prevent decoding latency spikes during concurrent batch processing?](../ai-system-design/how-does-chunked-prefill-prevent-decoding-latency-spikes-during-concurrent-batch-processing.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI System Design](./README.md) · [All topics](../README.md)

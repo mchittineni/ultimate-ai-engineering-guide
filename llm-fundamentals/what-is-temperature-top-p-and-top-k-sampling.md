@@ -52,6 +52,16 @@ def top_p_sampling(logits: torch.Tensor, top_p: float = 0.9, temp: float = 0.7) 
 - Highlight that for factual Q&A or JSON code generation, $T=0.0$ or $T=0.2$ is preferred, whereas creative brainstorming uses $T=0.7 - 0.9$.
 - Emphasize combining Top-$p$ and Temperature for balanced, non-repetitive responses.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How do you enforce structured JSON outputs from an LLM?]] (`#17`): [How do you enforce structured JSON outputs from an LLM?](../prompt-engineering/how-do-you-enforce-structured-json-outputs-from-an-llm.md)
+- [[How to handle live coding failures and non-deterministic model outputs during interviews?]] (`#197`): [How to handle live coding failures and non-deterministic model outputs during interviews?](../interview-experience/how-to-handle-live-coding-failures-and-non-deterministic-model-outputs-during-interviews.md)
+- [[What is a logit and how is it converted to token probabilities via Softmax?]] (`#103`): [What is a logit and how is it converted to token probabilities via Softmax?](../llm-fundamentals/what-is-a-logit-and-how-is-it-converted-to-token-probabilities-via-softmax.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to LLM Fundamentals](./README.md) · [All topics](../README.md)

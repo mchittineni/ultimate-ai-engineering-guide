@@ -53,6 +53,16 @@ def generate_distillation_dataset(teacher_model, prompts: list[str]) -> list[dic
 - Highlight DeepSeek-R1-Distill-Llama-8B as a prime example of synthetic reasoning distillation achieving frontier-level math performance.
 - Note legal licensing considerations when using proprietary commercial APIs (e.g. OpenAI terms prohibiting using output to train competing models).
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is the difference between encoder-only, decoder-only, and encoder-decoder LLMs?]] (`#12`): [What is the difference between encoder-only, decoder-only, and encoder-decoder LLMs?](../llm-fundamentals/what-is-the-difference-between-encoder-only-decoder-only-and-encoder-decoder-llms.md)
+- [[What is an LLM router and how does it dynamically direct queries based on complexity?]] (`#153`): [What is an LLM router and how does it dynamically direct queries based on complexity?](../ai-system-design/what-is-an-llm-router-and-how-does-it-dynamically-direct-queries-based-on-complexity.md)
+- [[What is quantization and how do INT8 and INT4 reduce LLM footprint?]] (`#28`): [What is quantization and how do INT8 and INT4 reduce LLM footprint?](../fine-tuning-and-adaptation/what-is-quantization-and-how-do-int8-and-int4-reduce-llm-footprint.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Fine-Tuning and Adaptation](./README.md) · [All topics](../README.md)

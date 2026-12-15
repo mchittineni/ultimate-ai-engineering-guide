@@ -59,11 +59,15 @@ Two details this glosses over that an interviewer will push on. First, matching 
 - Contrast system prompt guardrails (soft controls easily bypassed) with dedicated input/output safety classifiers (hard machine learning controls).
 - Mention open-source safety models like Llama Guard 3 and ShieldGemma.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is negative prompting and how do you instruct models what not to do?]] (`#112`): [What is negative prompting and how do you instruct models what not to do?](../prompt-engineering/what-is-negative-prompting-and-how-do-you-instruct-models-what-not-to-do.md)
 - [[What is human-in-the-loop (HITL) approval in autonomous agent workflows?]] (`#133`): [What is human-in-the-loop (HITL) approval in autonomous agent workflows?](../ai-agents-and-mcp/what-is-human-in-the-loop-hitl-approval-in-autonomous-agent-workflows.md)
 - [[How does Llama Guard taxonomy classify unsafe inputs and outputs across safety categories?]] (`#187`): [How does Llama Guard taxonomy classify unsafe inputs and outputs across safety categories?](../ai-safety-and-governance/how-does-llama-guard-taxonomy-classify-unsafe-inputs-and-outputs-across-safety-categories.md)
+
+<!-- RELATED:END -->
 
 ---
 

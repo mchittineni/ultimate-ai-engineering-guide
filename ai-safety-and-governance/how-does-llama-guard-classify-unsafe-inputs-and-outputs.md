@@ -73,6 +73,16 @@ print(parse_guardrail_response("unsafe\nS11"))
 - Compare LLM-based guardrails (Llama Guard) vs rule/regex guardrails (NeMo Guardrails).
 - For per-deployment taxonomy customization (subsetting categories, rewriting definitions, adding your own), see [How does Llama Guard taxonomy classify unsafe inputs and outputs across safety categories?](./how-does-llama-guard-taxonomy-classify-unsafe-inputs-and-outputs-across-safety-categories.md) (`#187`).
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How does Llama Guard taxonomy classify unsafe inputs and outputs across safety categories?]] (`#187`): [How does Llama Guard taxonomy classify unsafe inputs and outputs across safety categories?](../ai-safety-and-governance/how-does-llama-guard-taxonomy-classify-unsafe-inputs-and-outputs-across-safety-categories.md)
+- [[How do input and output guardrails prevent jailbreaks and data leaks?]] (`#10`): [How do input and output guardrails prevent jailbreaks and data leaks?](../ai-safety-and-governance/how-do-input-and-output-guardrails-prevent-jailbreaks-and-data-leaks.md)
+- [[What is model jailbreaking and how do safety classifiers block it?]] (`#184`): [What is model jailbreaking and how do safety classifiers block it?](../ai-safety-and-governance/what-is-model-jailbreaking-and-how-do-safety-classifiers-block-it.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI Safety and Governance](./README.md) · [All topics](../README.md)

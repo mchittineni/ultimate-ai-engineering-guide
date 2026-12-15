@@ -59,6 +59,16 @@ def check_tenant_tpm_limit(redis_client, tenant_id: str, estimated_tokens: int, 
 - Discuss prompt token estimation prior to LLM invocation (using fast local tokenizers like `tiktoken` to estimate input token volume for rate limits).
 - Explain handling upstream HTTP 429 rate limit responses gracefully via exponential backoff with jitter.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is cost attribution modeling per user, team, and organization in LLM applications?]] (`#162`): [What is cost attribution modeling per user, team, and organization in LLM applications?](../llmops-and-production-ai/what-is-cost-attribution-modeling-per-user-team-and-organization-in-llm-applications.md)
+- [[How do you implement fallback routing and rate limiting for LLM APIs?]] (`#37`): [How do you implement fallback routing and rate limiting for LLM APIs?](../llmops-and-production-ai/how-do-you-implement-fallback-routing-and-rate-limiting-for-llm-apis.md)
+- [[How do you enforce strict RBAC and data isolation in enterprise RAG?]] (`#95`): [How do you enforce strict RBAC and data isolation in enterprise RAG?](../ai-safety-and-governance/how-do-you-enforce-strict-rbac-and-data-isolation-in-enterprise-rag.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI System Design](./README.md) · [All topics](../README.md)

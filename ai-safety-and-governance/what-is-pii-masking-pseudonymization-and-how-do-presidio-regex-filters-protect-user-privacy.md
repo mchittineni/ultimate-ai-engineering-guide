@@ -85,11 +85,15 @@ print("Internal Mapping:", map_dict)
 - Use the vocabulary precisely: masking, pseudonymization, and anonymization carry different obligations, and only irreversible anonymization exits GDPR scope. Many teams say "anonymization" for all three — correcting that gently is a credibility signal in a regulated-industry interview.
 - For the end-to-end redaction/re-hydration pipeline and its failure modes, see [How do you redact PII before sending prompts to LLMs?](./how-do-you-redact-pii-personally-identifiable-information-before-sending-prompts-to-llms.md) (`#44`).
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is structured logging for LLM prompts, completions, and token metrics?]] (`#161`): [What is structured logging for LLM prompts, completions, and token metrics?](../llmops-and-production-ai/what-is-structured-logging-for-llm-prompts-completions-and-token-metrics.md)
 - [[How to handle confidential enterprise telemetry and PII sanitization in compliance-heavy industries?]] (`#170`): [How to handle confidential enterprise telemetry and PII sanitization in compliance-heavy industries?](../llmops-and-production-ai/how-to-handle-confidential-enterprise-telemetry-and-pii-sanitization-in-compliance-heavy-industries.md)
 - [[How to enforce Role-Based Access Control (RBAC) filtering in multi-tenant RAG vector search?]] (`#188`): [How to enforce Role-Based Access Control (RBAC) filtering in multi-tenant RAG vector search?](../ai-safety-and-governance/how-to-enforce-role-based-access-control-rbac-filtering-in-multi-tenant-rag-vector-search.md)
+
+<!-- RELATED:END -->
 
 ---
 

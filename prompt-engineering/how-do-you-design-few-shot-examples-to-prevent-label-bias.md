@@ -54,6 +54,16 @@ def format_balanced_few_shot(examples: list[dict], target_query: str) -> str:
 - Discuss how permutation of example order can alter accuracy by up to 20-30% on sensitive classification tasks.
 - Mention using vector search to select dynamically relevant few-shot exemplars (k-NN exemplar selection) for each incoming user query.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is synthetic evaluation dataset generation and when should you use it?]] (`#174`): [What is synthetic evaluation dataset generation and when should you use it?](../evaluation-and-testing/what-is-synthetic-evaluation-dataset-generation-and-when-should-you-use-it.md)
+- [[How do you mitigate positional bias and self-preference in LLM-as-a-Judge?]] (`#42`): [How do you mitigate positional bias and self-preference in LLM-as-a-Judge?](../evaluation-and-testing/how-do-you-mitigate-positional-bias-and-self-preference-in-llm-as-a-judge.md)
+- [[How does Active Prompting dynamically select the best exemplars for few-shot learning?]] (`#117`): [How does Active Prompting dynamically select the best exemplars for few-shot learning?](../prompt-engineering/how-does-active-prompting-dynamically-select-the-best-exemplars-for-few-shot-learning.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Prompt Engineering](./README.md) · [All topics](../README.md)

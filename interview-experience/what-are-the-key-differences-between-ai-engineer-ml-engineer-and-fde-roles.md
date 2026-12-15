@@ -61,6 +61,16 @@ How each role tackles a customer support automation requirement:
 - Clearly position yourself during the intro round: state whether your strength lies in applied AI system architecture (AI Engineer), deep learning model development (ML Engineer), or customer-facing enterprise integration (FDE).
 - Have a project deep-dive prepared that aligns with the target role's expectations: focus on architecture, latency SLAs, and evaluation metrics for AI Engineer roles.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What are the core differences between AI Engineer, ML Engineer, and FDE roles?]] (`#193`): [What are the core differences between AI Engineer, ML Engineer, and FDE roles?](../interview-experience/what-are-the-core-differences-between-ai-engineer-ml-engineer-and-fde-roles.md)
+- [[What is LLMOps and how does it differ from traditional MLOps?]] (`#35`): [What is LLMOps and how does it differ from traditional MLOps?](../llmops-and-production-ai/what-is-llmops-and-how-does-it-differ-from-traditional-mlops.md)
+- [[How to demonstrate production-grade AI engineering rigor over toy notebook demos?]] (`#198`): [How to demonstrate production-grade AI engineering rigor over toy notebook demos?](../interview-experience/how-to-demonstrate-production-grade-ai-engineering-rigor-over-toy-notebook-demos.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Interview Experience](./README.md) · [All topics](../README.md)

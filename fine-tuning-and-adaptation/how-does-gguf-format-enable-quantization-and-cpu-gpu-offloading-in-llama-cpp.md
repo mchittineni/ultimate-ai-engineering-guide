@@ -62,11 +62,15 @@ print(output["choices"][0]["text"])
 - Contrast GGUF (optimized for CPU/Mac/edge device execution via `llama.cpp`) with AWQ/GPTQ (optimized for Linux server GPU inference via vLLM).
 - Explain quantization notation: `Q4_K_M` (4-bit Medium K-quant) vs `Q8_0` (8-bit standard quantization).
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is an embedding model and how does vector dimension affect search quality?]] (`#121`): [What is an embedding model and how does vector dimension affect search quality?](../rag-and-vector-databases/what-is-an-embedding-model-and-how-does-vector-dimension-affect-search-quality.md)
 - [[What is mixed precision training (FP16 vs BF16) and why is BF16 preferred on modern GPUs?]] (`#144`): [What is mixed precision training (FP16 vs BF16) and why is BF16 preferred on modern GPUs?](../fine-tuning-and-adaptation/what-is-mixed-precision-training-fp16-vs-bf16-and-why-is-bf16-preferred-on-modern-gpus.md)
 - [[How does AWQ (Activation-aware Weight Quantization) preserve critical weights compared to GPTQ?]] (`#148`): [How does AWQ (Activation-aware Weight Quantization) preserve critical weights compared to GPTQ?](../fine-tuning-and-adaptation/how-does-awq-activation-aware-weight-quantization-preserve-critical-weights-compared-to-gptq.md)
+
+<!-- RELATED:END -->
 
 ---
 

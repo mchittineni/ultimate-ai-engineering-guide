@@ -106,11 +106,15 @@ print(triage_eu_ai_act({"interacts_with_humans": True}))
 - Be careful with dates. Obligations phase in on different timelines by tier, so state which obligation you mean rather than quoting one blanket date.
 - Say where your competence ends. This is a regulation with real penalties; engineers scope and document, counsel determines.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is the NIST AI Risk Management Framework and how do its four functions structure AI governance?]] (`#205`): [What is the NIST AI Risk Management Framework and how do its four functions structure AI governance?](../ai-safety-and-governance/what-is-the-nist-ai-risk-management-framework-and-how-do-its-four-functions-structure-ai-governance.md)
 - [[What is copyright infringement risk in RAG and fine-tuning datasets?]] (`#183`): [What is copyright infringement risk in RAG and fine-tuning datasets?](../ai-safety-and-governance/what-is-copyright-infringement-risk-in-rag-and-fine-tuning-datasets.md)
 - [[What is data lineage tracking for RAG documents and enterprise vector stores?]] (`#185`): [What is data lineage tracking for RAG documents and enterprise vector stores?](../ai-safety-and-governance/what-is-data-lineage-tracking-for-rag-documents-and-enterprise-vector-stores.md)
+
+<!-- RELATED:END -->
 
 ---
 

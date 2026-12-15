@@ -57,10 +57,15 @@ print("Original Dim:", len(full_vector), "| Truncated Dim:", len(truncated_vecto
 - Explain memory math: 1 million 1536-dim vectors in FP32 require $1,000,000 \times 1536 \times 4\text{ bytes} \approx 6.14\text{ GB}$ of raw VRAM/RAM.
 - Discuss scalar quantization (SQ8 / SQ4) to compress vector RAM requirements by $4\times$.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
+- [[What is tokenization and why can't LLMs process raw string characters directly?]] (`#101`): [What is tokenization and why can't LLMs process raw string characters directly?](../llm-fundamentals/what-is-tokenization-and-why-cant-llms-process-raw-string-characters-directly.md)
 - [[How does GGUF format enable quantization and CPU/GPU offloading in llama.cpp?]] (`#147`): [How does GGUF format enable quantization and CPU/GPU offloading in llama.cpp?](../fine-tuning-and-adaptation/how-does-gguf-format-enable-quantization-and-cpu-gpu-offloading-in-llama-cpp.md)
 - [[How to detect semantic drift in user queries using embedding clustering over time?]] (`#167`): [How to detect semantic drift in user queries using embedding clustering over time?](../llmops-and-production-ai/how-to-detect-semantic-drift-in-user-queries-using-embedding-clustering-over-time.md)
+
+<!-- RELATED:END -->
 
 ---
 

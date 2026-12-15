@@ -65,6 +65,16 @@ class Agent:
 - Emphasize that agent loops require strict termination criteria (max step counts, timeout bounds, and budget limits) to avoid infinite execution loops.
 - Highlight the role of structured function calling (JSON schema) in driving reliable agent tool invocation.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How does ReAct (Reasoning and Acting) prompting work?]] (`#3`): [How does ReAct (Reasoning and Acting) prompting work?](../prompt-engineering/how-does-react-reasoning-and-acting-prompting-work.md)
+- [[What is the ReAct loop (Thought, Action, Observation)?]] (`#66`): [What is the ReAct loop (Thought, Action, Observation)?](../ai-agents-and-mcp/what-is-the-react-loop-thought-action-observation.md)
+- [[How do multi-agent architectures and hierarchical delegation work?]] (`#26`): [How do multi-agent architectures and hierarchical delegation work?](../ai-agents-and-mcp/how-do-multi-agent-architectures-and-hierarchical-delegation-work.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI Agents and MCP](./README.md) · [All topics](../README.md)

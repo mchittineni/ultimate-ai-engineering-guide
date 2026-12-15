@@ -67,6 +67,16 @@ print("Next target node:", supervisor_router({"messages": [{"content": "CODE_COM
 - Discuss why naive multi-agent chat loops lead to infinite agent-to-agent chatter, high latency, and exploding API costs if graph state and stopping conditions aren't enforced.
 - Contrast LangGraph state graphs with CrewAI role-based task delegation.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How do DAG-based Multi-Agent Orchestrators prevent state deadlocks?]] (`#139`): [How do DAG-based Multi-Agent Orchestrators prevent state deadlocks?](../ai-agents-and-mcp/how-do-dag-based-multi-agent-orchestrators-prevent-state-deadlocks.md)
+- [[How to design an autonomous multi-agent software engineering system in a staff-level interview?]] (`#200`): [How to design an autonomous multi-agent software engineering system in a staff-level interview?](../interview-experience/how-to-design-an-autonomous-multi-agent-software-engineering-system-in-a-staff-level-interview.md)
+- [[How do you prevent infinite agentic loops and runaway execution?]] (`#70`): [How do you prevent infinite agentic loops and runaway execution?](../ai-agents-and-mcp/how-do-you-prevent-infinite-agentic-loops-and-runaway-execution.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI Agents and MCP](./README.md) · [All topics](../README.md)

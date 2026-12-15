@@ -77,6 +77,16 @@ index_ivf.nprobe = 10 # Number of clusters inspected at query time
 - Always explain the tradeoff parameters: `M` and `efSearch` for HNSW vs `nlist` and `nprobe` for IVFFlat.
 - Mention hybrid techniques: Combining IVF with Product Quantization (IVF-PQ) or Scalar Quantization (HNSW-SQ8) to cut vector RAM requirements by 4x to 8x in production.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is Cosine Similarity vs Euclidean Distance in vector search?]] (`#62`): [What is Cosine Similarity vs Euclidean Distance in vector search?](../rag-and-vector-databases/what-is-cosine-similarity-vs-euclidean-distance-in-vector-search.md)
+- [[How does semantic caching reduce LLM API latency and cost?]] (`#32`): [How does semantic caching reduce LLM API latency and cost?](../ai-system-design/how-does-semantic-caching-reduce-llm-api-latency-and-cost.md)
+- [[What is an embedding model and how does vector dimension affect search quality?]] (`#121`): [What is an embedding model and how does vector dimension affect search quality?](../rag-and-vector-databases/what-is-an-embedding-model-and-how-does-vector-dimension-affect-search-quality.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to RAG and Vector Databases](./README.md) · [All topics](../README.md)

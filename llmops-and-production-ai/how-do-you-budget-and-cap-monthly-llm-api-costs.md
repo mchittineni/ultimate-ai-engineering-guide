@@ -65,6 +65,16 @@ class BudgetTracker:
 - Discuss setting soft alert thresholds (e.g. email alert when hitting 80% of budget cap).
 - Highlight that semantic caching saves you exactly its hit rate, so cite the measured hit rate for your traffic rather than a generic percentage.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is cost attribution modeling per user, team, and organization in LLM applications?]] (`#162`): [What is cost attribution modeling per user, team, and organization in LLM applications?](../llmops-and-production-ai/what-is-cost-attribution-modeling-per-user-team-and-organization-in-llm-applications.md)
+- [[How does semantic caching reduce LLM API latency and cost?]] (`#32`): [How does semantic caching reduce LLM API latency and cost?](../ai-system-design/how-does-semantic-caching-reduce-llm-api-latency-and-cost.md)
+- [[How do you architect real-time anomaly detection for rogue agent spends?]] (`#85`): [How do you architect real-time anomaly detection for rogue agent spends?](../llmops-and-production-ai/how-do-you-architect-real-time-anomaly-detection-for-rogue-agent-spends.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to LLMOps and Production AI](./README.md) · [All topics](../README.md)

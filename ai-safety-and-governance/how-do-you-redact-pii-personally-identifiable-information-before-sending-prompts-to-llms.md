@@ -107,6 +107,16 @@ assert rehydrate(clean, vault) == raw_text  # round-trips exactly
 - Use the precise term. Reversible vault mapping is pseudonymization; irreversible de-identification is anonymization. Interviewers in regulated industries listen for this, because only the second one takes data out of GDPR scope.
 - Be honest about detection recall: NER misses PII, and a miss is a silent egress of real user data. Quote a measured recall number on your own corpus and describe the fallback (block on low-confidence spans, or route the request to a self-hosted model) rather than claiming the filter is complete.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is PII masking (pseudonymization) and how do Presidio/Regex filters protect user privacy?]] (`#182`): [What is PII masking (pseudonymization) and how do Presidio/Regex filters protect user privacy?](../ai-safety-and-governance/what-is-pii-masking-pseudonymization-and-how-do-presidio-regex-filters-protect-user-privacy.md)
+- [[How to handle confidential enterprise telemetry and PII sanitization in compliance-heavy industries?]] (`#170`): [How to handle confidential enterprise telemetry and PII sanitization in compliance-heavy industries?](../llmops-and-production-ai/how-to-handle-confidential-enterprise-telemetry-and-pii-sanitization-in-compliance-heavy-industries.md)
+- [[What is structured logging for LLM prompts, completions, and token metrics?]] (`#161`): [What is structured logging for LLM prompts, completions, and token metrics?](../llmops-and-production-ai/what-is-structured-logging-for-llm-prompts-completions-and-token-metrics.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI Safety and Governance](./README.md) · [All topics](../README.md)

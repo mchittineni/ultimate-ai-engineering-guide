@@ -70,6 +70,16 @@ class TokenAnomalyDetector:
 - Discuss automated remediation actions: revoking session tokens, pausing agent execution, and alerting engineering oncall via PagerDuty.
 - Highlight logging full execution stack traces during anomaly events for post-mortem analysis.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How do you prevent infinite agentic loops and runaway execution?]] (`#70`): [How do you prevent infinite agentic loops and runaway execution?](../ai-agents-and-mcp/how-do-you-prevent-infinite-agentic-loops-and-runaway-execution.md)
+- [[How do you budget and cap monthly LLM API costs?]] (`#83`): [How do you budget and cap monthly LLM API costs?](../llmops-and-production-ai/how-do-you-budget-and-cap-monthly-llm-api-costs.md)
+- [[What is cost attribution modeling per user, team, and organization in LLM applications?]] (`#162`): [What is cost attribution modeling per user, team, and organization in LLM applications?](../llmops-and-production-ai/what-is-cost-attribution-modeling-per-user-team-and-organization-in-llm-applications.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to LLMOps and Production AI](./README.md) · [All topics](../README.md)

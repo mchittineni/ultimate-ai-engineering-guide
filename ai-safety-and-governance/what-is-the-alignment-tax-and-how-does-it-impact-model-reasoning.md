@@ -62,6 +62,16 @@ def check_false_refusal(response_text: str) -> bool:
 - Discuss why open-weights base models (e.g. Llama-3-Base) are favored by researchers over instruct-aligned models when building custom fine-tuned domain reasoning models.
 - Connect alignment tax to DeepSeek R1 methodology: using minimal safety interventions during early reasoning emergence phases.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How does Direct Preference Optimization (DPO) differ from RLHF?]] (`#29`): [How does Direct Preference Optimization (DPO) differ from RLHF?](../fine-tuning-and-adaptation/how-does-direct-preference-optimization-dpo-differ-from-rlhf.md)
+- [[How does Group Relative Policy Optimization (GRPO) work in DeepSeek R1?]] (`#30`): [How does Group Relative Policy Optimization (GRPO) work in DeepSeek R1?](../fine-tuning-and-adaptation/how-does-group-relative-policy-optimization-grpo-work-in-deepseek-r1.md)
+- [[What is catastrophic forgetting during LLM fine-tuning?]] (`#72`): [What is catastrophic forgetting during LLM fine-tuning?](../fine-tuning-and-adaptation/what-is-catastrophic-forgetting-during-llm-fine-tuning.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI Safety and Governance](./README.md) · [All topics](../README.md)

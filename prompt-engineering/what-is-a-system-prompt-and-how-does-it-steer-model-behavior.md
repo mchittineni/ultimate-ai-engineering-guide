@@ -53,6 +53,16 @@ print("System Payload Structure:", payload[0])
 - Highlight that while system prompts steer model behavior, they are soft constraints and can still be bypassed by direct prompt injection if not combined with input guardrails.
 - Mention system prompt versioning in production code repositories.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is an agent system prompt and how does it define tool availability?]] (`#135`): [What is an agent system prompt and how does it define tool availability?](../ai-agents-and-mcp/what-is-an-agent-system-prompt-and-how-does-it-define-tool-availability.md)
+- [[What is system prompt exfiltration and how to prevent it?]] (`#91`): [What is system prompt exfiltration and how to prevent it?](../ai-safety-and-governance/what-is-system-prompt-exfiltration-and-how-to-prevent-it.md)
+- [[What is prompt versioning and why is it essential?]] (`#81`): [What is prompt versioning and why is it essential?](../llmops-and-production-ai/what-is-prompt-versioning-and-why-is-it-essential.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Prompt Engineering](./README.md) · [All topics](../README.md)
