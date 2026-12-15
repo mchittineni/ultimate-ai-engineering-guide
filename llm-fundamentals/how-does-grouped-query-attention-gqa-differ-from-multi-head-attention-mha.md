@@ -27,7 +27,7 @@ Three main attention variants address this:
 
 | Metric / Variant         | Multi-Head Attention (MHA)     | Grouped-Query Attention (GQA)                  | Multi-Query Attention (MQA)          |
 | ------------------------ | ------------------------------ | ---------------------------------------------- | ------------------------------------ |
-| **KV Heads ($N_{KV}$)**  | Equal to Query Heads ($N_{Q}$) | Between 1 and $N_{Q}$ (e.g., 8 for 32 Q heads) | 1 KV Head                            |
+| **KV Heads** ($N_{KV}$)  | Equal to Query Heads ($N_{Q}$) | Between 1 and $N_{Q}$ (e.g., 8 for 32 Q heads) | 1 KV Head                            |
 | **KV Cache Size**        | $100\%$ (Baseline)             | $N_{KV} / N_{Q}$ (e.g., $8/32 = 25\%$)         | $1 / N_{Q}$ (e.g., $1/32 = 3.125\%$) |
 | **Inference Throughput** | Lower (Memory bound)           | Significantly Higher                           | Highest                              |
 | **Model Quality**        | Highest                        | Near MHA performance                           | Slight degradation on complex tasks  |
