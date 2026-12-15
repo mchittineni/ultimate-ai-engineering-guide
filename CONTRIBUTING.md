@@ -88,6 +88,15 @@ python3 scripts/build_knowledge_graph.py
 
 Register the directory in `scripts/topic_meta.json` with an `order`, `group`, `description`, and `study_notes`. An unregistered directory containing markdown is a validation error, which is deliberate — it catches content that would otherwise never appear in any index.
 
+## 🧪 Changing the scripts
+
+CI also lints and tests everything under `scripts/`, and audits the workflows with `actionlint` and `zizmor`. Ruff is only needed for development:
+
+```bash
+python3 -m unittest discover -s tests       # unit tests and generator freshness checks
+pipx run ruff==0.17.3 check scripts tests   # lint (config: ruff.toml)
+```
+
 ## ✅ Things the validator will reject
 
 - A filename whose slug does not match the title.
