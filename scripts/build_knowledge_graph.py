@@ -225,7 +225,7 @@ def flatten(graph: dict) -> dict:
         if n["type"] == "topic" and n.get("section") and n["section"] not in section_order:
             section_order.append(n["section"])
 
-    cross_links = sum(1 for l in links if l["type"] == "cross-link")
+    cross_links = sum(1 for link in links if link["type"] == "cross-link")
 
     return {
         "questions": questions,
