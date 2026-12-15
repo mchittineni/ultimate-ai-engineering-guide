@@ -57,6 +57,16 @@ def record_llm_metrics(model: str, prompt_tokens: int, completion_tokens: int, d
 - Discuss setting up cost anomaly alerts: triggering Slack/pager alerts if token spend spikes unexpectedly due to rogue user loops or prompt injection attacks.
 - Explain tenant attribution: tagging requests with `user_id` or `org_id` for enterprise cost chargebacks.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is structured logging for LLM prompts, completions, and token metrics?]] (`#161`): [What is structured logging for LLM prompts, completions, and token metrics?](../llmops-and-production-ai/what-is-structured-logging-for-llm-prompts-completions-and-token-metrics.md)
+- [[How does semantic caching reduce LLM API latency and cost?]] (`#32`): [How does semantic caching reduce LLM API latency and cost?](../ai-system-design/how-does-semantic-caching-reduce-llm-api-latency-and-cost.md)
+- [[How do you optimize Time to First Token (TTFT) vs Time Per Output Token (TPOT)?]] (`#7`): [How do you optimize Time to First Token (TTFT) vs Time Per Output Token (TPOT)?](../ai-system-design/how-do-you-optimize-time-to-first-token-ttft-vs-time-per-output-token-tpot.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to LLMOps and Production AI](./README.md) · [All topics](../README.md)

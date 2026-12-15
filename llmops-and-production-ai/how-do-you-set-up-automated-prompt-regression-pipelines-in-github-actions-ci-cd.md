@@ -66,11 +66,15 @@ jobs:
 - Discuss mocking LLM responses during unit tests vs executing live API calls during integration eval suites.
 - Connect prompt CI/CD pipelines to cost control during automated pull request runs.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[How does Automatic Prompt Engineer (APE) optimize prompt selection using search?]] (`#118`): [How does Automatic Prompt Engineer (APE) optimize prompt selection using search?](../prompt-engineering/how-does-automatic-prompt-engineer-ape-optimize-prompt-selection-using-search.md)
 - [[What is semantic versioning for prompts and model configurations in production deployments?]] (`#164`): [What is semantic versioning for prompts and model configurations in production deployments?](../llmops-and-production-ai/what-is-semantic-versioning-for-prompts-and-model-configurations-in-production-deployments.md)
 - [[What is assertion testing in LLM unit tests?]] (`#173`): [What is assertion testing in LLM unit tests?](../evaluation-and-testing/what-is-assertion-testing-in-llm-unit-tests.md)
+
+<!-- RELATED:END -->
 
 ---
 

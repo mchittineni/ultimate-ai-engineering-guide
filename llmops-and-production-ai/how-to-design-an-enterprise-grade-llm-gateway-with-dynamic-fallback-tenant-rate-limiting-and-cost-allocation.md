@@ -65,11 +65,15 @@ async def handle_gateway_request(tenant_id: str, request_payload: dict, redis_cl
 - Discuss OpenTelemetry semantic conventions for AI applications.
 - Explain trade-offs between self-building a gateway vs deploying open-source gateways like LiteLLM Proxy.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is document metadata filtering in vector databases?]] (`#123`): [What is document metadata filtering in vector databases?](../rag-and-vector-databases/what-is-document-metadata-filtering-in-vector-databases.md)
 - [[What is load balancing for LLM inference clusters across multi-region GPU pools?]] (`#151`): [What is load balancing for LLM inference clusters across multi-region GPU pools?](../ai-system-design/what-is-load-balancing-for-llm-inference-clusters-across-multi-region-gpu-pools.md)
 - [[What is cost attribution modeling per user, team, and organization in LLM applications?]] (`#162`): [What is cost attribution modeling per user, team, and organization in LLM applications?](../llmops-and-production-ai/what-is-cost-attribution-modeling-per-user-team-and-organization-in-llm-applications.md)
+
+<!-- RELATED:END -->
 
 ---
 

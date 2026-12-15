@@ -54,6 +54,16 @@ fallback_model: llama-3-8b-instruct
 - Highlight prompt versioning tools (e.g. LangSmith, Phoenix, Arize) as equivalent to model registries (MLflow) in traditional MLOps.
 - Discuss governance: managing API vendor rate limits and token spend budgets across environments.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is prompt versioning and why is it essential?]] (`#81`): [What is prompt versioning and why is it essential?](../llmops-and-production-ai/what-is-prompt-versioning-and-why-is-it-essential.md)
+- [[How do you build a CI/CD prompt regression testing suite?]] (`#41`): [How do you build a CI/CD prompt regression testing suite?](../evaluation-and-testing/how-do-you-build-a-ci-cd-prompt-regression-testing-suite.md)
+- [[How to demonstrate production-grade AI engineering rigor over toy notebook demos?]] (`#198`): [How to demonstrate production-grade AI engineering rigor over toy notebook demos?](../interview-experience/how-to-demonstrate-production-grade-ai-engineering-rigor-over-toy-notebook-demos.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to LLMOps and Production AI](./README.md) · [All topics](../README.md)

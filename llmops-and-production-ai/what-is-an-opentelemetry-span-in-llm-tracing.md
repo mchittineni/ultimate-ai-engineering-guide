@@ -59,6 +59,16 @@ def execute_llm_step(prompt: str):
 - Emphasize standardizing on OpenTelemetry semantic conventions to prevent vendor lock-in across observability platforms (Datadog, Arize, Phoenix, Honeycomb).
 - Highlight privacy: redacting sensitive PII from span attribute payloads before emitting traces to external SaaS collectors.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How do you implement distributed tracing for multi-step LLM pipelines?]] (`#8`): [How do you implement distributed tracing for multi-step LLM pipelines?](../llmops-and-production-ai/how-do-you-implement-distributed-tracing-for-multi-step-llm-pipelines.md)
+- [[How do you handle tool execution errors in agentic loops?]] (`#68`): [How do you handle tool execution errors in agentic loops?](../ai-agents-and-mcp/how-do-you-handle-tool-execution-errors-in-agentic-loops.md)
+- [[What is structured logging for LLM prompts, completions, and token metrics?]] (`#161`): [What is structured logging for LLM prompts, completions, and token metrics?](../llmops-and-production-ai/what-is-structured-logging-for-llm-prompts-completions-and-token-metrics.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to LLMOps and Production AI](./README.md) · [All topics](../README.md)
