@@ -73,11 +73,15 @@ print(build_rbac_vector_filter_pinecone(session["tenant_id"], session["roles"]))
 - Bring up permission freshness unprompted. Everyone describes the filter; the senior answer is that the filter is only as current as the ACLs denormalized into the index, and names the re-sync or live-resolution strategy.
 - For the pre- vs post-filtering recall argument and the HNSW traversal detail, see [How do you enforce strict RBAC and data isolation in enterprise RAG?](./how-do-you-enforce-strict-rbac-and-data-isolation-in-enterprise-rag.md) (`#95`).
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is document metadata filtering in vector databases?]] (`#123`): [What is document metadata filtering in vector databases?](../rag-and-vector-databases/what-is-document-metadata-filtering-in-vector-databases.md)
 - [[How to handle confidential enterprise telemetry and PII sanitization in compliance-heavy industries?]] (`#170`): [How to handle confidential enterprise telemetry and PII sanitization in compliance-heavy industries?](../llmops-and-production-ai/how-to-handle-confidential-enterprise-telemetry-and-pii-sanitization-in-compliance-heavy-industries.md)
 - [[What is data lineage tracking for RAG documents and enterprise vector stores?]] (`#185`): [What is data lineage tracking for RAG documents and enterprise vector stores?](../ai-safety-and-governance/what-is-data-lineage-tracking-for-rag-documents-and-enterprise-vector-stores.md)
+
+<!-- RELATED:END -->
 
 ---
 

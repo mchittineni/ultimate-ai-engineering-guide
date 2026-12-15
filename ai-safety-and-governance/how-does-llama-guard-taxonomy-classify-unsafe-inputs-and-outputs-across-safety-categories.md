@@ -100,11 +100,15 @@ print(parse_llama_guard_output("unsafe\nS2"))
 - Know that a category you omit from the prompt is simply not evaluated — trimming the taxonomy cuts false positives but silently removes coverage, so pair it with an eval set per removed category.
 - For the raw code table and the input-vs-output guardrail topology, see [How does Llama Guard classify unsafe inputs and outputs?](./how-does-llama-guard-classify-unsafe-inputs-and-outputs.md) (`#45`).
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is model jailbreaking and how do safety classifiers block it?]] (`#184`): [What is model jailbreaking and how do safety classifiers block it?](../ai-safety-and-governance/what-is-model-jailbreaking-and-how-do-safety-classifiers-block-it.md)
 - [[How to enforce Role-Based Access Control (RBAC) filtering in multi-tenant RAG vector search?]] (`#188`): [How to enforce Role-Based Access Control (RBAC) filtering in multi-tenant RAG vector search?](../ai-safety-and-governance/how-to-enforce-role-based-access-control-rbac-filtering-in-multi-tenant-rag-vector-search.md)
 - [[How do NeMo Guardrails use Colang state flows to strictly control conversation trajectories?]] (`#189`): [How do NeMo Guardrails use Colang state flows to strictly control conversation trajectories?](../ai-safety-and-governance/how-do-nemo-guardrails-use-colang-state-flows-to-strictly-control-conversation-trajectories.md)
+
+<!-- RELATED:END -->
 
 ---
 

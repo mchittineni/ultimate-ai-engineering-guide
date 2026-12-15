@@ -96,6 +96,16 @@ This still only catches _verbatim_ reproduction. A model asked to paraphrase or 
 - Emphasize that no system prompt is 100% immune to exfiltration through natural language alone; output filtering and input guardrails are required.
 - Remind interviewers that sensitive secrets (API keys, passwords) should **never** be written in system prompts.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is prompt leaking and how do you prevent it?]] (`#57`): [What is prompt leaking and how do you prevent it?](../prompt-engineering/what-is-prompt-leaking-and-how-do-you-prevent-it.md)
+- [[What is a system prompt and how does it steer model behavior?]] (`#56`): [What is a system prompt and how does it steer model behavior?](../prompt-engineering/what-is-a-system-prompt-and-how-does-it-steer-model-behavior.md)
+- [[What is prompt injection and how does it differ from SQL injection?]] (`#43`): [What is prompt injection and how does it differ from SQL injection?](../ai-safety-and-governance/what-is-prompt-injection-and-how-does-it-differ-from-sql-injection.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI Safety and Governance](./README.md) · [All topics](../README.md)

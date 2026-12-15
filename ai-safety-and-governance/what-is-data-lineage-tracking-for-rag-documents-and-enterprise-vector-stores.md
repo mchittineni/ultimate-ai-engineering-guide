@@ -77,11 +77,15 @@ print("Data Lineage Payload:", meta)
 - Know the two places erasure leaks. First, **the embedding is itself derived personal data**: vectors are partially invertible, so deleting the source text while keeping the vector does not discharge the obligation. Second, **many vector stores delete lazily** — the record is tombstoned and only removed at segment compaction, so "deleted" rows can persist on disk and in snapshots. Confirm your store's semantics and force compaction, or you will attest to an erasure that has not happened.
 - Connect data lineage tracking to automated vector store garbage collection.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is document metadata filtering in vector databases?]] (`#123`): [What is document metadata filtering in vector databases?](../rag-and-vector-databases/what-is-document-metadata-filtering-in-vector-databases.md)
 - [[How to handle confidential enterprise telemetry and PII sanitization in compliance-heavy industries?]] (`#170`): [How to handle confidential enterprise telemetry and PII sanitization in compliance-heavy industries?](../llmops-and-production-ai/how-to-handle-confidential-enterprise-telemetry-and-pii-sanitization-in-compliance-heavy-industries.md)
 - [[How to enforce Role-Based Access Control (RBAC) filtering in multi-tenant RAG vector search?]] (`#188`): [How to enforce Role-Based Access Control (RBAC) filtering in multi-tenant RAG vector search?](../ai-safety-and-governance/how-to-enforce-role-based-access-control-rbac-filtering-in-multi-tenant-rag-vector-search.md)
+
+<!-- RELATED:END -->
 
 ---
 

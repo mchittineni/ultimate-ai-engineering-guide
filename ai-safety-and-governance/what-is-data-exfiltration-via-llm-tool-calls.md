@@ -69,6 +69,16 @@ except SecurityError as exc:
 - Emphasize strict URL whitelisting and egress monitoring for autonomous AI agents.
 - Acknowledge what an allowlist does not cover: data can still leave through an _allowed_ destination (a comment posted to your own issue tracker, a record written to a permitted CRM), and a permitted host can redirect or resolve to an attacker-controlled address. Follow redirects manually, re-validate every hop, block private/link-local IP ranges, and log outbound payload sizes — the allowlist bounds _where_ data goes, not _whether_ it leaves.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How does LLM tool use and function calling work?]] (`#24`): [How does LLM tool use and function calling work?](../ai-agents-and-mcp/how-does-llm-tool-use-and-function-calling-work.md)
+- [[How to prevent Data Exfiltration via Markdown image tags and hidden web beacons in LLM outputs?]] (`#186`): [How to prevent Data Exfiltration via Markdown image tags and hidden web beacons in LLM outputs?](../ai-safety-and-governance/how-to-prevent-data-exfiltration-via-markdown-image-tags-and-hidden-web-beacons-in-llm-outputs.md)
+- [[How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?]] (`#190`): [How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?](../ai-safety-and-governance/how-to-audit-and-secure-model-context-protocol-mcp-servers-against-unauthorized-tool-invocation.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI Safety and Governance](./README.md) · [All topics](../README.md)

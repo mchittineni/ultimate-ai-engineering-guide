@@ -117,11 +117,15 @@ Sanitization is layer one and it is regex over adversarial input, which is a fig
 - Highlight that Markdown image exfiltration requires zero execution permissions—the user's web browser automatically triggers the HTTP GET request.
 - Connect this vulnerability to the OWASP Top 10 for LLM Applications.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is indirect prompt injection and how does it occur when parsing web pages/documents?]] (`#181`): [What is indirect prompt injection and how does it occur when parsing web pages/documents?](../ai-safety-and-governance/what-is-indirect-prompt-injection-and-how-does-it-occur-when-parsing-web-pages-documents.md)
 - [[What is copyright infringement risk in RAG and fine-tuning datasets?]] (`#183`): [What is copyright infringement risk in RAG and fine-tuning datasets?](../ai-safety-and-governance/what-is-copyright-infringement-risk-in-rag-and-fine-tuning-datasets.md)
 - [[How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?]] (`#190`): [How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?](../ai-safety-and-governance/how-to-audit-and-secure-model-context-protocol-mcp-servers-against-unauthorized-tool-invocation.md)
+
+<!-- RELATED:END -->
 
 ---
 
