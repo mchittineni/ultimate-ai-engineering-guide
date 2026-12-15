@@ -48,11 +48,15 @@ Self-identification summary to present in interviews:
 - Align your portfolio and interview answers with the specific role expectations: emphasize system integration and evaluation for AI Engineer/FDE roles vs math and model training for MLE roles.
 - Emphasize cross-functional skills: combining software engineering rigor with AI domain knowledge.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[How to prepare for an AI Engineer coding interview (raw SDK vs frameworks)?]] (`#191`): [How to prepare for an AI Engineer coding interview (raw SDK vs frameworks)?](../interview-experience/how-to-prepare-for-an-ai-engineer-coding-interview-raw-sdk-vs-frameworks.md)
 - [[How to answer scenario questions about trade-offs between RAG and Fine-Tuning?]] (`#194`): [How to answer scenario questions about trade-offs between RAG and Fine-Tuning?](../interview-experience/how-to-answer-scenario-questions-about-trade-offs-between-rag-and-fine-tuning.md)
 - [[How to demonstrate production-grade AI engineering rigor over toy notebook demos?]] (`#198`): [How to demonstrate production-grade AI engineering rigor over toy notebook demos?](../interview-experience/how-to-demonstrate-production-grade-ai-engineering-rigor-over-toy-notebook-demos.md)
+
+<!-- RELATED:END -->
 
 ---
 

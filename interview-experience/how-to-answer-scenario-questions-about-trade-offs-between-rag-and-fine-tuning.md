@@ -49,11 +49,15 @@ For most enterprise applications, I recommend starting with RAG for data groundi
 - Mention **Hybrid RAG + Fine-Tuning**: fine-tuning a small model (Llama 3 8B) on specialized output format syntax, then feeding it retrieved RAG context.
 - Emphasize cost considerations: RAG increases per-request prompt token costs, while fine-tuning increases upfront training compute costs.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[How do soft prompts and prompt tuning differ from discrete text prompts?]] (`#120`): [How do soft prompts and prompt tuning differ from discrete text prompts?](../prompt-engineering/how-do-soft-prompts-and-prompt-tuning-differ-from-discrete-text-prompts.md)
 - [[What is semantic search and how does it differ from traditional keyword search?]] (`#122`): [What is semantic search and how does it differ from traditional keyword search?](../rag-and-vector-databases/what-is-semantic-search-and-how-does-it-differ-from-traditional-keyword-search.md)
 - [[What is dataset formatting for instruction tuning (Alpaca vs ShareGPT formats)?]] (`#141`): [What is dataset formatting for instruction tuning (Alpaca vs ShareGPT formats)?](../fine-tuning-and-adaptation/what-is-dataset-formatting-for-instruction-tuning-alpaca-vs-sharegpt-formats.md)
+
+<!-- RELATED:END -->
 
 ---
 

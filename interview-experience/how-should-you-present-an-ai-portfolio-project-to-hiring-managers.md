@@ -50,6 +50,16 @@ Architecture breakdown structure for resume / portfolio README:
 - Always be ready to answer: _"What broke in production when you deployed this, and how did you debug it?"_
 - Be transparent about token costs and latency bottlenecks encountered during development.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How to structure an AI portfolio project to catch the eye of hiring managers?]] (`#192`): [How to structure an AI portfolio project to catch the eye of hiring managers?](../interview-experience/how-to-structure-an-ai-portfolio-project-to-catch-the-eye-of-hiring-managers.md)
+- [[How do you build a CI/CD prompt regression testing suite?]] (`#41`): [How do you build a CI/CD prompt regression testing suite?](../evaluation-and-testing/how-do-you-build-a-ci-cd-prompt-regression-testing-suite.md)
+- [[How do you implement distributed tracing for multi-step LLM pipelines?]] (`#8`): [How do you implement distributed tracing for multi-step LLM pipelines?](../llmops-and-production-ai/how-do-you-implement-distributed-tracing-for-multi-step-llm-pipelines.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Interview Experience](./README.md) · [All topics](../README.md)
