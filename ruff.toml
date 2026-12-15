@@ -1,0 +1,20 @@
+# Lint config for the stdlib-only scripts in scripts/ and tests/.
+# CI runs `ruff check`; nothing here is needed to run the scripts.
+target-version = "py311"
+line-length = 120
+
+[lint]
+select = ["E", "F", "W", "B", "I", "UP", "SIM", "RUF"]
+ignore = [
+  "E501", # long lines are fine; HTML/CSS template strings cannot wrap
+]
+
+[lint.per-file-ignores]
+# These scripts put scripts/ on sys.path before importing the shared library.
+"scripts/build_knowledge_graph.py" = ["E402", "RUF001"] # RUF001: the zoom-out label is a deliberate U+2212 minus
+"scripts/inject_wikilinks.py" = ["E402", "W293"]
+"scripts/validate_content.py" = ["RUF001"] # the curly apostrophe is matched on purpose
+"tests/*" = ["E402"]
+
+[lint.isort]
+known-first-party = ["lib_content", "generate_indexes", "validate_content", "build_knowledge_graph", "inject_wikilinks"]
