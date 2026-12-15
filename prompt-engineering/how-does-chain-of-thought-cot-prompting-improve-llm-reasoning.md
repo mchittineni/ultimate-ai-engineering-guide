@@ -47,6 +47,16 @@ Final Answer: 112 boxes."""
 - Mention that reasoning models like OpenAI o1/o3 and DeepSeek R1 are explicitly trained via RL to perform internal Chain-of-Thought prior to returning final output tokens.
 - Emphasize that while CoT dramatically increases accuracy on math/logic tasks, it increases output token count, increasing latency and API costs.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is the alignment tax and how does it impact model reasoning?]] (`#46`): [What is the alignment tax and how does it impact model reasoning?](../ai-safety-and-governance/what-is-the-alignment-tax-and-how-does-it-impact-model-reasoning.md)
+- [[How does Plan-and-Solve prompting decompose complex tasks into explicit execution sub-goals?]] (`#136`): [How does Plan-and-Solve prompting decompose complex tasks into explicit execution sub-goals?](../ai-agents-and-mcp/how-does-plan-and-solve-prompting-decompose-complex-tasks-into-explicit-execution-sub-goals.md)
+- [[How does Skeleton-of-Thought (SoT) speed up generation via parallel decoding?]] (`#60`): [How does Skeleton-of-Thought (SoT) speed up generation via parallel decoding?](../prompt-engineering/how-does-skeleton-of-thought-sot-speed-up-generation-via-parallel-decoding.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Prompt Engineering](./README.md) · [All topics](../README.md)

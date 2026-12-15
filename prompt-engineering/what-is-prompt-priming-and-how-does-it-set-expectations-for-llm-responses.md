@@ -57,11 +57,15 @@ payload = build_primed_prompt(
 - Discuss prompt priming in multi-turn applications: reinforcing system rules periodically to avoid prompt drift.
 - Connect prompt priming to token usage governance.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is an agent system prompt and how does it define tool availability?]] (`#135`): [What is an agent system prompt and how does it define tool availability?](../ai-agents-and-mcp/what-is-an-agent-system-prompt-and-how-does-it-define-tool-availability.md)
 - [[What is semantic versioning for prompts and model configurations in production deployments?]] (`#164`): [What is semantic versioning for prompts and model configurations in production deployments?](../llmops-and-production-ai/what-is-semantic-versioning-for-prompts-and-model-configurations-in-production-deployments.md)
 - [[How to prepare for an AI Engineer coding interview (raw SDK vs frameworks)?]] (`#191`): [How to prepare for an AI Engineer coding interview (raw SDK vs frameworks)?](../interview-experience/how-to-prepare-for-an-ai-engineer-coding-interview-raw-sdk-vs-frameworks.md)
+
+<!-- RELATED:END -->
 
 ---
 

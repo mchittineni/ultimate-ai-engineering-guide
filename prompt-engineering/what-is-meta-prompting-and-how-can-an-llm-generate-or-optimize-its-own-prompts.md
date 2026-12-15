@@ -51,11 +51,15 @@ Output an optimized, production-ready system prompt enclosed in <optimized_promp
 - Discuss Automatic Prompt Engineer (APE) and DSPy as frameworks that formalize meta-prompt optimization into code.
 - Highlight using meta-prompting during evaluation suite design to generate diverse benchmark test cases.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[How does Automatic Prompt Engineer (APE) optimize prompt selection using search?]] (`#118`): [How does Automatic Prompt Engineer (APE) optimize prompt selection using search?](../prompt-engineering/how-does-automatic-prompt-engineer-ape-optimize-prompt-selection-using-search.md)
 - [[What is synthetic evaluation dataset generation and when should you use it?]] (`#174`): [What is synthetic evaluation dataset generation and when should you use it?](../evaluation-and-testing/what-is-synthetic-evaluation-dataset-generation-and-when-should-you-use-it.md)
 - [[How does Plan-and-Solve prompting decompose complex tasks into explicit execution sub-goals?]] (`#136`): [How does Plan-and-Solve prompting decompose complex tasks into explicit execution sub-goals?](../ai-agents-and-mcp/how-does-plan-and-solve-prompting-decompose-complex-tasks-into-explicit-execution-sub-goals.md)
+
+<!-- RELATED:END -->
 
 ---
 
