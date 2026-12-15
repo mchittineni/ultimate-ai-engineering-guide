@@ -33,9 +33,9 @@ Hypothesis (LLM Output):    "Company revenue was $5M in Q3."
 
 ### NLI Classification Categories
 
-- **Entailment ($P_{entail}$):** The premise logically proves the hypothesis is true.
-- **Neutral ($P_{neutral}$):** The hypothesis introduces extra un-verifiable details not in the premise.
-- **Contradiction ($P_{contra}$):** The hypothesis directly contradicts the premise (Hallucination!).
+- **Entailment** ($P_{entail}$): The premise logically proves the hypothesis is true.
+- **Neutral** ($P_{neutral}$): The hypothesis introduces extra un-verifiable details not in the premise.
+- **Contradiction** ($P_{contra}$): The hypothesis directly contradicts the premise (Hallucination!).
 
 ## Example
 
