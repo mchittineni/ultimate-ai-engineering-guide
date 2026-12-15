@@ -42,6 +42,16 @@ icl_prompt = "Translate to French:\nEnglish: Hello\nFrench:"
 - Emphasize the core rule of thumb: Use RAG/In-Context Learning to provide **knowledge and dynamic facts**; use Fine-Tuning to teach **format, style, tone, and domain syntax**.
 - Mention PEFT/LoRA as the modern standard for cost-effective fine-tuning.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is the difference between zero-shot and few-shot prompting?]] (`#15`): [What is the difference between zero-shot and few-shot prompting?](../prompt-engineering/what-is-the-difference-between-zero-shot-and-few-shot-prompting.md)
+- [[How does Active Prompting dynamically select the best exemplars for few-shot learning?]] (`#117`): [How does Active Prompting dynamically select the best exemplars for few-shot learning?](../prompt-engineering/how-does-active-prompting-dynamically-select-the-best-exemplars-for-few-shot-learning.md)
+- [[What is the difference between encoder-only, decoder-only, and encoder-decoder LLMs?]] (`#12`): [What is the difference between encoder-only, decoder-only, and encoder-decoder LLMs?](../llm-fundamentals/what-is-the-difference-between-encoder-only-decoder-only-and-encoder-decoder-llms.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Fine-Tuning and Adaptation](./README.md) · [All topics](../README.md)

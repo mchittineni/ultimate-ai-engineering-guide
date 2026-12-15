@@ -73,11 +73,15 @@ print(convert_alpaca_to_sharegpt(alpaca_example))
 - Discuss loss masking in ShareGPT formatting: masking loss computation on `human` turns so the gradient updates calculate cross-entropy loss exclusively on `gpt` assistant responses.
 - Connect dataset formats to ChatML system templates.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is weight merging in LoRA and why does it eliminate inference latency penalties?]] (`#145`): [What is weight merging in LoRA and why does it eliminate inference latency penalties?](../fine-tuning-and-adaptation/what-is-weight-merging-in-lora-and-why-does-it-eliminate-inference-latency-penalties.md)
 - [[How does ORPO perform SFT and alignment in a single step without reference models?]] (`#149`): [How does ORPO perform SFT and alignment in a single step without reference models?](../fine-tuning-and-adaptation/how-does-orpo-perform-sft-and-alignment-in-a-single-step-without-reference-models.md)
 - [[How to answer scenario questions about trade-offs between RAG and Fine-Tuning?]] (`#194`): [How to answer scenario questions about trade-offs between RAG and Fine-Tuning?](../interview-experience/how-to-answer-scenario-questions-about-trade-offs-between-rag-and-fine-tuning.md)
+
+<!-- RELATED:END -->
 
 ---
 

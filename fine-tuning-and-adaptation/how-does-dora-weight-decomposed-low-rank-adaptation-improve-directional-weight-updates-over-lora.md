@@ -68,11 +68,15 @@ class DoRALayer(nn.Module):
 - Highlight that DoRA achieves superior fine-tuning accuracy over standard LoRA on complex tasks (coding, math) at identical rank $r$ sizes.
 - Note that DoRA can also be merged into base model weights for zero-latency inference deployment.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is weight merging in LoRA and why does it eliminate inference latency penalties?]] (`#145`): [What is weight merging in LoRA and why does it eliminate inference latency penalties?](../fine-tuning-and-adaptation/what-is-weight-merging-in-lora-and-why-does-it-eliminate-inference-latency-penalties.md)
 - [[How does ORPO perform SFT and alignment in a single step without reference models?]] (`#149`): [How does ORPO perform SFT and alignment in a single step without reference models?](../fine-tuning-and-adaptation/how-does-orpo-perform-sft-and-alignment-in-a-single-step-without-reference-models.md)
 - [[How does DeepSpeed ZeRO stage 1, 2, and 3 partition optimizer states, gradients, and parameters?]] (`#150`): [How does DeepSpeed ZeRO stage 1, 2, and 3 partition optimizer states, gradients, and parameters?](../fine-tuning-and-adaptation/how-does-deepspeed-zero-stage-1-2-and-3-partition-optimizer-states-gradients-and-parameters.md)
+
+<!-- RELATED:END -->
 
 ---
 
