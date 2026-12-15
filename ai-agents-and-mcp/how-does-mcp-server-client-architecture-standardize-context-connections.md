@@ -55,6 +55,16 @@ JSON-RPC 2.0 payload sent by MCP client to execute a tool:
 - Contrast MCP with traditional OpenAPI custom function calling wrappers: MCP standardizes resource discovery, active tool execution, and prompt templating across vendors.
 - Discuss transport security: stdio for local sandboxed tools vs Streamable HTTP over TLS for remote cloud tools, where you must also validate the `Origin` header and bind local servers to localhost to prevent DNS-rebinding attacks.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?]] (`#190`): [How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?](../ai-safety-and-governance/how-to-audit-and-secure-model-context-protocol-mcp-servers-against-unauthorized-tool-invocation.md)
+- [[What is connection pooling and keep-alive strategy for high-throughput LLM streaming APIs?]] (`#154`): [What is connection pooling and keep-alive strategy for high-throughput LLM streaming APIs?](../ai-system-design/what-is-connection-pooling-and-keep-alive-strategy-for-high-throughput-llm-streaming-apis.md)
+- [[How does MCP handle streaming updates and progress reporting from long-running tools?]] (`#138`): [How does MCP handle streaming updates and progress reporting from long-running tools?](../ai-agents-and-mcp/how-does-mcp-handle-streaming-updates-and-progress-reporting-from-long-running-tools.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI Agents and MCP](./README.md) · [All topics](../README.md)

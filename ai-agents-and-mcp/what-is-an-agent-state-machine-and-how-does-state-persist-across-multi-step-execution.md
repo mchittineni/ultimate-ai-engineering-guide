@@ -65,11 +65,15 @@ print("Serialized State Payload:\n", state.serialize())
 - Highlight thread checkpointing: resuming long-running agent workflows after server crashes or human approvals.
 - Contrast in-memory agent execution with database-backed persistent agent state graphs.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[How do DAG-based Multi-Agent Orchestrators prevent state deadlocks?]] (`#139`): [How do DAG-based Multi-Agent Orchestrators prevent state deadlocks?](../ai-agents-and-mcp/how-do-dag-based-multi-agent-orchestrators-prevent-state-deadlocks.md)
 - [[How to design an enterprise-grade LLM Gateway with dynamic fallback, tenant rate limiting, and cost allocation?]] (`#169`): [How to design an enterprise-grade LLM Gateway with dynamic fallback, tenant rate limiting, and cost allocation?](../llmops-and-production-ai/how-to-design-an-enterprise-grade-llm-gateway-with-dynamic-fallback-tenant-rate-limiting-and-cost-allocation.md)
 - [[How to design an autonomous multi-agent software engineering system in a staff-level interview?]] (`#200`): [How to design an autonomous multi-agent software engineering system in a staff-level interview?](../interview-experience/how-to-design-an-autonomous-multi-agent-software-engineering-system-in-a-staff-level-interview.md)
+
+<!-- RELATED:END -->
 
 ---
 

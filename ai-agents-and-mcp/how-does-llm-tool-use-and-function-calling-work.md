@@ -56,6 +56,16 @@ tool_call_payload = {
 - Note that fine-tuned models (e.g. Claude, GPT-4, Llama 3) have specialized tool-calling tokens to distinguish tool requests from standard text responses.
 - Emphasize validating tool argument JSON schemas (e.g., using Pydantic) prior to executing any tool code.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How do you enforce structured JSON outputs from an LLM?]] (`#17`): [How do you enforce structured JSON outputs from an LLM?](../prompt-engineering/how-do-you-enforce-structured-json-outputs-from-an-llm.md)
+- [[What is data exfiltration via LLM tool calls?]] (`#92`): [What is data exfiltration via LLM tool calls?](../ai-safety-and-governance/what-is-data-exfiltration-via-llm-tool-calls.md)
+- [[What is an agent tool schema and how do parameters get validated before invocation?]] (`#131`): [What is an agent tool schema and how do parameters get validated before invocation?](../ai-agents-and-mcp/what-is-an-agent-tool-schema-and-how-do-parameters-get-validated-before-invocation.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI Agents and MCP](./README.md) · [All topics](../README.md)

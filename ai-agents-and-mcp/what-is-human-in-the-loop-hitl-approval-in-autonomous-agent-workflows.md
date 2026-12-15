@@ -56,11 +56,15 @@ print(execute_agent_step("send_external_email", {"to": "user@acme.com", "body": 
 - Highlight that HITL checkpoints protect against prompt injection attacks that attempt to hijack tool parameters.
 - Discuss state persistence across asynchronous human approval delays (which can take hours or days).
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is model jailbreaking and how do safety classifiers block it?]] (`#184`): [What is model jailbreaking and how do safety classifiers block it?](../ai-safety-and-governance/what-is-model-jailbreaking-and-how-do-safety-classifiers-block-it.md)
 - [[How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?]] (`#190`): [How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?](../ai-safety-and-governance/how-to-audit-and-secure-model-context-protocol-mcp-servers-against-unauthorized-tool-invocation.md)
 - [[How to design an autonomous multi-agent software engineering system in a staff-level interview?]] (`#200`): [How to design an autonomous multi-agent software engineering system in a staff-level interview?](../interview-experience/how-to-design-an-autonomous-multi-agent-software-engineering-system-in-a-staff-level-interview.md)
+
+<!-- RELATED:END -->
 
 ---
 
