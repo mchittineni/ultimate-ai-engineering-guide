@@ -102,7 +102,7 @@ def read_text_safe(path: Path) -> str:
         return path.read_text(encoding="utf-8")
     except Exception:
         try:
-            with open(path, "r", encoding="utf-8", errors="ignore") as f:
+            with open(path, encoding="utf-8", errors="ignore") as f:
                 return f.read()
         except Exception:
             return ""
