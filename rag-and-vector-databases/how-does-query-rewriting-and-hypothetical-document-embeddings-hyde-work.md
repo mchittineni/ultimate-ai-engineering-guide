@@ -53,6 +53,16 @@ def hyde_retrieval(user_query: str, llm_fn, embedder_fn, vector_db):
 - Note that HyDE introduces additional latency (one extra LLM call prior to retrieval).
 - Explain when HyDE excels (complex, open-ended conceptual queries) vs when it fails (exact keyword / SKU part searches).
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How does Agentic Search handle real-time pagination and query refinement?]] (`#137`): [How does Agentic Search handle real-time pagination and query refinement?](../ai-agents-and-mcp/how-does-agentic-search-handle-real-time-pagination-and-query-refinement.md)
+- [[What is meta-prompting and how can an LLM generate or optimize its own prompts?]] (`#113`): [What is meta-prompting and how can an LLM generate or optimize its own prompts?](../prompt-engineering/what-is-meta-prompting-and-how-can-an-llm-generate-or-optimize-its-own-prompts.md)
+- [[What is semantic search and how does it differ from traditional keyword search?]] (`#122`): [What is semantic search and how does it differ from traditional keyword search?](../rag-and-vector-databases/what-is-semantic-search-and-how-does-it-differ-from-traditional-keyword-search.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to RAG and Vector Databases](./README.md) · [All topics](../README.md)

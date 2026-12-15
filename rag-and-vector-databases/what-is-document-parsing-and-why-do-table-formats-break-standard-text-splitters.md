@@ -55,11 +55,15 @@ print("Serialized Table Row Chunk:", serialize_table_rows(headers, [row]))
 - Highlight that garbage-in-garbage-out during document parsing is responsible for over 60% of enterprise RAG failure cases.
 - Discuss multi-modal document processing (passing PDF page screenshots directly to Multimodal Vision LLMs).
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is single-representation vs multi-representation document retrieval?]] (`#124`): [What is single-representation vs multi-representation document retrieval?](../rag-and-vector-databases/what-is-single-representation-vs-multi-representation-document-retrieval.md)
 - [[What is indirect prompt injection and how does it occur when parsing web pages/documents?]] (`#181`): [What is indirect prompt injection and how does it occur when parsing web pages/documents?](../ai-safety-and-governance/what-is-indirect-prompt-injection-and-how-does-it-occur-when-parsing-web-pages-documents.md)
 - [[How to conduct a complete system design interview for a multi-tenant enterprise RAG search platform?]] (`#199`): [How to conduct a complete system design interview for a multi-tenant enterprise RAG search platform?](../interview-experience/how-to-conduct-a-complete-system-design-interview-for-a-multi-tenant-enterprise-rag-search-platform.md)
+
+<!-- RELATED:END -->
 
 ---
 
