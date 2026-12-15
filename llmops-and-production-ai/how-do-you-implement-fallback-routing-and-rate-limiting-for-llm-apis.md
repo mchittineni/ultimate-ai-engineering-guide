@@ -73,6 +73,16 @@ print("Result:", result)
 - Discuss why naive provider fallbacks can break structured output or tool-calling schemas if fallback models don't support identical JSON schemas.
 - Mention cost implications: falling back from a cheaper mini model to a premier model can unexpectedly increase API billing if not monitored.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How do you design a multi-tenant LLM gateway with rate limits?]] (`#79`): [How do you design a multi-tenant LLM gateway with rate limits?](../ai-system-design/how-do-you-design-a-multi-tenant-llm-gateway-with-rate-limits.md)
+- [[What is graceful degradation in AI services when model providers experience downtime?]] (`#155`): [What is graceful degradation in AI services when model providers experience downtime?](../ai-system-design/what-is-graceful-degradation-in-ai-services-when-model-providers-experience-downtime.md)
+- [[What is fallback configuration when primary LLM providers return 5xx errors?]] (`#165`): [What is fallback configuration when primary LLM providers return 5xx errors?](../llmops-and-production-ai/what-is-fallback-configuration-when-primary-llm-providers-return-5xx-errors.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to LLMOps and Production AI](./README.md) · [All topics](../README.md)

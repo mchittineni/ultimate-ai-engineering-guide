@@ -62,16 +62,18 @@ python3 scripts/validate_content.py
 # 2. Regenerate topic indexes and root README stats/TOC
 python3 scripts/generate_indexes.py
 
-# 3. Add cross-topic [[wikilinks]] to any question missing them
+# 3. Rebuild the Related Concepts block in every question
 python3 scripts/inject_wikilinks.py
 
 # 4. Rebuild the published 3D knowledge graph (docs/index.html)
 python3 scripts/build_knowledge_graph.py
 ```
 
-`generate_indexes.py --check` reports drift without writing, which is what CI runs.
+`generate_indexes.py --check` and `inject_wikilinks.py --check` report drift without writing, which is what CI runs.
 
 > **Indexes are generated, never hand-edited.** Topic `README.md` files and the root README's `TOC`/`STATS` blocks are produced from the question files themselves. Editing them by hand is always the wrong move — your change will be overwritten and CI will flag the drift.
+>
+> **Related Concepts blocks are generated too.** Everything between `<!-- RELATED:START -->` and `<!-- RELATED:END -->` is rewritten on each run. New questions get links computed from text similarity. To pick them yourself, add the question's `id` to `CROSS_LINK_MAP` in `scripts/inject_wikilinks.py`.
 
 ## 🚀 Creating a New Question
 

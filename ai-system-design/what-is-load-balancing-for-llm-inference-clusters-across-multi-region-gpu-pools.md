@@ -56,11 +56,15 @@ print("Selected Worker:", select_best_gpu_worker(worker_pool))
 - Discuss prompt prefix awareness: routing requests with shared system prompts to the same inference instance to maximize prefix cache hits.
 - Explain multi-region failover handling during cloud provider GPU quotas or regional outages.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is an LLM router and how does it dynamically direct queries based on complexity?]] (`#153`): [What is an LLM router and how does it dynamically direct queries based on complexity?](../ai-system-design/what-is-an-llm-router-and-how-does-it-dynamically-direct-queries-based-on-complexity.md)
 - [[What is connection pooling and keep-alive strategy for high-throughput LLM streaming APIs?]] (`#154`): [What is connection pooling and keep-alive strategy for high-throughput LLM streaming APIs?](../ai-system-design/what-is-connection-pooling-and-keep-alive-strategy-for-high-throughput-llm-streaming-apis.md)
 - [[How to design an enterprise-grade LLM Gateway with dynamic fallback, tenant rate limiting, and cost allocation?]] (`#169`): [How to design an enterprise-grade LLM Gateway with dynamic fallback, tenant rate limiting, and cost allocation?](../llmops-and-production-ai/how-to-design-an-enterprise-grade-llm-gateway-with-dynamic-fallback-tenant-rate-limiting-and-cost-allocation.md)
+
+<!-- RELATED:END -->
 
 ---
 

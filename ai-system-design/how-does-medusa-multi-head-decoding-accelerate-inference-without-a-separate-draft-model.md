@@ -62,10 +62,15 @@ class MedusaModel(nn.Module):
 - Contrast Medusa with traditional Speculative Decoding: Medusa avoids model memory alignment issues and inter-model tokenizer mismatches.
 - Highlight Tree Attention: verifying multiple speculative candidate branches simultaneously using FlashAttention masks.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
+- [[What is linear attention and how does it attempt to solve quadratic complexity?]] (`#107`): [What is linear attention and how does it attempt to solve quadratic complexity?](../llm-fundamentals/what-is-linear-attention-and-how-does-it-attempt-to-solve-quadratic-complexity.md)
 - [[How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?]] (`#159`): [How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?](../ai-system-design/how-does-vllm-pagedattention-manage-virtual-memory-pages-to-eliminate-kv-cache-fragmentation.md)
 - [[How to lead an ambiguous AI system design interview from requirements to architecture?]] (`#196`): [How to lead an ambiguous AI system design interview from requirements to architecture?](../interview-experience/how-to-lead-an-ambiguous-ai-system-design-interview-from-requirements-to-architecture.md)
+
+<!-- RELATED:END -->
 
 ---
 

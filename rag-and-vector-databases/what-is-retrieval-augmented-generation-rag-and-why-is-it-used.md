@@ -56,6 +56,16 @@ Answer:"""
 - Emphasize that RAG is much cheaper and faster to update than model fine-tuning when knowledge changes frequently.
 - Highlight the trade-off: RAG is limited by context window sizes, retrieval accuracy, and chunking quality.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is hallucination and what are its primary causes?]] (`#93`): [What is hallucination and what are its primary causes?](../ai-safety-and-governance/what-is-hallucination-and-what-are-its-primary-causes.md)
+- [[How to answer scenario questions about trade-offs between RAG and Fine-Tuning?]] (`#194`): [How to answer scenario questions about trade-offs between RAG and Fine-Tuning?](../interview-experience/how-to-answer-scenario-questions-about-trade-offs-between-rag-and-fine-tuning.md)
+- [[What is the difference between pre-training, fine-tuning, and in-context learning?]] (`#27`): [What is the difference between pre-training, fine-tuning, and in-context learning?](../fine-tuning-and-adaptation/what-is-the-difference-between-pre-training-fine-tuning-and-in-context-learning.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to RAG and Vector Databases](./README.md) · [All topics](../README.md)

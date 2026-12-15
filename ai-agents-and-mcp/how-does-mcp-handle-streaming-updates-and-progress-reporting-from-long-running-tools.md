@@ -74,11 +74,15 @@ send_mcp_progress(progress_token=42, current=50, total=100, msg="Processing batc
 - Contrast MCP `stdio` local process streaming with MCP `SSE` remote web socket streaming.
 - Highlight how progress reporting improves user experience in IDE assistants (Claude Desktop / VS Code AI extensions).
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is synchronous vs asynchronous tool execution in AI agents?]] (`#134`): [What is synchronous vs asynchronous tool execution in AI agents?](../ai-agents-and-mcp/what-is-synchronous-vs-asynchronous-tool-execution-in-ai-agents.md)
 - [[What is connection pooling and keep-alive strategy for high-throughput LLM streaming APIs?]] (`#154`): [What is connection pooling and keep-alive strategy for high-throughput LLM streaming APIs?](../ai-system-design/what-is-connection-pooling-and-keep-alive-strategy-for-high-throughput-llm-streaming-apis.md)
 - [[How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?]] (`#190`): [How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?](../ai-safety-and-governance/how-to-audit-and-secure-model-context-protocol-mcp-servers-against-unauthorized-tool-invocation.md)
+
+<!-- RELATED:END -->
 
 ---
 

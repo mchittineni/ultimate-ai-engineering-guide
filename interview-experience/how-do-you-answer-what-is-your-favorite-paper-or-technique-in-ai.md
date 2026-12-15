@@ -49,6 +49,16 @@ Sample answer outline for **Group Relative Policy Optimization (GRPO)**:
 - Pick a paper you genuinely understand deeply; interviewers will follow up with mathematical or implementation questions.
 - Connect the paper's theoretical contribution directly to real-world inference or training efficiency.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How does speculative decoding speed up LLM inference?]] (`#34`): [How does speculative decoding speed up LLM inference?](../ai-system-design/how-does-speculative-decoding-speed-up-llm-inference.md)
+- [[How does Direct Preference Optimization (DPO) differ from RLHF?]] (`#29`): [How does Direct Preference Optimization (DPO) differ from RLHF?](../fine-tuning-and-adaptation/how-does-direct-preference-optimization-dpo-differ-from-rlhf.md)
+- [[How does FlashAttention optimize memory and speed via tiling?]] (`#55`): [How does FlashAttention optimize memory and speed via tiling?](../llm-fundamentals/how-does-flashattention-optimize-memory-and-speed-via-tiling.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Interview Experience](./README.md) · [All topics](../README.md)

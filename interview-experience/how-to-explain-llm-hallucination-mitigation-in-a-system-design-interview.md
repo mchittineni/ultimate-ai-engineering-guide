@@ -50,11 +50,15 @@ Summary matrix to outline on a whiteboard during system design interviews:
 - Quantify impact: _"By implementing RAG grounding paired with NLI guardrails, we reduced production hallucination rate from 8.5% down to under 0.3%."_
 - Connect hallucination mitigation to user trust and safety SLAs.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is negative prompting and how do you instruct models what not to do?]] (`#112`): [What is negative prompting and how do you instruct models what not to do?](../prompt-engineering/what-is-negative-prompting-and-how-do-you-instruct-models-what-not-to-do.md)
 - [[How to measure model hallucination rate using NLI (Natural Language Inference) entailment models?]] (`#176`): [How to measure model hallucination rate using NLI (Natural Language Inference) entailment models?](../evaluation-and-testing/how-to-measure-model-hallucination-rate-using-nli-natural-language-inference-entailment-models.md)
 - [[How to build an automated RAG evaluation harness measuring Context Precision and Recall?]] (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
+
+<!-- RELATED:END -->
 
 ---
 

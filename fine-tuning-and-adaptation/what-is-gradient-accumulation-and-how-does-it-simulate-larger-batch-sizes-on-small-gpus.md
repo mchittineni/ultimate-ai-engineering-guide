@@ -58,11 +58,15 @@ for step, (inputs, targets) in enumerate(dataset_loader):
 - Emphasize dividing the loss by `accumulation_steps` before `loss.backward()` so accumulated gradients represent the true mathematical average across the full effective batch.
 - Discuss how gradient accumulation trades compute time for VRAM memory.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is learning rate scheduling (cosine decay) during LLM fine-tuning?]] (`#142`): [What is learning rate scheduling (cosine decay) during LLM fine-tuning?](../fine-tuning-and-adaptation/what-is-learning-rate-scheduling-cosine-decay-during-llm-fine-tuning.md)
 - [[What is mixed precision training (FP16 vs BF16) and why is BF16 preferred on modern GPUs?]] (`#144`): [What is mixed precision training (FP16 vs BF16) and why is BF16 preferred on modern GPUs?](../fine-tuning-and-adaptation/what-is-mixed-precision-training-fp16-vs-bf16-and-why-is-bf16-preferred-on-modern-gpus.md)
 - [[How does DeepSpeed ZeRO stage 1, 2, and 3 partition optimizer states, gradients, and parameters?]] (`#150`): [How does DeepSpeed ZeRO stage 1, 2, and 3 partition optimizer states, gradients, and parameters?](../fine-tuning-and-adaptation/how-does-deepspeed-zero-stage-1-2-and-3-partition-optimizer-states-gradients-and-parameters.md)
+
+<!-- RELATED:END -->
 
 ---
 

@@ -52,6 +52,16 @@ User Query: What is the weather in Seattle?
 - Emphasize that indirect prompt injection is a critical vulnerability in autonomous AI agents with web browsing or email access.
 - Mention mitigation: using XML tags (`<user_input>...</user_input>`) and separate classifier guardrails (e.g. Llama Guard) to inspect untrusted inputs.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is indirect prompt injection and how does it occur when parsing web pages/documents?]] (`#181`): [What is indirect prompt injection and how does it occur when parsing web pages/documents?](../ai-safety-and-governance/what-is-indirect-prompt-injection-and-how-does-it-occur-when-parsing-web-pages-documents.md)
+- [[What is a system prompt and how does it steer model behavior?]] (`#56`): [What is a system prompt and how does it steer model behavior?](../prompt-engineering/what-is-a-system-prompt-and-how-does-it-steer-model-behavior.md)
+- [[What is system prompt exfiltration and how to prevent it?]] (`#91`): [What is system prompt exfiltration and how to prevent it?](../ai-safety-and-governance/what-is-system-prompt-exfiltration-and-how-to-prevent-it.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI Safety and Governance](./README.md) · [All topics](../README.md)

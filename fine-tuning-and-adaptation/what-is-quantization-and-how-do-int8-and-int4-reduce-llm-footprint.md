@@ -61,6 +61,16 @@ print("Dequantized approximation:", w_int8.float() * scale)
 - Distinguish Post-Training Quantization (PTQ, e.g. AWQ, GPTQ, GGUF) from Quantization-Aware Training (QAT).
 - Explain how 4-bit quantization (NF4 in QLoRA) allows fine-tuning a ~65-70B model on a single 48GB GPU — the headline result of the QLoRA paper, which fine-tuned a 65B model in that footprint. Note that this is weight-only quantization for training: the frozen base sits in NF4 while the LoRA adapters and gradients stay in 16-bit.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is GPU VRAM bandwidth and why is decoding memory-bound?]] (`#78`): [What is GPU VRAM bandwidth and why is decoding memory-bound?](../ai-system-design/what-is-gpu-vram-bandwidth-and-why-is-decoding-memory-bound.md)
+- [[How does GGUF format enable quantization and CPU/GPU offloading in llama.cpp?]] (`#147`): [How does GGUF format enable quantization and CPU/GPU offloading in llama.cpp?](../fine-tuning-and-adaptation/how-does-gguf-format-enable-quantization-and-cpu-gpu-offloading-in-llama-cpp.md)
+- [[What is mixed precision training (FP16 vs BF16) and why is BF16 preferred on modern GPUs?]] (`#144`): [What is mixed precision training (FP16 vs BF16) and why is BF16 preferred on modern GPUs?](../fine-tuning-and-adaptation/what-is-mixed-precision-training-fp16-vs-bf16-and-why-is-bf16-preferred-on-modern-gpus.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Fine-Tuning and Adaptation](./README.md) · [All topics](../README.md)

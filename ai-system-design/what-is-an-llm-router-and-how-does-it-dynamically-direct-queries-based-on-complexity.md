@@ -58,11 +58,15 @@ print("Routing Complex Query:", route_user_query("Write a Python script to compu
 - Discuss RouteLLM (open-source benchmark and routing library).
 - Emphasize tracking accuracy vs cost Pareto frontiers when tuning router confidence thresholds.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[How does Directional Stimulus Prompting guide LLMs toward specific output aspects?]] (`#116`): [How does Directional Stimulus Prompting guide LLMs toward specific output aspects?](../prompt-engineering/how-does-directional-stimulus-prompting-guide-llms-toward-specific-output-aspects.md)
 - [[What is load balancing for LLM inference clusters across multi-region GPU pools?]] (`#151`): [What is load balancing for LLM inference clusters across multi-region GPU pools?](../ai-system-design/what-is-load-balancing-for-llm-inference-clusters-across-multi-region-gpu-pools.md)
 - [[How to design an enterprise-grade LLM Gateway with dynamic fallback, tenant rate limiting, and cost allocation?]] (`#169`): [How to design an enterprise-grade LLM Gateway with dynamic fallback, tenant rate limiting, and cost allocation?](../llmops-and-production-ai/how-to-design-an-enterprise-grade-llm-gateway-with-dynamic-fallback-tenant-rate-limiting-and-cost-allocation.md)
+
+<!-- RELATED:END -->
 
 ---
 

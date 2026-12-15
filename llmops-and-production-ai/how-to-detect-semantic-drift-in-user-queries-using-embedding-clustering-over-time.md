@@ -60,11 +60,15 @@ print(f"Detected Semantic Drift Score: {calculate_centroid_drift(base_vecs, curr
 - Explain how detecting semantic drift triggers automated golden dataset updates and prompt fine-tuning.
 - Connect semantic drift detection to production observability platforms like Arize and Phoenix.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is an embedding model and how does vector dimension affect search quality?]] (`#121`): [What is an embedding model and how does vector dimension affect search quality?](../rag-and-vector-databases/what-is-an-embedding-model-and-how-does-vector-dimension-affect-search-quality.md)
 - [[How to build a continuous evaluation pipeline sampling production traces for human review?]] (`#168`): [How to build a continuous evaluation pipeline sampling production traces for human review?](../llmops-and-production-ai/how-to-build-a-continuous-evaluation-pipeline-sampling-production-traces-for-human-review.md)
 - [[How to build an automated RAG evaluation harness measuring Context Precision and Recall?]] (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
+
+<!-- RELATED:END -->
 
 ---
 

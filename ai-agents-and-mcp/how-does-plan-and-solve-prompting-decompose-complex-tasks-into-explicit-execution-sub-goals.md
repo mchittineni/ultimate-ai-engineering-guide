@@ -54,11 +54,15 @@ def plan_and_solve_pipeline(user_goal: str, planner_fn, executor_fn):
 - Contrast Plan-and-Solve with ReAct: Plan-and-Solve excels at structured multi-step batch tasks, while ReAct excels at open-ended exploratory investigation.
 - Connect Plan-and-Solve to LangChain / AutoGen Plan-and-Execute agent architectures.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[How does Graph-of-Thoughts (GoT) extend Tree-of-Thoughts for arbitrary network reasoning?]] (`#119`): [How does Graph-of-Thoughts (GoT) extend Tree-of-Thoughts for arbitrary network reasoning?](../prompt-engineering/how-does-graph-of-thoughts-got-extend-tree-of-thoughts-for-arbitrary-network-reasoning.md)
 - [[How do DAG-based Multi-Agent Orchestrators prevent state deadlocks?]] (`#139`): [How do DAG-based Multi-Agent Orchestrators prevent state deadlocks?](../ai-agents-and-mcp/how-do-dag-based-multi-agent-orchestrators-prevent-state-deadlocks.md)
 - [[How to design an autonomous multi-agent software engineering system in a staff-level interview?]] (`#200`): [How to design an autonomous multi-agent software engineering system in a staff-level interview?](../interview-experience/how-to-design-an-autonomous-multi-agent-software-engineering-system-in-a-staff-level-interview.md)
+
+<!-- RELATED:END -->
 
 ---
 

@@ -49,6 +49,16 @@ Structured response framework summary table to use in interviews:
 - Avoid absolutes like _"I solved hallucinations"_. Quote a measured before/after instead — _"faithfulness on our 200-case eval set went from 0.88 to 0.97, and unsupported-claim rate from 12% to under 1%"_ — and name the eval set, its size, and who labelled it. Use **your own** numbers: an interviewer's next question is always "how did you measure that?", and a borrowed figure collapses immediately.
 - Be ready to explain Ragas faithfulness evaluation metrics, including that the judge itself needs validating against human labels before you trust its numbers.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is hallucination and what are its primary causes?]] (`#93`): [What is hallucination and what are its primary causes?](../ai-safety-and-governance/what-is-hallucination-and-what-are-its-primary-causes.md)
+- [[What is faithfulness vs answer relevance in LLM evals?]] (`#87`): [What is faithfulness vs answer relevance in LLM evals?](../evaluation-and-testing/what-is-faithfulness-vs-answer-relevance-in-llm-evals.md)
+- [[What is Retrieval-Augmented Generation (RAG) and why is it used?]] (`#19`): [What is Retrieval-Augmented Generation (RAG) and why is it used?](../rag-and-vector-databases/what-is-retrieval-augmented-generation-rag-and-why-is-it-used.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Interview Experience](./README.md) · [All topics](../README.md)

@@ -61,11 +61,15 @@ Whiteboard architecture blueprint summary:
 - Cover every phase of the architecture systematically without skipping security or observability.
 - Highlight scaling bottlenecks (e.g. KV cache VRAM pressure under peak concurrent user load) and how PagedAttention solves them.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is document metadata filtering in vector databases?]] (`#123`): [What is document metadata filtering in vector databases?](../rag-and-vector-databases/what-is-document-metadata-filtering-in-vector-databases.md)
 - [[How does Reciprocal Rank Fusion (RRF) combine scores from sparse and dense retrievers?]] (`#127`): [How does Reciprocal Rank Fusion (RRF) combine scores from sparse and dense retrievers?](../rag-and-vector-databases/how-does-reciprocal-rank-fusion-rrf-combine-scores-from-sparse-and-dense-retrievers.md)
 - [[How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?]] (`#159`): [How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?](../ai-system-design/how-does-vllm-pagedattention-manage-virtual-memory-pages-to-eliminate-kv-cache-fragmentation.md)
+
+<!-- RELATED:END -->
 
 ---
 

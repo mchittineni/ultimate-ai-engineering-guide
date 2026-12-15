@@ -106,11 +106,15 @@ def mcp_secure_tool_wrapper(
 - Know that tool descriptions are attack surface, not documentation. They enter the model's context, so they must be reviewed, hashed, and diffed like code.
 - Say Streamable HTTP, not SSE. Naming the deprecated transport is a quick signal that you last read the spec a long time ago.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is an agent tool schema and how do parameters get validated before invocation?]] (`#131`): [What is an agent tool schema and how do parameters get validated before invocation?](../ai-agents-and-mcp/what-is-an-agent-tool-schema-and-how-do-parameters-get-validated-before-invocation.md)
 - [[How does MCP handle streaming updates and progress reporting from long-running tools?]] (`#138`): [How does MCP handle streaming updates and progress reporting from long-running tools?](../ai-agents-and-mcp/how-does-mcp-handle-streaming-updates-and-progress-reporting-from-long-running-tools.md)
 - [[How do sandbox execution environments secure Code Interpreter tools?]] (`#140`): [How do sandbox execution environments secure Code Interpreter tools?](../ai-agents-and-mcp/how-do-sandbox-execution-environments-secure-code-interpreter-tools.md)
+
+<!-- RELATED:END -->
 
 ---
 

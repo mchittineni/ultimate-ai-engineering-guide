@@ -50,6 +50,16 @@ print("Sparse non-zero count:", len(sparse_vector))
 - Highlight that dense vectors struggle with exact string searches (e.g., part numbers like `"ERR-9021"`), whereas sparse vectors excel.
 - Explain how hybrid search uses Reciprocal Rank Fusion (RRF) to merge dense and sparse result lists.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How does hybrid search combine BM25 and vector embeddings?]] (`#21`): [How does hybrid search combine BM25 and vector embeddings?](../rag-and-vector-databases/how-does-hybrid-search-combine-bm25-and-vector-embeddings.md)
+- [[What is semantic search and how does it differ from traditional keyword search?]] (`#122`): [What is semantic search and how does it differ from traditional keyword search?](../rag-and-vector-databases/what-is-semantic-search-and-how-does-it-differ-from-traditional-keyword-search.md)
+- [[How does semantic caching reduce LLM API latency and cost?]] (`#32`): [How does semantic caching reduce LLM API latency and cost?](../ai-system-design/how-does-semantic-caching-reduce-llm-api-latency-and-cost.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to RAG and Vector Databases](./README.md) · [All topics](../README.md)

@@ -93,6 +93,16 @@ model.print_trainable_parameters()
 - Understand the relationship between rank $r$ and scaling factor $\alpha$: $\alpha$ controls the learning rate multiplier for adapter updates. Setting $\alpha = 2r$ is a common empirical default.
 - Know which modules to target: targeting all linear projections (`q_proj`, `k_proj`, `v_proj`, `o_proj`, `gate_proj`, `up_proj`, `down_proj`) yields better task adaptation than targeting attention projections alone.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is quantization and how do INT8 and INT4 reduce LLM footprint?]] (`#28`): [What is quantization and how do INT8 and INT4 reduce LLM footprint?](../fine-tuning-and-adaptation/what-is-quantization-and-how-do-int8-and-int4-reduce-llm-footprint.md)
+- [[What is LoRA rank r and alpha scaling factor?]] (`#73`): [What is LoRA rank r and alpha scaling factor?](../fine-tuning-and-adaptation/what-is-lora-rank-r-and-alpha-scaling-factor.md)
+- [[How do soft prompts and prompt tuning differ from discrete text prompts?]] (`#120`): [How do soft prompts and prompt tuning differ from discrete text prompts?](../prompt-engineering/how-do-soft-prompts-and-prompt-tuning-differ-from-discrete-text-prompts.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Fine-Tuning and Adaptation](./README.md) · [All topics](../README.md)

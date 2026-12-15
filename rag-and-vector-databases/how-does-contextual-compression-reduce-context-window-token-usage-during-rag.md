@@ -55,11 +55,15 @@ def compress_context_by_sentence(query_vec: list[float], chunk_text: str, embedd
 - Highlight latency trade-offs: contextual compression adds minor processing latency before the main LLM call, but saves token costs and improves generation precision.
 - Connect contextual compression to solving the "Lost in the Middle" phenomenon.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is context window truncation and how do you handle overflow gracefully?]] (`#115`): [What is context window truncation and how do you handle overflow gracefully?](../prompt-engineering/what-is-context-window-truncation-and-how-do-you-handle-overflow-gracefully.md)
 - [[What is prefix caching (prompt caching) and how does it eliminate redundant KV computation?]] (`#152`): [What is prefix caching (prompt caching) and how does it eliminate redundant KV computation?](../ai-system-design/what-is-prefix-caching-prompt-caching-and-how-does-it-eliminate-redundant-kv-computation.md)
 - [[How to build an automated RAG evaluation harness measuring Context Precision and Recall?]] (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
+
+<!-- RELATED:END -->
 
 ---
 

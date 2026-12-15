@@ -50,6 +50,16 @@ print("\nDecoder Attention Mask:\n", decoder_mask)
 - Emphasize that modern LLM applications predominantly use decoder-only architectures, whereas dense retrieval embedding models for RAG typically rely on encoder-only architectures.
 - Mention cross-attention as the key mechanism connecting the encoder outputs to the decoder in sequence-to-sequence models like T5.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How does model distillation transfer knowledge from teacher to student?]] (`#74`): [How does model distillation transfer knowledge from teacher to student?](../fine-tuning-and-adaptation/how-does-model-distillation-transfer-knowledge-from-teacher-to-student.md)
+- [[What is an embedding model and how does vector dimension affect search quality?]] (`#121`): [What is an embedding model and how does vector dimension affect search quality?](../rag-and-vector-databases/what-is-an-embedding-model-and-how-does-vector-dimension-affect-search-quality.md)
+- [[What is the difference between pre-training, fine-tuning, and in-context learning?]] (`#27`): [What is the difference between pre-training, fine-tuning, and in-context learning?](../fine-tuning-and-adaptation/what-is-the-difference-between-pre-training-fine-tuning-and-in-context-learning.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to LLM Fundamentals](./README.md) · [All topics](../README.md)

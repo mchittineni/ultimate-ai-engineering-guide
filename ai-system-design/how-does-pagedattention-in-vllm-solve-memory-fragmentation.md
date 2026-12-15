@@ -62,6 +62,16 @@ class PagedKVCacheManager:
 - Highlight that PagedAttention enables up to $2-4\times$ throughput increases in inference serving engines like vLLM and TensorRT-LLM.
 - Mention copy-on-write mechanics for parallel sampling and prompt prefix caching.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is KV Cache and how does it speed up inference?]] (`#1`): [What is KV Cache and how does it speed up inference?](../llm-fundamentals/what-is-kv-cache-and-how-does-it-speed-up-inference.md)
+- [[How does Grouped-Query Attention (GQA) differ from Multi-Head Attention (MHA)?]] (`#2`): [How does Grouped-Query Attention (GQA) differ from Multi-Head Attention (MHA)?](../llm-fundamentals/how-does-grouped-query-attention-gqa-differ-from-multi-head-attention-mha.md)
+- [[How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?]] (`#159`): [How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?](../ai-system-design/how-does-vllm-pagedattention-manage-virtual-memory-pages-to-eliminate-kv-cache-fragmentation.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI System Design](./README.md) · [All topics](../README.md)

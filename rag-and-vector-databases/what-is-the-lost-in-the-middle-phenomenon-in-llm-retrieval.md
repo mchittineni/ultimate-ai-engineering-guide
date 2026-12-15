@@ -73,6 +73,16 @@ Verify the invariant when you write this yourself: rank 1 must land at an edge. 
 - Discuss why sending 50 retrieved chunks into a 128K context window can degrade accuracy compared to sending 5 highly refined chunks.
 - Connect this to reranker optimization in RAG pipelines.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is a context window and how does it limit LLM processing?]] (`#53`): [What is a context window and how does it limit LLM processing?](../llm-fundamentals/what-is-a-context-window-and-how-does-it-limit-llm-processing.md)
+- [[What is context window truncation and how do you handle overflow gracefully?]] (`#115`): [What is context window truncation and how do you handle overflow gracefully?](../prompt-engineering/what-is-context-window-truncation-and-how-do-you-handle-overflow-gracefully.md)
+- [[How do cross-encoder rerankers and late-interaction (ColBERT) models work?]] (`#22`): [How do cross-encoder rerankers and late-interaction (ColBERT) models work?](../rag-and-vector-databases/how-do-cross-encoder-rerankers-and-late-interaction-colbert-models-work.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to RAG and Vector Databases](./README.md) · [All topics](../README.md)

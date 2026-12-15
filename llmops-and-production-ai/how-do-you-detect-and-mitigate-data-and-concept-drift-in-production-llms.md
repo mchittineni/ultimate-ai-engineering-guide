@@ -55,6 +55,16 @@ print("Centroid Drift Distance:", detect_embedding_centroid_drift(base, curr))
 - Discuss provider model versioning: pinning explicit model checkpoint dates (e.g., `gpt-4o-2024-08-06`) instead of using dynamic aliases (`gpt-4o`) to eliminate vendor model behavioral drift.
 - Highlight updating RAG vector indexes dynamically to resolve concept drift without needing model retraining.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How to detect semantic drift in user queries using embedding clustering over time?]] (`#167`): [How to detect semantic drift in user queries using embedding clustering over time?](../llmops-and-production-ai/how-to-detect-semantic-drift-in-user-queries-using-embedding-clustering-over-time.md)
+- [[How to build a continuous evaluation pipeline sampling production traces for human review?]] (`#168`): [How to build a continuous evaluation pipeline sampling production traces for human review?](../llmops-and-production-ai/how-to-build-a-continuous-evaluation-pipeline-sampling-production-traces-for-human-review.md)
+- [[How does semantic caching reduce LLM API latency and cost?]] (`#32`): [How does semantic caching reduce LLM API latency and cost?](../ai-system-design/how-does-semantic-caching-reduce-llm-api-latency-and-cost.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to LLMOps and Production AI](./README.md) · [All topics](../README.md)

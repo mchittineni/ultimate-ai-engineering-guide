@@ -60,6 +60,16 @@ print("RRF Combined Results:", reciprocal_rank_fusion(dense, sparse))
 - Note that modern vector databases (e.g., Qdrant, Pinecone, Milvus, Weaviate) offer native hybrid search with built-in RRF.
 - Mention combining hybrid search with a cross-encoder reranker for maximum retrieval precision.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How does Reciprocal Rank Fusion (RRF) combine scores from sparse and dense retrievers?]] (`#127`): [How does Reciprocal Rank Fusion (RRF) combine scores from sparse and dense retrievers?](../rag-and-vector-databases/how-does-reciprocal-rank-fusion-rrf-combine-scores-from-sparse-and-dense-retrievers.md)
+- [[How do dense and sparse vector embeddings differ?]] (`#20`): [How do dense and sparse vector embeddings differ?](../rag-and-vector-databases/how-do-dense-and-sparse-vector-embeddings-differ.md)
+- [[How to build an automated RAG evaluation harness measuring Context Precision and Recall?]] (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to RAG and Vector Databases](./README.md) · [All topics](../README.md)

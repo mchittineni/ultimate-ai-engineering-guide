@@ -60,10 +60,15 @@ for step in range(5):
 - Emphasize typical LLM fine-tuning learning rates: $1\text{e-}4 - 3\text{e-}4$ for LoRA fine-tuning vs $1\text{e-}5 - 2\text{e-}5$ for full parameter SFT.
 - Discuss warmup ratios (typically $3\% - 5\%$ of total training steps).
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
+- [[What is a logit and how is it converted to token probabilities via Softmax?]] (`#103`): [What is a logit and how is it converted to token probabilities via Softmax?](../llm-fundamentals/what-is-a-logit-and-how-is-it-converted-to-token-probabilities-via-softmax.md)
 - [[What is gradient accumulation and how does it simulate larger batch sizes on small GPUs?]] (`#143`): [What is gradient accumulation and how does it simulate larger batch sizes on small GPUs?](../fine-tuning-and-adaptation/what-is-gradient-accumulation-and-how-does-it-simulate-larger-batch-sizes-on-small-gpus.md)
 - [[How does DeepSpeed ZeRO stage 1, 2, and 3 partition optimizer states, gradients, and parameters?]] (`#150`): [How does DeepSpeed ZeRO stage 1, 2, and 3 partition optimizer states, gradients, and parameters?](../fine-tuning-and-adaptation/how-does-deepspeed-zero-stage-1-2-and-3-partition-optimizer-states-gradients-and-parameters.md)
+
+<!-- RELATED:END -->
 
 ---
 

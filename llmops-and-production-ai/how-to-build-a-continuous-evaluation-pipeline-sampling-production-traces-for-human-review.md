@@ -63,11 +63,15 @@ def should_sample_for_human_review(trace: dict, sample_rate: float = 0.01) -> bo
 - Discuss data privacy compliance: redacting PII and sensitive user tokens prior to placing traces in human review queues.
 - Connect continuous evaluation sampling to active learning data flywheels.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[How does Active Prompting dynamically select the best exemplars for few-shot learning?]] (`#117`): [How does Active Prompting dynamically select the best exemplars for few-shot learning?](../prompt-engineering/how-does-active-prompting-dynamically-select-the-best-exemplars-for-few-shot-learning.md)
 - [[How to detect semantic drift in user queries using embedding clustering over time?]] (`#167`): [How to detect semantic drift in user queries using embedding clustering over time?](../llmops-and-production-ai/how-to-detect-semantic-drift-in-user-queries-using-embedding-clustering-over-time.md)
 - [[What is human evaluation (RLHF human rating) and how do you design annotation rubrics?]] (`#175`): [What is human evaluation (RLHF human rating) and how do you design annotation rubrics?](../evaluation-and-testing/what-is-human-evaluation-rlhf-human-rating-and-how-do-you-design-annotation-rubrics.md)
+
+<!-- RELATED:END -->
 
 ---
 

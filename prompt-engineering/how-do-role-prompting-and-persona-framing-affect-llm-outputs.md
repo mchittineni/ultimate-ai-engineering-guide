@@ -64,6 +64,16 @@ def add(a, b): return a + b"""
 - Highlight that role prompting shapes response style at zero infrastructure cost — no fine-tuning, no retrieval — but say plainly that it is not a hallucination fix. Claiming a persona makes a model more accurate is a common way to lose credibility in an interview.
 - Warn against persona drift during multi-turn chats; system prompts must reinforce the persona across long conversation histories.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is an agent system prompt and how does it define tool availability?]] (`#135`): [What is an agent system prompt and how does it define tool availability?](../ai-agents-and-mcp/what-is-an-agent-system-prompt-and-how-does-it-define-tool-availability.md)
+- [[What is model jailbreaking and how do safety classifiers block it?]] (`#184`): [What is model jailbreaking and how do safety classifiers block it?](../ai-safety-and-governance/what-is-model-jailbreaking-and-how-do-safety-classifiers-block-it.md)
+- [[What is prompt priming and how does it set expectations for LLM responses?]] (`#111`): [What is prompt priming and how does it set expectations for LLM responses?](../prompt-engineering/what-is-prompt-priming-and-how-does-it-set-expectations-for-llm-responses.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Prompt Engineering](./README.md) · [All topics](../README.md)

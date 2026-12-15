@@ -58,6 +58,16 @@ Project repository layout for a top-tier take-home submission:
 - Include a live working demo link (e.g. deployed on Streamlit/HuggingFace Spaces/Vercel) alongside the repository.
 - Explicitly document what you _would_ build next if given more time (e.g. fine-tuning, continuous batching, disaggregated prefill).
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How do you build a CI/CD prompt regression testing suite?]] (`#41`): [How do you build a CI/CD prompt regression testing suite?](../evaluation-and-testing/how-do-you-build-a-ci-cd-prompt-regression-testing-suite.md)
+- [[How do you implement distributed tracing for multi-step LLM pipelines?]] (`#8`): [How do you implement distributed tracing for multi-step LLM pipelines?](../llmops-and-production-ai/how-do-you-implement-distributed-tracing-for-multi-step-llm-pipelines.md)
+- [[How do you implement fallback routing and rate limiting for LLM APIs?]] (`#37`): [How do you implement fallback routing and rate limiting for LLM APIs?](../llmops-and-production-ai/how-do-you-implement-fallback-routing-and-rate-limiting-for-llm-apis.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Interview Experience](./README.md) · [All topics](../README.md)

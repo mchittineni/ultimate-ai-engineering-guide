@@ -94,6 +94,16 @@ Final Answer: The age of the current President of France multiplied by 2 is 96.
 - Contrast ReAct with pure zero-shot tool calling (Function Calling API): ReAct explicitly surfaces reasoning tokens prior to tool execution, improving tool argument selection accuracy.
 - Discuss common failure modes: infinite loops (model repeatedly trying broken tools), context window overflow from long observation outputs, and high API costs.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is the ReAct loop (Thought, Action, Observation)?]] (`#66`): [What is the ReAct loop (Thought, Action, Observation)?](../ai-agents-and-mcp/what-is-the-react-loop-thought-action-observation.md)
+- [[How does LLM tool use and function calling work?]] (`#24`): [How does LLM tool use and function calling work?](../ai-agents-and-mcp/how-does-llm-tool-use-and-function-calling-work.md)
+- [[How does Plan-and-Solve prompting decompose complex tasks into explicit execution sub-goals?]] (`#136`): [How does Plan-and-Solve prompting decompose complex tasks into explicit execution sub-goals?](../ai-agents-and-mcp/how-does-plan-and-solve-prompting-decompose-complex-tasks-into-explicit-execution-sub-goals.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Prompt Engineering](./README.md) · [All topics](../README.md)

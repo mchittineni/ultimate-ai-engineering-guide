@@ -63,11 +63,15 @@ print("Merged W_merged shape (Identical shape!):", W_merged.shape)
 - Highlight PEFT's `model.merge_and_unload()` method in HuggingFace.
 - Contrast merged deployments (single specialized model) with unmerged multi-tenant LoRA serving (dynamically swapping low-rank adapters per request on a single shared base model).
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[How do soft prompts and prompt tuning differ from discrete text prompts?]] (`#120`): [How do soft prompts and prompt tuning differ from discrete text prompts?](../prompt-engineering/how-do-soft-prompts-and-prompt-tuning-differ-from-discrete-text-prompts.md)
 - [[How does DoRA (Weight-Decomposed Low-Rank Adaptation) improve directional weight updates over LoRA?]] (`#146`): [How does DoRA (Weight-Decomposed Low-Rank Adaptation) improve directional weight updates over LoRA?](../fine-tuning-and-adaptation/how-does-dora-weight-decomposed-low-rank-adaptation-improve-directional-weight-updates-over-lora.md)
 - [[How to answer scenario questions about trade-offs between RAG and Fine-Tuning?]] (`#194`): [How to answer scenario questions about trade-offs between RAG and Fine-Tuning?](../interview-experience/how-to-answer-scenario-questions-about-trade-offs-between-rag-and-fine-tuning.md)
+
+<!-- RELATED:END -->
 
 ---
 

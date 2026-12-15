@@ -46,6 +46,9 @@ jobs:
       - name: Fail if indexes are stale
         run: python3 scripts/generate_indexes.py --check
 
+      - name: Fail if Related Concepts blocks are stale
+        run: python3 scripts/inject_wikilinks.py --check
+
       # The published graph is generated from the questions. If a PR edits
       # content without rebuilding it, the site silently serves stale data.
       - name: Fail if the knowledge graph is stale

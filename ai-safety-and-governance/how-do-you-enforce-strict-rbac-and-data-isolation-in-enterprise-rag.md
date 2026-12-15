@@ -70,6 +70,16 @@ The security-critical property is not the syntax but where the tenant and role v
 - Name the recall cost. Filtering restricts HNSW traversal to matching nodes, so a highly selective filter fragments the graph and degrades recall — which is why Qdrant switches to exact search below a cardinality threshold. Pre-filtering is correct for security and does have a measurable retrieval-quality cost you should benchmark, not assume away.
 - Know the syntax of the store you claim to have used. Qdrant `must`/`match`, Pinecone `$eq`/`$in`, Weaviate `where` with `operator`/`valueText`.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How to enforce Role-Based Access Control (RBAC) filtering in multi-tenant RAG vector search?]] (`#188`): [How to enforce Role-Based Access Control (RBAC) filtering in multi-tenant RAG vector search?](../ai-safety-and-governance/how-to-enforce-role-based-access-control-rbac-filtering-in-multi-tenant-rag-vector-search.md)
+- [[How do you design a multi-tenant LLM gateway with rate limits?]] (`#79`): [How do you design a multi-tenant LLM gateway with rate limits?](../ai-system-design/how-do-you-design-a-multi-tenant-llm-gateway-with-rate-limits.md)
+- [[What is document metadata filtering in vector databases?]] (`#123`): [What is document metadata filtering in vector databases?](../rag-and-vector-databases/what-is-document-metadata-filtering-in-vector-databases.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to AI Safety and Governance](./README.md) · [All topics](../README.md)

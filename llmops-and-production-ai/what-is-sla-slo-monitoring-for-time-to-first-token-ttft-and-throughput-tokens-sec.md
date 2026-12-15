@@ -63,11 +63,15 @@ class LLMStreamProfiler:
 - Discuss setting p95 and p99 SLO alerts (e.g. alert on PagerDuty if p95 TTFT exceeds 500ms over a 5-minute window).
 - Explain how TTFT vs TPOT disaggregation guides hardware scaling decisions.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is synchronous vs asynchronous tool execution in AI agents?]] (`#134`): [What is synchronous vs asynchronous tool execution in AI agents?](../ai-agents-and-mcp/what-is-synchronous-vs-asynchronous-tool-execution-in-ai-agents.md)
 - [[What is connection pooling and keep-alive strategy for high-throughput LLM streaming APIs?]] (`#154`): [What is connection pooling and keep-alive strategy for high-throughput LLM streaming APIs?](../ai-system-design/what-is-connection-pooling-and-keep-alive-strategy-for-high-throughput-llm-streaming-apis.md)
 - [[What is structured logging for LLM prompts, completions, and token metrics?]] (`#161`): [What is structured logging for LLM prompts, completions, and token metrics?](../llmops-and-production-ai/what-is-structured-logging-for-llm-prompts-completions-and-token-metrics.md)
+
+<!-- RELATED:END -->
 
 ---
 

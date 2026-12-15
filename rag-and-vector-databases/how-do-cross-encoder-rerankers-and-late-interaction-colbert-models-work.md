@@ -64,6 +64,16 @@ print("Cross-encoder pair sequence:", format_cross_encoder_input(query, doc))
 - Explain why cross-encoders cannot be pre-indexed into a vector DB: document representations depend on the query string passed at runtime.
 - Highlight Cohere Rerank or `bge-reranker-large` as standard production reranking components in advanced RAG pipelines.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is single-representation vs multi-representation document retrieval?]] (`#124`): [What is single-representation vs multi-representation document retrieval?](../rag-and-vector-databases/what-is-single-representation-vs-multi-representation-document-retrieval.md)
+- [[What is context precision vs context recall in RAG?]] (`#86`): [What is context precision vs context recall in RAG?](../evaluation-and-testing/what-is-context-precision-vs-context-recall-in-rag.md)
+- [[What is the difference between encoder-only, decoder-only, and encoder-decoder LLMs?]] (`#12`): [What is the difference between encoder-only, decoder-only, and encoder-decoder LLMs?](../llm-fundamentals/what-is-the-difference-between-encoder-only-decoder-only-and-encoder-decoder-llms.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to RAG and Vector Databases](./README.md) · [All topics](../README.md)

@@ -79,11 +79,15 @@ def reviewer_node(state: MultiAgentState) -> dict:
 - Cover both high-level agent orchestration topology (DAG vs conversational) and low-level execution primitives (micro-VM sandboxing, MCP JSON-RPC protocol, Pydantic schemas).
 - Highlight human governance: explaining why high-risk agentic actions must pause for explicit human confirmation.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[How does Graph-of-Thoughts (GoT) extend Tree-of-Thoughts for arbitrary network reasoning?]] (`#119`): [How does Graph-of-Thoughts (GoT) extend Tree-of-Thoughts for arbitrary network reasoning?](../prompt-engineering/how-does-graph-of-thoughts-got-extend-tree-of-thoughts-for-arbitrary-network-reasoning.md)
 - [[How does Plan-and-Solve prompting decompose complex tasks into explicit execution sub-goals?]] (`#136`): [How does Plan-and-Solve prompting decompose complex tasks into explicit execution sub-goals?](../ai-agents-and-mcp/how-does-plan-and-solve-prompting-decompose-complex-tasks-into-explicit-execution-sub-goals.md)
 - [[How do DAG-based Multi-Agent Orchestrators prevent state deadlocks?]] (`#139`): [How do DAG-based Multi-Agent Orchestrators prevent state deadlocks?](../ai-agents-and-mcp/how-do-dag-based-multi-agent-orchestrators-prevent-state-deadlocks.md)
+
+<!-- RELATED:END -->
 
 ---
 

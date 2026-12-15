@@ -57,6 +57,16 @@ print("Context Recall:", calculate_context_recall(gt, context)) # 0.5 (1 of 2 fa
 - Emphasize that high context recall prevents hallucinations, while high context precision reduces prompt token costs and latency.
 - Connect this to the Ragas evaluation trilemma (Faithfulness, Context Recall, Answer Relevance).
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How do cross-encoder rerankers and late-interaction (ColBERT) models work?]] (`#22`): [How do cross-encoder rerankers and late-interaction (ColBERT) models work?](../rag-and-vector-databases/how-do-cross-encoder-rerankers-and-late-interaction-colbert-models-work.md)
+- [[How to build an automated RAG evaluation harness measuring Context Precision and Recall?]] (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
+- [[What is chunk size and chunk overlap in text splitting?]] (`#61`): [What is chunk size and chunk overlap in text splitting?](../rag-and-vector-databases/what-is-chunk-size-and-chunk-overlap-in-text-splitting.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Evaluation and Testing](./README.md) · [All topics](../README.md)

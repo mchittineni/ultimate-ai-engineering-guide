@@ -60,6 +60,16 @@ print("GRPO Relative Advantages:", advantages)
 - Highlight that GRPO removes the critic model, reducing RL training memory requirements by $\sim 50\%$.
 - Emphasize how rule-based verifiers (unit tests, math string matching) replace subjective human reward models in GRPO reasoning pipelines.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How does Chain-of-Thought (CoT) prompting improve LLM reasoning?]] (`#16`): [How does Chain-of-Thought (CoT) prompting improve LLM reasoning?](../prompt-engineering/how-does-chain-of-thought-cot-prompting-improve-llm-reasoning.md)
+- [[What is the alignment tax and how does it impact model reasoning?]] (`#46`): [What is the alignment tax and how does it impact model reasoning?](../ai-safety-and-governance/what-is-the-alignment-tax-and-how-does-it-impact-model-reasoning.md)
+- [[How does Direct Preference Optimization (DPO) differ from RLHF?]] (`#29`): [How does Direct Preference Optimization (DPO) differ from RLHF?](../fine-tuning-and-adaptation/how-does-direct-preference-optimization-dpo-differ-from-rlhf.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to Fine-Tuning and Adaptation](./README.md) · [All topics](../README.md)

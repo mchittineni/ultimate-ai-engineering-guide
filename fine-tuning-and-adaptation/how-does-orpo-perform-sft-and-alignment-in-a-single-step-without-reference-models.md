@@ -64,11 +64,15 @@ def orpo_loss(policy_chosen_logps, policy_rejected_logps, sft_loss, lambda_or=0.
 - Emphasize memory efficiency: ORPO eliminates the reference model, saving ~50% GPU VRAM during preference alignment compared to DPO.
 - Highlight that ORPO prevents preference alignment degradation while accelerating training throughput.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is dataset formatting for instruction tuning (Alpaca vs ShareGPT formats)?]] (`#141`): [What is dataset formatting for instruction tuning (Alpaca vs ShareGPT formats)?](../fine-tuning-and-adaptation/what-is-dataset-formatting-for-instruction-tuning-alpaca-vs-sharegpt-formats.md)
 - [[How does DoRA (Weight-Decomposed Low-Rank Adaptation) improve directional weight updates over LoRA?]] (`#146`): [How does DoRA (Weight-Decomposed Low-Rank Adaptation) improve directional weight updates over LoRA?](../fine-tuning-and-adaptation/how-does-dora-weight-decomposed-low-rank-adaptation-improve-directional-weight-updates-over-lora.md)
 - [[What is human evaluation (RLHF human rating) and how do you design annotation rubrics?]] (`#175`): [What is human evaluation (RLHF human rating) and how do you design annotation rubrics?](../evaluation-and-testing/what-is-human-evaluation-rlhf-human-rating-and-how-do-you-design-annotation-rubrics.md)
+
+<!-- RELATED:END -->
 
 ---
 

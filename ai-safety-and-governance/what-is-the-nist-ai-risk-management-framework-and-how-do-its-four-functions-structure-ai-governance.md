@@ -116,11 +116,15 @@ for r in risks:
 - Anchor on MEASURE. The framework's real contribution to an engineering org is refusing to let a risk be "handled" without a metric, a threshold, and disaggregated results.
 - Be honest that the trustworthiness characteristics trade off against each other. Claiming a system maximizes all seven is the answer of someone who has not shipped one.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[How does the EU AI Act classify AI systems into risk tiers?]] (`#204`): [How does the EU AI Act classify AI systems into risk tiers?](../ai-safety-and-governance/how-does-the-eu-ai-act-classify-ai-systems-into-risk-tiers.md)
 - [[What is hallucination and what are its primary causes?]] (`#93`): [What is hallucination and what are its primary causes?](../ai-safety-and-governance/what-is-hallucination-and-what-are-its-primary-causes.md)
 - [[What is model inversion and membership inference, and how do you defend against them?]] (`#201`): [What is model inversion and membership inference, and how do you defend against them?](../ai-safety-and-governance/what-is-model-inversion-and-membership-inference-and-how-do-you-defend-against-them.md)
+
+<!-- RELATED:END -->
 
 ---
 

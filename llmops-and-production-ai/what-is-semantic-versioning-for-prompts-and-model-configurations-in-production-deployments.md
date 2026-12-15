@@ -66,11 +66,15 @@ print("Loaded Prompt Version:", registry.get("support", "1.0.0"))
 - Discuss prompt registries (LangSmith, Phoenix, Humanloop) used to manage prompt deployment pipelines.
 - Explain associating prompt version tags with OpenTelemetry span traces.
 
+<!-- RELATED:START -->
+
 ## Related Concepts
 
 - [[What is prompt priming and how does it set expectations for LLM responses?]] (`#111`): [What is prompt priming and how does it set expectations for LLM responses?](../prompt-engineering/what-is-prompt-priming-and-how-does-it-set-expectations-for-llm-responses.md)
 - [[What is an agent system prompt and how does it define tool availability?]] (`#135`): [What is an agent system prompt and how does it define tool availability?](../ai-agents-and-mcp/what-is-an-agent-system-prompt-and-how-does-it-define-tool-availability.md)
 - [[How do you set up automated prompt regression pipelines in GitHub Actions CI/CD?]] (`#166`): [How do you set up automated prompt regression pipelines in GitHub Actions CI/CD?](../llmops-and-production-ai/how-do-you-set-up-automated-prompt-regression-pipelines-in-github-actions-ci-cd.md)
+
+<!-- RELATED:END -->
 
 ---
 
