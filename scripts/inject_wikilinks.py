@@ -1,27 +1,176 @@
 #!/usr/bin/env python3
-"""Inject cross-topic [[wikilinks]] between related question files.
+"""Write the generated ``## Related Concepts`` block into every question file.
 
-Scans all question files in the vault, identifies semantically related questions across
-different topics based on shared concepts, tags, and key terms, and appends a structured
-## Related Questions section with [[wikilinks]] (and relative markdown links for standard rendering).
+Links come from CROSS_LINK_MAP where a question has a hand-picked entry. Every other
+question gets the closest questions from *other* topics, ranked by TF-IDF similarity
+of their titles and bodies. No question is ever skipped.
+
+The block sits between RELATED:START and RELATED:END markers and is rebuilt on each
+run, so renamed questions never leave stale links behind.
+
+Usage:
+    python3 scripts/inject_wikilinks.py            # write the blocks
+    python3 scripts/inject_wikilinks.py --check    # exit 1 if any block is stale
 """
 
 from __future__ import annotations
 
+import argparse
+import math
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 SCRIPTS_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS_DIR))
 
-from lib_content import REPO_ROOT, all_questions, load_topics, parse_frontmatter
+from lib_content import REPO_ROOT, Question, all_questions, load_topics
 
-# A `---` alone on its line, used as the footer rule at the end of a question file.
-FOOTER_RULE_RE = re.compile(r"^---[ \t]*$", re.M)
+START = "<!-- RELATED:START -->"
+END = "<!-- RELATED:END -->"
+LINKS_PER_QUESTION = 3
+TITLE_WEIGHT = 5
 
-# Semantic cross-topic concept mappings (by question ID pairs or target question IDs per category)
-CROSS_LINK_MAP = {
+BLOCK_RE = re.compile(re.escape(START) + r".*?" + re.escape(END) + r"\n*", re.DOTALL)
+# The section as written before markers existed: the heading and its list items.
+UNMARKED_RE = re.compile(r"^## Related (?:Concepts|Questions)\n\n(?:- .*\n)+\n*", re.M)
+FENCE_RE = re.compile(r"^\s*(`{3,}|~{3,})")
+WORD_RE = re.compile(r"[a-z][a-z0-9]+")
+
+_STOPWORD_TEXT = (
+    "the and for with that this from are was were has have had not but you your its it's into than then "
+    "what how why when where which who does did can could should would will may might must one two more "
+    "most less such each every also only use used uses using between across over under per via they them "
+    "their there these those being been because while about after before both any all some other same "
+    "short answer detail example interview tips"
+)
+STOPWORDS = frozenset(_STOPWORD_TEXT.split())
+
+# Hand-picked links (question ID -> related question IDs). These win over computed
+# links. A question that is not listed here gets computed links instead, so adding
+# an entry is an optional refinement and never a requirement.
+CROSS_LINK_MAP: dict[int, list[int]] = {
+    # LLM Fundamentals (core)
+    1: [77, 152, 159],
+    2: [33, 78, 108],
+    12: [74, 121, 27],
+    13: [36, 53, 121],
+    14: [53, 63, 108],
+    51: [17, 197, 103],
+    52: [34, 158, 60],
+    53: [63, 115, 128],
+    54: [33, 78, 108],
+    55: [78, 77, 109],
+
+    # Prompt Engineering (core)
+    3: [66, 24, 136],
+    15: [27, 117, 59],
+    16: [46, 136, 60],
+    17: [24, 131, 173],
+    18: [136, 52, 119],
+    56: [135, 91, 81],
+    57: [91, 186, 10],
+    58: [135, 184, 111],
+    59: [174, 42, 117],
+    60: [34, 139, 7],
+
+    # Rag And Vector Databases (core)
+    4: [62, 32, 121],
+    19: [93, 194, 27],
+    20: [21, 122, 32],
+    21: [127, 20, 178],
+    22: [124, 86, 12],
+    61: [53, 126, 86],
+    62: [32, 167, 121],
+    63: [53, 115, 22],
+    64: [137, 113, 122],
+    65: [129, 119, 137],
+
+    # Ai Agents And Mcp (core)
+    5: [190, 31, 24],
+    23: [3, 66, 26],
+    24: [17, 92, 131],
+    25: [53, 115, 132],
+    26: [139, 200, 70],
+    66: [3, 16, 70],
+    67: [131, 190, 5],
+    68: [37, 132, 82],
+    69: [190, 154, 138],
+    70: [85, 83, 132],
+
+    # Fine Tuning And Adaptation (core)
+    6: [28, 73, 120],
+    27: [15, 117, 12],
+    28: [78, 147, 144],
+    29: [175, 46, 149],
+    30: [16, 46, 29],
+    71: [27, 141, 194],
+    72: [40, 46, 145],
+    73: [6, 145, 146],
+    74: [12, 153, 28],
+    75: [29, 175, 149],
+
+    # Ai System Design (core)
+    7: [163, 77, 31],
+    31: [138, 154, 7],
+    32: [36, 62, 152],
+    33: [1, 2, 159],
+    34: [52, 158, 60],
+    76: [104, 143, 77],
+    77: [1, 163, 156],
+    78: [1, 28, 55],
+    79: [162, 37, 95],
+    80: [77, 1, 156],
+
+    # Llmops And Production Ai (core)
+    8: [82, 68, 139],
+    35: [81, 41, 198],
+    36: [161, 32, 7],
+    37: [79, 155, 165],
+    38: [167, 168, 32],
+    81: [56, 164, 41],
+    82: [8, 68, 161],
+    83: [162, 32, 85],
+    84: [81, 41, 166],
+    85: [70, 83, 162],
+
+    # Evaluation And Testing (core)
+    9: [87, 19, 176],
+    39: [42, 168, 177],
+    40: [72, 179, 171],
+    41: [81, 166, 173],
+    42: [39, 177, 59],
+    86: [22, 178, 61],
+    87: [93, 9, 176],
+    88: [174, 171, 117],
+    89: [175, 42, 168],
+    90: [184, 180, 10],
+
+    # Ai Safety And Governance (core)
+    10: [187, 90, 57],
+    43: [181, 56, 91],
+    44: [182, 170, 161],
+    45: [187, 10, 184],
+    46: [29, 30, 72],
+    91: [57, 56, 43],
+    92: [24, 186, 190],
+    93: [87, 19, 176],
+    94: [189, 132, 10],
+    95: [188, 79, 123],
+
+    # Interview Experience (core)
+    11: [193, 35, 198],
+    47: [191, 17, 24],
+    48: [192, 41, 8],
+    49: [196, 79, 160],
+    50: [194, 153, 74],
+    96: [17, 68, 191],
+    97: [93, 87, 19],
+    98: [41, 8, 37],
+    99: [34, 29, 55],
+    100: [196, 79, 160],
+
     # LLM Fundamentals
     101: [13, 144, 121], # Tokenization -> BPE, Precision, Embeddings
     102: [12, 114, 105], # Causal vs Bidirectional -> Encoder/Decoder, Multi-turn, Positional Encoding
@@ -151,58 +300,121 @@ CROSS_LINK_MAP = {
 }
 
 
-def main():
-    topics = load_topics(REPO_ROOT)
-    questions = all_questions(topics)
-    
-    id_to_question = {q.id: q for q in questions}
-    
-    modified_count = 0
-    for q_id, target_ids in CROSS_LINK_MAP.items():
-        if q_id not in id_to_question:
+def terms(question: Question) -> Counter[str]:
+    """Weighted word counts for one question, ignoring code and generated links."""
+    body = re.sub(r"```.*?```", " ", strip_block(question.body), flags=re.DOTALL)
+    text = f"{question.title} " * TITLE_WEIGHT + body
+    return Counter(w for w in WORD_RE.findall(text.lower()) if len(w) > 2 and w not in STOPWORDS)
+
+
+def tfidf_vectors(questions: list[Question]) -> dict[int, dict[str, float]]:
+    """Unit-length TF-IDF vector per question ID."""
+    counts = {q.id: terms(q) for q in questions}
+    doc_freq = Counter(word for c in counts.values() for word in c)
+    vectors = {}
+    for qid, count in counts.items():
+        vector = {w: (1 + math.log(n)) * math.log(len(counts) / doc_freq[w]) for w, n in count.items()}
+        norm = math.sqrt(sum(v * v for v in vector.values())) or 1.0
+        vectors[qid] = {w: v / norm for w, v in vector.items()}
+    return vectors
+
+
+def related_ids(questions: list[Question], curated: dict[int, list[int]]) -> dict[int, list[int]]:
+    """Related question IDs for every question: curated when available, else computed."""
+    known = {q.id for q in questions}
+    unknown = sorted({i for qid, ids in curated.items() for i in (qid, *ids)} - known)
+    if unknown:
+        raise SystemExit(f"CROSS_LINK_MAP refers to question IDs that do not exist: {unknown}")
+
+    vectors = tfidf_vectors(questions)
+    related = {}
+    for q in questions:
+        if q.id in curated:
+            related[q.id] = curated[q.id]
             continue
-            
-        q = id_to_question[q_id]
-        
-        # Build wikilink list items
-        wikilink_items = []
-        for tid in target_ids:
-            if tid in id_to_question:
-                target_q = id_to_question[tid]
-                rel_path = f"../{target_q.path.parent.name}/{target_q.filename}"
-                # Wikilink format [[Title]] + standard markdown link format
-                wikilink_items.append(
-                    f"- [[{target_q.title}]] (`#{target_q.id}`): [{target_q.title}]({rel_path})"
-                )
-                
-        if not wikilink_items:
+        mine = vectors[q.id]
+        scored = []
+        for other in questions:
+            if other.topic_dir == q.topic_dir:
+                continue  # the topic index already links questions within a topic
+            theirs = vectors[other.id]
+            score = sum(weight * theirs.get(word, 0.0) for word, weight in mine.items())
+            scored.append((-round(score, 9), other.id))
+        related[q.id] = [qid for _, qid in sorted(scored)[:LINKS_PER_QUESTION]]
+    return related
+
+
+def render_block(targets: list[Question]) -> str:
+    items = "\n".join(
+        f"- [[{t.title}]] (`#{t.id}`): [{t.title}](../{t.topic_dir}/{t.filename})" for t in targets
+    )
+    return f"{START}\n\n## Related Concepts\n\n{items}\n\n{END}\n"
+
+
+def strip_block(text: str) -> str:
+    """Remove the generated section, with or without markers."""
+    return UNMARKED_RE.sub("", BLOCK_RE.sub("", text))
+
+
+def footer_offset(text: str) -> int | None:
+    """Offset of the last ``---`` line outside code fences, or None.
+
+    Examples contain multi-document YAML, so the first ``---`` may be inside a fence.
+    """
+    offset = 0
+    found = None
+    fence = None
+    for line in text.splitlines(keepends=True):
+        match = FENCE_RE.match(line)
+        if fence is None and match:
+            fence = match.group(1)
+        elif fence is not None and line.strip().startswith(fence) and not line.strip().strip(fence[0]):
+            fence = None
+        elif fence is None and line.rstrip() == "---":
+            found = offset
+        offset += len(line)
+    return found
+
+
+def apply_block(content: str, body: str, block: str) -> str:
+    """Return ``content`` with the block placed above the footer rule of ``body``."""
+    header = content[: len(content) - len(body)]
+    body = strip_block(body)
+    cut = footer_offset(body)
+    if cut is None:
+        return header + body.rstrip() + "\n\n" + block
+    return header + body[:cut] + block + "\n" + body[cut:]
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
+    parser.add_argument("--check", action="store_true", help="report stale blocks without writing")
+    args = parser.parse_args()
+
+    questions = all_questions(load_topics(REPO_ROOT))
+    by_id = {q.id: q for q in questions}
+    stale = []
+    for qid, target_ids in related_ids(questions, CROSS_LINK_MAP).items():
+        question = by_id[qid]
+        content = question.path.read_text(encoding="utf-8")
+        updated = apply_block(content, question.body, render_block([by_id[i] for i in target_ids]))
+        if updated == content:
             continue
-            
-        content = q.path.read_text(encoding="utf-8")
-        
-        # Check if ## Related Concepts / ## Related Questions section exists
-        if "## Related Concepts" in content or "## Related Questions" in content:
-            continue
-            
-        # Insert before the footer rule. Match a `---` that is alone on its line
-        # AFTER the frontmatter block: a bare `content.rsplit("---")` would land
-        # on the frontmatter's closing delimiter in any file lacking a footer,
-        # injecting the section into the header instead of the end.
-        _, body = parse_frontmatter(content)
-        footer = FOOTER_RULE_RE.search(body)
-        related_section = "## Related Concepts\n\n" + "\n".join(wikilink_items) + "\n"
-        if footer:
-            offset = len(content) - len(body)
-            cut = offset + footer.start()
-            new_content = content[:cut] + related_section + "\n" + content[cut:]
-        else:
-            new_content = content.rstrip() + "\n\n" + related_section
-            
-        q.path.write_text(new_content, encoding="utf-8")
-        modified_count += 1
-        
-    print(f"Successfully injected [[wikilinks]] into {modified_count} question files.")
+        stale.append(question.path.relative_to(REPO_ROOT))
+        if not args.check:
+            question.path.write_text(updated, encoding="utf-8")
+
+    if args.check and stale:
+        for path in stale:
+            print(f"stale: {path}")
+        print(f"{len(stale)} Related Concepts blocks are stale. Run: python3 scripts/inject_wikilinks.py")
+        return 1
+    verb = "checked" if args.check else f"updated {len(stale)} of"
+    print(f"Related Concepts: {verb} {len(questions)} question files.")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

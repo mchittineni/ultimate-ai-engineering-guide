@@ -160,7 +160,7 @@ def check_orphan_files(errors: list[str]) -> None:
     """Catch topic directories that exist on disk but are not registered, and bad filenames."""
     registered = set(topic_meta())
     # `docs/` is the published GitHub Pages site (the 3D knowledge graph), not a topic.
-    skip = {"scripts", ".git", ".github", "node_modules", "docs"}
+    skip = {"scripts", "tests", ".git", ".github", "node_modules", "docs"}
     for entry in sorted(p for p in REPO_ROOT.iterdir() if p.is_dir()):
         if entry.name in skip or entry.name.startswith("."):
             continue
