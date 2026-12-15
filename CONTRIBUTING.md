@@ -86,6 +86,8 @@ python3 scripts/build_knowledge_graph.py
 7. Run `python3 scripts/inject_wikilinks.py` and `python3 scripts/build_knowledge_graph.py`.
 8. Commit the question **and** the regenerated indexes and graph together.
 
+Topic labels are added automatically from the frontmatter tags of the files you changed. This does not work for pull requests from forks, so a maintainer labels those by hand.
+
 ### Adding a new topic
 
 Register the directory in `scripts/topic_meta.json` with an `order`, `group`, `description`, and `study_notes`. An unregistered directory containing markdown is a validation error, which is deliberate — it catches content that would otherwise never appear in any index.
