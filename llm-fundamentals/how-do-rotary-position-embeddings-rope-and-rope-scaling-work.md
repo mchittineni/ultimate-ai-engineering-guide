@@ -59,6 +59,16 @@ print("Rotated vector at pos 5:", apply_rope_2d(x, m=5))
 - Note that RoPE is used by Llama 3, Mistral, Qwen 2, and most state-of-the-art open decoder models.
 - Explain the distinction between extrapolation (out-of-distribution positions) and interpolation (scaling down position step sizes).
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[What is a context window and how does it limit LLM processing?]] (`#53`): [What is a context window and how does it limit LLM processing?](../llm-fundamentals/what-is-a-context-window-and-how-does-it-limit-llm-processing.md)
+- [[What is the 'Lost in the Middle' phenomenon in LLM retrieval?]] (`#63`): [What is the 'Lost in the Middle' phenomenon in LLM retrieval?](../rag-and-vector-databases/what-is-the-lost-in-the-middle-phenomenon-in-llm-retrieval.md)
+- [[How does sliding window attention (SWA) reduce memory usage in long-context models?]] (`#108`): [How does sliding window attention (SWA) reduce memory usage in long-context models?](../llm-fundamentals/how-does-sliding-window-attention-swa-reduce-memory-usage-in-long-context-models.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to LLM Fundamentals](./README.md) · [All topics](../README.md)

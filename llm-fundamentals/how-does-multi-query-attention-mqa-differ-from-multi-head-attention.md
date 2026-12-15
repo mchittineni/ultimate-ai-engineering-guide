@@ -52,6 +52,16 @@ print("MQA Key Tensor Shape:", k_mqa.shape)
 - Highlight that MQA dramatically improves decoding speed on memory-bandwidth bound inference servers, but can slightly hurt complex reasoning.
 - Mention GQA as the modern evolution adopted by Llama 3 that balances MHA quality with MQA memory efficiency.
 
+<!-- RELATED:START -->
+
+## Related Concepts
+
+- [[How does PagedAttention in vLLM solve memory fragmentation?]] (`#33`): [How does PagedAttention in vLLM solve memory fragmentation?](../ai-system-design/how-does-pagedattention-in-vllm-solve-memory-fragmentation.md)
+- [[What is GPU VRAM bandwidth and why is decoding memory-bound?]] (`#78`): [What is GPU VRAM bandwidth and why is decoding memory-bound?](../ai-system-design/what-is-gpu-vram-bandwidth-and-why-is-decoding-memory-bound.md)
+- [[How does sliding window attention (SWA) reduce memory usage in long-context models?]] (`#108`): [How does sliding window attention (SWA) reduce memory usage in long-context models?](../llm-fundamentals/how-does-sliding-window-attention-swa-reduce-memory-usage-in-long-context-models.md)
+
+<!-- RELATED:END -->
+
 ---
 
 [⬅ Back to LLM Fundamentals](./README.md) · [All topics](../README.md)
