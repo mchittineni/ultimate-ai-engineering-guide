@@ -1,7 +1,10 @@
 name: Label PR by Content Tags
 
+# pull_request_target gives fork PRs a token that can label them. It is safe here because the
+# job never checks out or runs PR code: it reads changed Markdown through the API as data and
+# only turns sanitised frontmatter tags into labels.
 on:
-  pull_request_target:
+  pull_request_target: # zizmor: ignore[dangerous-triggers]
     branches: [main]
     types:
       - opened
@@ -30,10 +33,11 @@ jobs:
     # Forks of this repo inherit the workflow but not its label vocabulary; skip there.
     if: github.repository == 'mchittineni/ultimate-ai-engineering-guide'
     runs-on: ubuntu-latest
+    timeout-minutes: 5
 
     steps:
       - name: Apply labels
-        uses: actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
             const { owner, repo } = context.repo;
