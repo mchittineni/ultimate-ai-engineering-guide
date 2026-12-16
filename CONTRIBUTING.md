@@ -75,6 +75,12 @@ python3 scripts/build_knowledge_graph.py
 >
 > **Related Concepts blocks are generated too.** Everything between `<!-- RELATED:START -->` and `<!-- RELATED:END -->` is rewritten on each run. New questions get links computed from text similarity. To pick them yourself, add the question's `id` to `CROSS_LINK_MAP` in `scripts/inject_wikilinks.py`.
 
+## 🔎 Site preview
+
+If your pull request changes a question, `docs/`, or `scripts/`, a bot comments a link to a temporary copy of the site with your changes. Question links in the preview open your version of the page. The comment is updated when you push another change to the site, and the preview is removed within about a day of the pull request closing. This works for forks too.
+
+Maintainers: previews are published to [Surge](https://surge.sh) and need a `SURGE_TOKEN` repository secret. Without it, no preview is published and the checks still pass. To set it up, run `npx surge@0.58.0 login` and `npx surge@0.58.0 token`, then save the token with `gh secret set SURGE_TOKEN`. `pr-preview-deploy.yml` runs with that secret, so it must never check out or run code from a pull request.
+
 ## 🚀 Creating a New Question
 
 1. Locate or create the appropriate topic directory registered in `scripts/topic_meta.json`.
