@@ -46,9 +46,9 @@ icl_prompt = "Translate to French:\nEnglish: Hello\nFrench:"
 
 ## Related Concepts
 
-- [[What is the difference between zero-shot and few-shot prompting?]] (`#15`): [What is the difference between zero-shot and few-shot prompting?](../prompt-engineering/what-is-the-difference-between-zero-shot-and-few-shot-prompting.md)
-- [[How does Active Prompting dynamically select the best exemplars for few-shot learning?]] (`#117`): [How does Active Prompting dynamically select the best exemplars for few-shot learning?](../prompt-engineering/how-does-active-prompting-dynamically-select-the-best-exemplars-for-few-shot-learning.md)
-- [[What is the difference between encoder-only, decoder-only, and encoder-decoder LLMs?]] (`#12`): [What is the difference between encoder-only, decoder-only, and encoder-decoder LLMs?](../llm-fundamentals/what-is-the-difference-between-encoder-only-decoder-only-and-encoder-decoder-llms.md)
+- (`#15`): [What is the difference between zero-shot and few-shot prompting?](../prompt-engineering/what-is-the-difference-between-zero-shot-and-few-shot-prompting.md)
+- (`#117`): [How does Active Prompting dynamically select the best exemplars for few-shot learning?](../prompt-engineering/how-does-active-prompting-dynamically-select-the-best-exemplars-for-few-shot-learning.md)
+- (`#12`): [What is the difference between encoder-only, decoder-only, and encoder-decoder LLMs?](../llm-fundamentals/what-is-the-difference-between-encoder-only-decoder-only-and-encoder-decoder-llms.md)
 
 <!-- RELATED:END -->
 

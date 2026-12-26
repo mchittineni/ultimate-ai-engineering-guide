@@ -55,9 +55,9 @@ Output an optimized, production-ready system prompt enclosed in <optimized_promp
 
 ## Related Concepts
 
-- [[How does Automatic Prompt Engineer (APE) optimize prompt selection using search?]] (`#118`): [How does Automatic Prompt Engineer (APE) optimize prompt selection using search?](../prompt-engineering/how-does-automatic-prompt-engineer-ape-optimize-prompt-selection-using-search.md)
-- [[What is synthetic evaluation dataset generation and when should you use it?]] (`#174`): [What is synthetic evaluation dataset generation and when should you use it?](../evaluation-and-testing/what-is-synthetic-evaluation-dataset-generation-and-when-should-you-use-it.md)
-- [[How does Plan-and-Solve prompting decompose complex tasks into explicit execution sub-goals?]] (`#136`): [How does Plan-and-Solve prompting decompose complex tasks into explicit execution sub-goals?](../ai-agents-and-mcp/how-does-plan-and-solve-prompting-decompose-complex-tasks-into-explicit-execution-sub-goals.md)
+- (`#118`): [How does Automatic Prompt Engineer (APE) optimize prompt selection using search?](../prompt-engineering/how-does-automatic-prompt-engineer-ape-optimize-prompt-selection-using-search.md)
+- (`#174`): [What is synthetic evaluation dataset generation and when should you use it?](../evaluation-and-testing/what-is-synthetic-evaluation-dataset-generation-and-when-should-you-use-it.md)
+- (`#136`): [How does Plan-and-Solve prompting decompose complex tasks into explicit execution sub-goals?](../ai-agents-and-mcp/how-does-plan-and-solve-prompting-decompose-complex-tasks-into-explicit-execution-sub-goals.md)
 
 <!-- RELATED:END -->
 

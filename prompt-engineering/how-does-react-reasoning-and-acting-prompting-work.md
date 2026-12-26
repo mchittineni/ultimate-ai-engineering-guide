@@ -98,9 +98,9 @@ Final Answer: The age of the current President of France multiplied by 2 is 96.
 
 ## Related Concepts
 
-- [[What is the ReAct loop (Thought, Action, Observation)?]] (`#66`): [What is the ReAct loop (Thought, Action, Observation)?](../ai-agents-and-mcp/what-is-the-react-loop-thought-action-observation.md)
-- [[How does LLM tool use and function calling work?]] (`#24`): [How does LLM tool use and function calling work?](../ai-agents-and-mcp/how-does-llm-tool-use-and-function-calling-work.md)
-- [[How does Plan-and-Solve prompting decompose complex tasks into explicit execution sub-goals?]] (`#136`): [How does Plan-and-Solve prompting decompose complex tasks into explicit execution sub-goals?](../ai-agents-and-mcp/how-does-plan-and-solve-prompting-decompose-complex-tasks-into-explicit-execution-sub-goals.md)
+- (`#66`): [What is the ReAct loop (Thought, Action, Observation)?](../ai-agents-and-mcp/what-is-the-react-loop-thought-action-observation.md)
+- (`#24`): [How does LLM tool use and function calling work?](../ai-agents-and-mcp/how-does-llm-tool-use-and-function-calling-work.md)
+- (`#136`): [How does Plan-and-Solve prompting decompose complex tasks into explicit execution sub-goals?](../ai-agents-and-mcp/how-does-plan-and-solve-prompting-decompose-complex-tasks-into-explicit-execution-sub-goals.md)
 
 <!-- RELATED:END -->
 

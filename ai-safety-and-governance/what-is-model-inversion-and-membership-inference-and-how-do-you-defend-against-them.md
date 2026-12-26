@@ -109,9 +109,9 @@ print(result)
 
 ## Related Concepts
 
-- [[What is system prompt exfiltration and how to prevent it?]] (`#91`): [What is system prompt exfiltration and how to prevent it?](../ai-safety-and-governance/what-is-system-prompt-exfiltration-and-how-to-prevent-it.md)
-- [[What is data lineage tracking for RAG documents and enterprise vector stores?]] (`#185`): [What is data lineage tracking for RAG documents and enterprise vector stores?](../ai-safety-and-governance/what-is-data-lineage-tracking-for-rag-documents-and-enterprise-vector-stores.md)
-- [[What is training data poisoning and how do backdoor triggers survive fine-tuning?]] (`#202`): [What is training data poisoning and how do backdoor triggers survive fine-tuning?](../ai-safety-and-governance/what-is-training-data-poisoning-and-how-do-backdoor-triggers-survive-fine-tuning.md)
+- (`#91`): [What is system prompt exfiltration and how to prevent it?](../ai-safety-and-governance/what-is-system-prompt-exfiltration-and-how-to-prevent-it.md)
+- (`#185`): [What is data lineage tracking for RAG documents and enterprise vector stores?](../ai-safety-and-governance/what-is-data-lineage-tracking-for-rag-documents-and-enterprise-vector-stores.md)
+- (`#202`): [What is training data poisoning and how do backdoor triggers survive fine-tuning?](../ai-safety-and-governance/what-is-training-data-poisoning-and-how-do-backdoor-triggers-survive-fine-tuning.md)
 
 <!-- RELATED:END -->
 

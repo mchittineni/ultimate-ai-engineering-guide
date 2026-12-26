@@ -66,9 +66,9 @@ print(output["choices"][0]["text"])
 
 ## Related Concepts
 
-- [[What is an embedding model and how does vector dimension affect search quality?]] (`#121`): [What is an embedding model and how does vector dimension affect search quality?](../rag-and-vector-databases/what-is-an-embedding-model-and-how-does-vector-dimension-affect-search-quality.md)
-- [[What is mixed precision training (FP16 vs BF16) and why is BF16 preferred on modern GPUs?]] (`#144`): [What is mixed precision training (FP16 vs BF16) and why is BF16 preferred on modern GPUs?](../fine-tuning-and-adaptation/what-is-mixed-precision-training-fp16-vs-bf16-and-why-is-bf16-preferred-on-modern-gpus.md)
-- [[How does AWQ (Activation-aware Weight Quantization) preserve critical weights compared to GPTQ?]] (`#148`): [How does AWQ (Activation-aware Weight Quantization) preserve critical weights compared to GPTQ?](../fine-tuning-and-adaptation/how-does-awq-activation-aware-weight-quantization-preserve-critical-weights-compared-to-gptq.md)
+- (`#121`): [What is an embedding model and how does vector dimension affect search quality?](../rag-and-vector-databases/what-is-an-embedding-model-and-how-does-vector-dimension-affect-search-quality.md)
+- (`#144`): [What is mixed precision training (FP16 vs BF16) and why is BF16 preferred on modern GPUs?](../fine-tuning-and-adaptation/what-is-mixed-precision-training-fp16-vs-bf16-and-why-is-bf16-preferred-on-modern-gpus.md)
+- (`#148`): [How does AWQ (Activation-aware Weight Quantization) preserve critical weights compared to GPTQ?](../fine-tuning-and-adaptation/how-does-awq-activation-aware-weight-quantization-preserve-critical-weights-compared-to-gptq.md)
 
 <!-- RELATED:END -->
 

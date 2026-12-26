@@ -53,9 +53,9 @@ For most enterprise applications, I recommend starting with RAG for data groundi
 
 ## Related Concepts
 
-- [[How do soft prompts and prompt tuning differ from discrete text prompts?]] (`#120`): [How do soft prompts and prompt tuning differ from discrete text prompts?](../prompt-engineering/how-do-soft-prompts-and-prompt-tuning-differ-from-discrete-text-prompts.md)
-- [[What is semantic search and how does it differ from traditional keyword search?]] (`#122`): [What is semantic search and how does it differ from traditional keyword search?](../rag-and-vector-databases/what-is-semantic-search-and-how-does-it-differ-from-traditional-keyword-search.md)
-- [[What is dataset formatting for instruction tuning (Alpaca vs ShareGPT formats)?]] (`#141`): [What is dataset formatting for instruction tuning (Alpaca vs ShareGPT formats)?](../fine-tuning-and-adaptation/what-is-dataset-formatting-for-instruction-tuning-alpaca-vs-sharegpt-formats.md)
+- (`#120`): [How do soft prompts and prompt tuning differ from discrete text prompts?](../prompt-engineering/how-do-soft-prompts-and-prompt-tuning-differ-from-discrete-text-prompts.md)
+- (`#122`): [What is semantic search and how does it differ from traditional keyword search?](../rag-and-vector-databases/what-is-semantic-search-and-how-does-it-differ-from-traditional-keyword-search.md)
+- (`#141`): [What is dataset formatting for instruction tuning (Alpaca vs ShareGPT formats)?](../fine-tuning-and-adaptation/what-is-dataset-formatting-for-instruction-tuning-alpaca-vs-sharegpt-formats.md)
 
 <!-- RELATED:END -->
 

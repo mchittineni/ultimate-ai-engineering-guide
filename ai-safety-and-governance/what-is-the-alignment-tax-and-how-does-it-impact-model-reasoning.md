@@ -66,9 +66,9 @@ def check_false_refusal(response_text: str) -> bool:
 
 ## Related Concepts
 
-- [[How does Direct Preference Optimization (DPO) differ from RLHF?]] (`#29`): [How does Direct Preference Optimization (DPO) differ from RLHF?](../fine-tuning-and-adaptation/how-does-direct-preference-optimization-dpo-differ-from-rlhf.md)
-- [[How does Group Relative Policy Optimization (GRPO) work in DeepSeek R1?]] (`#30`): [How does Group Relative Policy Optimization (GRPO) work in DeepSeek R1?](../fine-tuning-and-adaptation/how-does-group-relative-policy-optimization-grpo-work-in-deepseek-r1.md)
-- [[What is catastrophic forgetting during LLM fine-tuning?]] (`#72`): [What is catastrophic forgetting during LLM fine-tuning?](../fine-tuning-and-adaptation/what-is-catastrophic-forgetting-during-llm-fine-tuning.md)
+- (`#29`): [How does Direct Preference Optimization (DPO) differ from RLHF?](../fine-tuning-and-adaptation/how-does-direct-preference-optimization-dpo-differ-from-rlhf.md)
+- (`#30`): [How does Group Relative Policy Optimization (GRPO) work in DeepSeek R1?](../fine-tuning-and-adaptation/how-does-group-relative-policy-optimization-grpo-work-in-deepseek-r1.md)
+- (`#72`): [What is catastrophic forgetting during LLM fine-tuning?](../fine-tuning-and-adaptation/what-is-catastrophic-forgetting-during-llm-fine-tuning.md)
 
 <!-- RELATED:END -->
 

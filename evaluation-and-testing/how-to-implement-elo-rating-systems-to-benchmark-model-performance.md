@@ -61,9 +61,9 @@ print("Elo Update after Model A Win:", update_elo_ratings(r_a=1500, r_b=1500, ou
 
 ## Related Concepts
 
-- [[What is human evaluation (RLHF human rating) and how do you design annotation rubrics?]] (`#175`): [What is human evaluation (RLHF human rating) and how do you design annotation rubrics?](../evaluation-and-testing/what-is-human-evaluation-rlhf-human-rating-and-how-do-you-design-annotation-rubrics.md)
-- [[How to mitigate Verbosity Bias and Position Bias in LLM-as-a-Judge evaluations?]] (`#177`): [How to mitigate Verbosity Bias and Position Bias in LLM-as-a-Judge evaluations?](../evaluation-and-testing/how-to-mitigate-verbosity-bias-and-position-bias-in-llm-as-a-judge-evaluations.md)
-- [[How to structure an AI portfolio project to catch the eye of hiring managers?]] (`#192`): [How to structure an AI portfolio project to catch the eye of hiring managers?](../interview-experience/how-to-structure-an-ai-portfolio-project-to-catch-the-eye-of-hiring-managers.md)
+- (`#175`): [What is human evaluation (RLHF human rating) and how do you design annotation rubrics?](../evaluation-and-testing/what-is-human-evaluation-rlhf-human-rating-and-how-do-you-design-annotation-rubrics.md)
+- (`#177`): [How to mitigate Verbosity Bias and Position Bias in LLM-as-a-Judge evaluations?](../evaluation-and-testing/how-to-mitigate-verbosity-bias-and-position-bias-in-llm-as-a-judge-evaluations.md)
+- (`#192`): [How to structure an AI portfolio project to catch the eye of hiring managers?](../interview-experience/how-to-structure-an-ai-portfolio-project-to-catch-the-eye-of-hiring-managers.md)
 
 <!-- RELATED:END -->
 

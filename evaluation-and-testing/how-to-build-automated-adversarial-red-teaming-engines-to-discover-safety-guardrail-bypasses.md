@@ -63,9 +63,9 @@ print("Generated Mutated Jailbreaks:\n", generate_adversarial_mutations(seed)[0]
 
 ## Related Concepts
 
-- [[What is indirect prompt injection and how does it occur when parsing web pages/documents?]] (`#181`): [What is indirect prompt injection and how does it occur when parsing web pages/documents?](../ai-safety-and-governance/what-is-indirect-prompt-injection-and-how-does-it-occur-when-parsing-web-pages-documents.md)
-- [[What is model jailbreaking and how do safety classifiers block it?]] (`#184`): [What is model jailbreaking and how do safety classifiers block it?](../ai-safety-and-governance/what-is-model-jailbreaking-and-how-do-safety-classifiers-block-it.md)
-- [[How to handle live coding failures and non-deterministic model outputs during interviews?]] (`#197`): [How to handle live coding failures and non-deterministic model outputs during interviews?](../interview-experience/how-to-handle-live-coding-failures-and-non-deterministic-model-outputs-during-interviews.md)
+- (`#181`): [What is indirect prompt injection and how does it occur when parsing web pages/documents?](../ai-safety-and-governance/what-is-indirect-prompt-injection-and-how-does-it-occur-when-parsing-web-pages-documents.md)
+- (`#184`): [What is model jailbreaking and how do safety classifiers block it?](../ai-safety-and-governance/what-is-model-jailbreaking-and-how-do-safety-classifiers-block-it.md)
+- (`#197`): [How to handle live coding failures and non-deterministic model outputs during interviews?](../interview-experience/how-to-handle-live-coding-failures-and-non-deterministic-model-outputs-during-interviews.md)
 
 <!-- RELATED:END -->
 

@@ -83,9 +83,9 @@ if len(token_timestamps) > 1:
 
 ## Related Concepts
 
-- [[What is SLA/SLO monitoring for Time-to-First-Token (TTFT) and throughput (Tokens/sec)?]] (`#163`): [What is SLA/SLO monitoring for Time-to-First-Token (TTFT) and throughput (Tokens/sec)?](../llmops-and-production-ai/what-is-sla-slo-monitoring-for-time-to-first-token-ttft-and-throughput-tokens-sec.md)
-- [[What is the difference between prefill phase and decoding phase?]] (`#77`): [What is the difference between prefill phase and decoding phase?](../ai-system-design/what-is-the-difference-between-prefill-phase-and-decoding-phase.md)
-- [[What is Server-Sent Events (SSE) streaming for LLM responses?]] (`#31`): [What is Server-Sent Events (SSE) streaming for LLM responses?](../ai-system-design/what-is-server-sent-events-sse-streaming-for-llm-responses.md)
+- (`#163`): [What is SLA/SLO monitoring for Time-to-First-Token (TTFT) and throughput (Tokens/sec)?](../llmops-and-production-ai/what-is-sla-slo-monitoring-for-time-to-first-token-ttft-and-throughput-tokens-sec.md)
+- (`#77`): [What is the difference between prefill phase and decoding phase?](../ai-system-design/what-is-the-difference-between-prefill-phase-and-decoding-phase.md)
+- (`#31`): [What is Server-Sent Events (SSE) streaming for LLM responses?](../ai-system-design/what-is-server-sent-events-sse-streaming-for-llm-responses.md)
 
 <!-- RELATED:END -->
 

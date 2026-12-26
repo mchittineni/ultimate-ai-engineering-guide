@@ -64,9 +64,9 @@ class DifferentialAttention(nn.Module):
 
 ## Related Concepts
 
-- [[How does contextual compression reduce context window token usage during RAG?]] (`#128`): [How does contextual compression reduce context window token usage during RAG?](../rag-and-vector-databases/how-does-contextual-compression-reduce-context-window-token-usage-during-rag.md)
-- [[How to measure model hallucination rate using NLI (Natural Language Inference) entailment models?]] (`#176`): [How to measure model hallucination rate using NLI (Natural Language Inference) entailment models?](../evaluation-and-testing/how-to-measure-model-hallucination-rate-using-nli-natural-language-inference-entailment-models.md)
-- [[How to build an automated RAG evaluation harness measuring Context Precision and Recall?]] (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
+- (`#128`): [How does contextual compression reduce context window token usage during RAG?](../rag-and-vector-databases/how-does-contextual-compression-reduce-context-window-token-usage-during-rag.md)
+- (`#176`): [How to measure model hallucination rate using NLI (Natural Language Inference) entailment models?](../evaluation-and-testing/how-to-measure-model-hallucination-rate-using-nli-natural-language-inference-entailment-models.md)
+- (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
 
 <!-- RELATED:END -->
 

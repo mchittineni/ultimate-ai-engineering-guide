@@ -60,9 +60,9 @@ tool_call_payload = {
 
 ## Related Concepts
 
-- [[How do you enforce structured JSON outputs from an LLM?]] (`#17`): [How do you enforce structured JSON outputs from an LLM?](../prompt-engineering/how-do-you-enforce-structured-json-outputs-from-an-llm.md)
-- [[What is data exfiltration via LLM tool calls?]] (`#92`): [What is data exfiltration via LLM tool calls?](../ai-safety-and-governance/what-is-data-exfiltration-via-llm-tool-calls.md)
-- [[What is an agent tool schema and how do parameters get validated before invocation?]] (`#131`): [What is an agent tool schema and how do parameters get validated before invocation?](../ai-agents-and-mcp/what-is-an-agent-tool-schema-and-how-do-parameters-get-validated-before-invocation.md)
+- (`#17`): [How do you enforce structured JSON outputs from an LLM?](../prompt-engineering/how-do-you-enforce-structured-json-outputs-from-an-llm.md)
+- (`#92`): [What is data exfiltration via LLM tool calls?](../ai-safety-and-governance/what-is-data-exfiltration-via-llm-tool-calls.md)
+- (`#131`): [What is an agent tool schema and how do parameters get validated before invocation?](../ai-agents-and-mcp/what-is-an-agent-tool-schema-and-how-do-parameters-get-validated-before-invocation.md)
 
 <!-- RELATED:END -->
 

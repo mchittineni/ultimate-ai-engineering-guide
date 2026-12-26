@@ -66,9 +66,9 @@ async def analyze_code_clean(code_snippet: str) -> CodeAnalysis:
 
 ## Related Concepts
 
-- [[What is prompt priming and how does it set expectations for LLM responses?]] (`#111`): [What is prompt priming and how does it set expectations for LLM responses?](../prompt-engineering/what-is-prompt-priming-and-how-does-it-set-expectations-for-llm-responses.md)
-- [[What is an agent system prompt and how does it define tool availability?]] (`#135`): [What is an agent system prompt and how does it define tool availability?](../ai-agents-and-mcp/what-is-an-agent-system-prompt-and-how-does-it-define-tool-availability.md)
-- [[How to handle live coding failures and non-deterministic model outputs during interviews?]] (`#197`): [How to handle live coding failures and non-deterministic model outputs during interviews?](../interview-experience/how-to-handle-live-coding-failures-and-non-deterministic-model-outputs-during-interviews.md)
+- (`#111`): [What is prompt priming and how does it set expectations for LLM responses?](../prompt-engineering/what-is-prompt-priming-and-how-does-it-set-expectations-for-llm-responses.md)
+- (`#135`): [What is an agent system prompt and how does it define tool availability?](../ai-agents-and-mcp/what-is-an-agent-system-prompt-and-how-does-it-define-tool-availability.md)
+- (`#197`): [How to handle live coding failures and non-deterministic model outputs during interviews?](../interview-experience/how-to-handle-live-coding-failures-and-non-deterministic-model-outputs-during-interviews.md)
 
 <!-- RELATED:END -->
 

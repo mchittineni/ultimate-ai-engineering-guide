@@ -53,9 +53,9 @@ Structured response framework summary table to use in interviews:
 
 ## Related Concepts
 
-- [[What is hallucination and what are its primary causes?]] (`#93`): [What is hallucination and what are its primary causes?](../ai-safety-and-governance/what-is-hallucination-and-what-are-its-primary-causes.md)
-- [[What is faithfulness vs answer relevance in LLM evals?]] (`#87`): [What is faithfulness vs answer relevance in LLM evals?](../evaluation-and-testing/what-is-faithfulness-vs-answer-relevance-in-llm-evals.md)
-- [[What is Retrieval-Augmented Generation (RAG) and why is it used?]] (`#19`): [What is Retrieval-Augmented Generation (RAG) and why is it used?](../rag-and-vector-databases/what-is-retrieval-augmented-generation-rag-and-why-is-it-used.md)
+- (`#93`): [What is hallucination and what are its primary causes?](../ai-safety-and-governance/what-is-hallucination-and-what-are-its-primary-causes.md)
+- (`#87`): [What is faithfulness vs answer relevance in LLM evals?](../evaluation-and-testing/what-is-faithfulness-vs-answer-relevance-in-llm-evals.md)
+- (`#19`): [What is Retrieval-Augmented Generation (RAG) and why is it used?](../rag-and-vector-databases/what-is-retrieval-augmented-generation-rag-and-why-is-it-used.md)
 
 <!-- RELATED:END -->
 

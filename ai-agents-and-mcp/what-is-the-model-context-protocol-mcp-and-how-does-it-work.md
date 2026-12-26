@@ -85,9 +85,9 @@ if __name__ == "__main__":
 
 ## Related Concepts
 
-- [[How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?]] (`#190`): [How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?](../ai-safety-and-governance/how-to-audit-and-secure-model-context-protocol-mcp-servers-against-unauthorized-tool-invocation.md)
-- [[What is Server-Sent Events (SSE) streaming for LLM responses?]] (`#31`): [What is Server-Sent Events (SSE) streaming for LLM responses?](../ai-system-design/what-is-server-sent-events-sse-streaming-for-llm-responses.md)
-- [[How does LLM tool use and function calling work?]] (`#24`): [How does LLM tool use and function calling work?](../ai-agents-and-mcp/how-does-llm-tool-use-and-function-calling-work.md)
+- (`#190`): [How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?](../ai-safety-and-governance/how-to-audit-and-secure-model-context-protocol-mcp-servers-against-unauthorized-tool-invocation.md)
+- (`#31`): [What is Server-Sent Events (SSE) streaming for LLM responses?](../ai-system-design/what-is-server-sent-events-sse-streaming-for-llm-responses.md)
+- (`#24`): [How does LLM tool use and function calling work?](../ai-agents-and-mcp/how-does-llm-tool-use-and-function-calling-work.md)
 
 <!-- RELATED:END -->
 

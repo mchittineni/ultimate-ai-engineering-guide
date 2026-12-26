@@ -113,9 +113,9 @@ def verify_model_artifact(path: Path, expected_sha256: str, allow_legacy: bool =
 
 ## Related Concepts
 
-- [[What is training data poisoning and how do backdoor triggers survive fine-tuning?]] (`#202`): [What is training data poisoning and how do backdoor triggers survive fine-tuning?](../ai-safety-and-governance/what-is-training-data-poisoning-and-how-do-backdoor-triggers-survive-fine-tuning.md)
-- [[What is data lineage tracking for RAG documents and enterprise vector stores?]] (`#185`): [What is data lineage tracking for RAG documents and enterprise vector stores?](../ai-safety-and-governance/what-is-data-lineage-tracking-for-rag-documents-and-enterprise-vector-stores.md)
-- [[How do sandbox execution environments secure Code Interpreter tools?]] (`#140`): [How do sandbox execution environments secure Code Interpreter tools?](../ai-agents-and-mcp/how-do-sandbox-execution-environments-secure-code-interpreter-tools.md)
+- (`#202`): [What is training data poisoning and how do backdoor triggers survive fine-tuning?](../ai-safety-and-governance/what-is-training-data-poisoning-and-how-do-backdoor-triggers-survive-fine-tuning.md)
+- (`#185`): [What is data lineage tracking for RAG documents and enterprise vector stores?](../ai-safety-and-governance/what-is-data-lineage-tracking-for-rag-documents-and-enterprise-vector-stores.md)
+- (`#140`): [How do sandbox execution environments secure Code Interpreter tools?](../ai-agents-and-mcp/how-do-sandbox-execution-environments-secure-code-interpreter-tools.md)
 
 <!-- RELATED:END -->
 
