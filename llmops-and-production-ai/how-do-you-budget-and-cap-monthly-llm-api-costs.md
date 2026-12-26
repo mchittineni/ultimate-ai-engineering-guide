@@ -69,9 +69,9 @@ class BudgetTracker:
 
 ## Related Concepts
 
-- [[What is cost attribution modeling per user, team, and organization in LLM applications?]] (`#162`): [What is cost attribution modeling per user, team, and organization in LLM applications?](../llmops-and-production-ai/what-is-cost-attribution-modeling-per-user-team-and-organization-in-llm-applications.md)
-- [[How does semantic caching reduce LLM API latency and cost?]] (`#32`): [How does semantic caching reduce LLM API latency and cost?](../ai-system-design/how-does-semantic-caching-reduce-llm-api-latency-and-cost.md)
-- [[How do you architect real-time anomaly detection for rogue agent spends?]] (`#85`): [How do you architect real-time anomaly detection for rogue agent spends?](../llmops-and-production-ai/how-do-you-architect-real-time-anomaly-detection-for-rogue-agent-spends.md)
+- (`#162`): [What is cost attribution modeling per user, team, and organization in LLM applications?](../llmops-and-production-ai/what-is-cost-attribution-modeling-per-user-team-and-organization-in-llm-applications.md)
+- (`#32`): [How does semantic caching reduce LLM API latency and cost?](../ai-system-design/how-does-semantic-caching-reduce-llm-api-latency-and-cost.md)
+- (`#85`): [How do you architect real-time anomaly detection for rogue agent spends?](../llmops-and-production-ai/how-do-you-architect-real-time-anomaly-detection-for-rogue-agent-spends.md)
 
 <!-- RELATED:END -->
 

@@ -59,9 +59,9 @@ training_args = TrainingArguments(
 
 ## Related Concepts
 
-- [[What is the difference between pre-training, fine-tuning, and in-context learning?]] (`#27`): [What is the difference between pre-training, fine-tuning, and in-context learning?](../fine-tuning-and-adaptation/what-is-the-difference-between-pre-training-fine-tuning-and-in-context-learning.md)
-- [[What is dataset formatting for instruction tuning (Alpaca vs ShareGPT formats)?]] (`#141`): [What is dataset formatting for instruction tuning (Alpaca vs ShareGPT formats)?](../fine-tuning-and-adaptation/what-is-dataset-formatting-for-instruction-tuning-alpaca-vs-sharegpt-formats.md)
-- [[How to answer scenario questions about trade-offs between RAG and Fine-Tuning?]] (`#194`): [How to answer scenario questions about trade-offs between RAG and Fine-Tuning?](../interview-experience/how-to-answer-scenario-questions-about-trade-offs-between-rag-and-fine-tuning.md)
+- (`#27`): [What is the difference between pre-training, fine-tuning, and in-context learning?](../fine-tuning-and-adaptation/what-is-the-difference-between-pre-training-fine-tuning-and-in-context-learning.md)
+- (`#141`): [What is dataset formatting for instruction tuning (Alpaca vs ShareGPT formats)?](../fine-tuning-and-adaptation/what-is-dataset-formatting-for-instruction-tuning-alpaca-vs-sharegpt-formats.md)
+- (`#194`): [How to answer scenario questions about trade-offs between RAG and Fine-Tuning?](../interview-experience/how-to-answer-scenario-questions-about-trade-offs-between-rag-and-fine-tuning.md)
 
 <!-- RELATED:END -->
 

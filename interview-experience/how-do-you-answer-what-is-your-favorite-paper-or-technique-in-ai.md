@@ -53,9 +53,9 @@ Sample answer outline for **Group Relative Policy Optimization (GRPO)**:
 
 ## Related Concepts
 
-- [[How does speculative decoding speed up LLM inference?]] (`#34`): [How does speculative decoding speed up LLM inference?](../ai-system-design/how-does-speculative-decoding-speed-up-llm-inference.md)
-- [[How does Direct Preference Optimization (DPO) differ from RLHF?]] (`#29`): [How does Direct Preference Optimization (DPO) differ from RLHF?](../fine-tuning-and-adaptation/how-does-direct-preference-optimization-dpo-differ-from-rlhf.md)
-- [[How does FlashAttention optimize memory and speed via tiling?]] (`#55`): [How does FlashAttention optimize memory and speed via tiling?](../llm-fundamentals/how-does-flashattention-optimize-memory-and-speed-via-tiling.md)
+- (`#34`): [How does speculative decoding speed up LLM inference?](../ai-system-design/how-does-speculative-decoding-speed-up-llm-inference.md)
+- (`#29`): [How does Direct Preference Optimization (DPO) differ from RLHF?](../fine-tuning-and-adaptation/how-does-direct-preference-optimization-dpo-differ-from-rlhf.md)
+- (`#55`): [How does FlashAttention optimize memory and speed via tiling?](../llm-fundamentals/how-does-flashattention-optimize-memory-and-speed-via-tiling.md)
 
 <!-- RELATED:END -->
 

@@ -71,9 +71,9 @@ print(check_verbatim_copyright_overlap(tail_copy, corpus, window_words=10))
 
 ## Related Concepts
 
-- [[What is indirect prompt injection and how does it occur when parsing web pages/documents?]] (`#181`): [What is indirect prompt injection and how does it occur when parsing web pages/documents?](../ai-safety-and-governance/what-is-indirect-prompt-injection-and-how-does-it-occur-when-parsing-web-pages-documents.md)
-- [[What is data lineage tracking for RAG documents and enterprise vector stores?]] (`#185`): [What is data lineage tracking for RAG documents and enterprise vector stores?](../ai-safety-and-governance/what-is-data-lineage-tracking-for-rag-documents-and-enterprise-vector-stores.md)
-- [[How to prevent Data Exfiltration via Markdown image tags and hidden web beacons in LLM outputs?]] (`#186`): [How to prevent Data Exfiltration via Markdown image tags and hidden web beacons in LLM outputs?](../ai-safety-and-governance/how-to-prevent-data-exfiltration-via-markdown-image-tags-and-hidden-web-beacons-in-llm-outputs.md)
+- (`#181`): [What is indirect prompt injection and how does it occur when parsing web pages/documents?](../ai-safety-and-governance/what-is-indirect-prompt-injection-and-how-does-it-occur-when-parsing-web-pages-documents.md)
+- (`#185`): [What is data lineage tracking for RAG documents and enterprise vector stores?](../ai-safety-and-governance/what-is-data-lineage-tracking-for-rag-documents-and-enterprise-vector-stores.md)
+- (`#186`): [How to prevent Data Exfiltration via Markdown image tags and hidden web beacons in LLM outputs?](../ai-safety-and-governance/how-to-prevent-data-exfiltration-via-markdown-image-tags-and-hidden-web-beacons-in-llm-outputs.md)
 
 <!-- RELATED:END -->
 

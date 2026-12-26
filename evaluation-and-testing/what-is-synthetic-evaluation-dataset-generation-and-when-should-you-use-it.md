@@ -62,9 +62,9 @@ OUTPUT JSON FORMAT:
 
 ## Related Concepts
 
-- [[What is meta-prompting and how can an LLM generate or optimize its own prompts?]] (`#113`): [What is meta-prompting and how can an LLM generate or optimize its own prompts?](../prompt-engineering/what-is-meta-prompting-and-how-can-an-llm-generate-or-optimize-its-own-prompts.md)
-- [[How to build a continuous evaluation pipeline sampling production traces for human review?]] (`#168`): [How to build a continuous evaluation pipeline sampling production traces for human review?](../llmops-and-production-ai/how-to-build-a-continuous-evaluation-pipeline-sampling-production-traces-for-human-review.md)
-- [[How to build an automated RAG evaluation harness measuring Context Precision and Recall?]] (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
+- (`#113`): [What is meta-prompting and how can an LLM generate or optimize its own prompts?](../prompt-engineering/what-is-meta-prompting-and-how-can-an-llm-generate-or-optimize-its-own-prompts.md)
+- (`#168`): [How to build a continuous evaluation pipeline sampling production traces for human review?](../llmops-and-production-ai/how-to-build-a-continuous-evaluation-pipeline-sampling-production-traces-for-human-review.md)
+- (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
 
 <!-- RELATED:END -->
 

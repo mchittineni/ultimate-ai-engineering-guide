@@ -54,9 +54,9 @@ REQUIRED FORMAT:
 
 ## Related Concepts
 
-- [[What is model jailbreaking and how do safety classifiers block it?]] (`#184`): [What is model jailbreaking and how do safety classifiers block it?](../ai-safety-and-governance/what-is-model-jailbreaking-and-how-do-safety-classifiers-block-it.md)
-- [[What is assertion testing in LLM unit tests?]] (`#173`): [What is assertion testing in LLM unit tests?](../evaluation-and-testing/what-is-assertion-testing-in-llm-unit-tests.md)
-- [[How to explain LLM hallucination mitigation in a system design interview?]] (`#195`): [How to explain LLM hallucination mitigation in a system design interview?](../interview-experience/how-to-explain-llm-hallucination-mitigation-in-a-system-design-interview.md)
+- (`#184`): [What is model jailbreaking and how do safety classifiers block it?](../ai-safety-and-governance/what-is-model-jailbreaking-and-how-do-safety-classifiers-block-it.md)
+- (`#173`): [What is assertion testing in LLM unit tests?](../evaluation-and-testing/what-is-assertion-testing-in-llm-unit-tests.md)
+- (`#195`): [How to explain LLM hallucination mitigation in a system design interview?](../interview-experience/how-to-explain-llm-hallucination-mitigation-in-a-system-design-interview.md)
 
 <!-- RELATED:END -->
 

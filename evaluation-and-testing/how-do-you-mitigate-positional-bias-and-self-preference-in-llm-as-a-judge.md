@@ -62,9 +62,9 @@ def evaluate_pairwise_unbiased(llm_judge_fn, prompt: str, resp_a: str, resp_b: s
 
 ## Related Concepts
 
-- [[What is LLM-as-a-Judge and how is it used for automated evaluations?]] (`#39`): [What is LLM-as-a-Judge and how is it used for automated evaluations?](../evaluation-and-testing/what-is-llm-as-a-judge-and-how-is-it-used-for-automated-evaluations.md)
-- [[How to mitigate Verbosity Bias and Position Bias in LLM-as-a-Judge evaluations?]] (`#177`): [How to mitigate Verbosity Bias and Position Bias in LLM-as-a-Judge evaluations?](../evaluation-and-testing/how-to-mitigate-verbosity-bias-and-position-bias-in-llm-as-a-judge-evaluations.md)
-- [[How do you design few-shot examples to prevent label bias?]] (`#59`): [How do you design few-shot examples to prevent label bias?](../prompt-engineering/how-do-you-design-few-shot-examples-to-prevent-label-bias.md)
+- (`#39`): [What is LLM-as-a-Judge and how is it used for automated evaluations?](../evaluation-and-testing/what-is-llm-as-a-judge-and-how-is-it-used-for-automated-evaluations.md)
+- (`#177`): [How to mitigate Verbosity Bias and Position Bias in LLM-as-a-Judge evaluations?](../evaluation-and-testing/how-to-mitigate-verbosity-bias-and-position-bias-in-llm-as-a-judge-evaluations.md)
+- (`#59`): [How do you design few-shot examples to prevent label bias?](../prompt-engineering/how-do-you-design-few-shot-examples-to-prevent-label-bias.md)
 
 <!-- RELATED:END -->
 

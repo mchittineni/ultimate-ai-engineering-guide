@@ -62,9 +62,9 @@ Project repository layout for a top-tier take-home submission:
 
 ## Related Concepts
 
-- [[How do you build a CI/CD prompt regression testing suite?]] (`#41`): [How do you build a CI/CD prompt regression testing suite?](../evaluation-and-testing/how-do-you-build-a-ci-cd-prompt-regression-testing-suite.md)
-- [[How do you implement distributed tracing for multi-step LLM pipelines?]] (`#8`): [How do you implement distributed tracing for multi-step LLM pipelines?](../llmops-and-production-ai/how-do-you-implement-distributed-tracing-for-multi-step-llm-pipelines.md)
-- [[How do you implement fallback routing and rate limiting for LLM APIs?]] (`#37`): [How do you implement fallback routing and rate limiting for LLM APIs?](../llmops-and-production-ai/how-do-you-implement-fallback-routing-and-rate-limiting-for-llm-apis.md)
+- (`#41`): [How do you build a CI/CD prompt regression testing suite?](../evaluation-and-testing/how-do-you-build-a-ci-cd-prompt-regression-testing-suite.md)
+- (`#8`): [How do you implement distributed tracing for multi-step LLM pipelines?](../llmops-and-production-ai/how-do-you-implement-distributed-tracing-for-multi-step-llm-pipelines.md)
+- (`#37`): [How do you implement fallback routing and rate limiting for LLM APIs?](../llmops-and-production-ai/how-do-you-implement-fallback-routing-and-rate-limiting-for-llm-apis.md)
 
 <!-- RELATED:END -->
 

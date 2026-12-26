@@ -73,9 +73,9 @@ DeepSpeed configuration JSON for ZeRO-3 with CPU offloading:
 
 ## Related Concepts
 
-- [[How do Mixture of Experts (MoE) architectures scale parameter count efficiently?]] (`#106`): [How do Mixture of Experts (MoE) architectures scale parameter count efficiently?](../llm-fundamentals/how-do-mixture-of-experts-moe-architectures-scale-parameter-count-efficiently.md)
-- [[What is gradient accumulation and how does it simulate larger batch sizes on small GPUs?]] (`#143`): [What is gradient accumulation and how does it simulate larger batch sizes on small GPUs?](../fine-tuning-and-adaptation/what-is-gradient-accumulation-and-how-does-it-simulate-larger-batch-sizes-on-small-gpus.md)
-- [[How do tensor parallelism (TP) and pipeline parallelism (PP) split large model weights across multi-GPU nodes?]] (`#157`): [How do tensor parallelism (TP) and pipeline parallelism (PP) split large model weights across multi-GPU nodes?](../ai-system-design/how-do-tensor-parallelism-tp-and-pipeline-parallelism-pp-split-large-model-weights-across-multi-gpu-nodes.md)
+- (`#106`): [How do Mixture of Experts (MoE) architectures scale parameter count efficiently?](../llm-fundamentals/how-do-mixture-of-experts-moe-architectures-scale-parameter-count-efficiently.md)
+- (`#143`): [What is gradient accumulation and how does it simulate larger batch sizes on small GPUs?](../fine-tuning-and-adaptation/what-is-gradient-accumulation-and-how-does-it-simulate-larger-batch-sizes-on-small-gpus.md)
+- (`#157`): [How do tensor parallelism (TP) and pipeline parallelism (PP) split large model weights across multi-GPU nodes?](../ai-system-design/how-do-tensor-parallelism-tp-and-pipeline-parallelism-pp-split-large-model-weights-across-multi-gpu-nodes.md)
 
 <!-- RELATED:END -->
 

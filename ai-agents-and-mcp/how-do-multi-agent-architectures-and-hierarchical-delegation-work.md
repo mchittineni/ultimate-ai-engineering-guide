@@ -71,9 +71,9 @@ print("Next target node:", supervisor_router({"messages": [{"content": "CODE_COM
 
 ## Related Concepts
 
-- [[How do DAG-based Multi-Agent Orchestrators prevent state deadlocks?]] (`#139`): [How do DAG-based Multi-Agent Orchestrators prevent state deadlocks?](../ai-agents-and-mcp/how-do-dag-based-multi-agent-orchestrators-prevent-state-deadlocks.md)
-- [[How to design an autonomous multi-agent software engineering system in a staff-level interview?]] (`#200`): [How to design an autonomous multi-agent software engineering system in a staff-level interview?](../interview-experience/how-to-design-an-autonomous-multi-agent-software-engineering-system-in-a-staff-level-interview.md)
-- [[How do you prevent infinite agentic loops and runaway execution?]] (`#70`): [How do you prevent infinite agentic loops and runaway execution?](../ai-agents-and-mcp/how-do-you-prevent-infinite-agentic-loops-and-runaway-execution.md)
+- (`#139`): [How do DAG-based Multi-Agent Orchestrators prevent state deadlocks?](../ai-agents-and-mcp/how-do-dag-based-multi-agent-orchestrators-prevent-state-deadlocks.md)
+- (`#200`): [How to design an autonomous multi-agent software engineering system in a staff-level interview?](../interview-experience/how-to-design-an-autonomous-multi-agent-software-engineering-system-in-a-staff-level-interview.md)
+- (`#70`): [How do you prevent infinite agentic loops and runaway execution?](../ai-agents-and-mcp/how-do-you-prevent-infinite-agentic-loops-and-runaway-execution.md)
 
 <!-- RELATED:END -->
 

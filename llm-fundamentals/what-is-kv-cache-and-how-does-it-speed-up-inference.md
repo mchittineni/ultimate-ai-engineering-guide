@@ -98,9 +98,9 @@ class CausalSelfAttentionWithKVCache(nn.Module):
 
 ## Related Concepts
 
-- [[What is the difference between prefill phase and decoding phase?]] (`#77`): [What is the difference between prefill phase and decoding phase?](../ai-system-design/what-is-the-difference-between-prefill-phase-and-decoding-phase.md)
-- [[What is prefix caching (prompt caching) and how does it eliminate redundant KV computation?]] (`#152`): [What is prefix caching (prompt caching) and how does it eliminate redundant KV computation?](../ai-system-design/what-is-prefix-caching-prompt-caching-and-how-does-it-eliminate-redundant-kv-computation.md)
-- [[How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?]] (`#159`): [How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?](../ai-system-design/how-does-vllm-pagedattention-manage-virtual-memory-pages-to-eliminate-kv-cache-fragmentation.md)
+- (`#77`): [What is the difference between prefill phase and decoding phase?](../ai-system-design/what-is-the-difference-between-prefill-phase-and-decoding-phase.md)
+- (`#152`): [What is prefix caching (prompt caching) and how does it eliminate redundant KV computation?](../ai-system-design/what-is-prefix-caching-prompt-caching-and-how-does-it-eliminate-redundant-kv-computation.md)
+- (`#159`): [How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?](../ai-system-design/how-does-vllm-pagedattention-manage-virtual-memory-pages-to-eliminate-kv-cache-fragmentation.md)
 
 <!-- RELATED:END -->
 

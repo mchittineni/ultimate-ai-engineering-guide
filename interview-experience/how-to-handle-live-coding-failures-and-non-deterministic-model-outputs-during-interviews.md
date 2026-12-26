@@ -64,9 +64,9 @@ def parse_interview_response(raw_llm_json_str: str) -> EntityExtraction:
 
 ## Related Concepts
 
-- [[What is assertion testing in LLM unit tests?]] (`#173`): [What is assertion testing in LLM unit tests?](../evaluation-and-testing/what-is-assertion-testing-in-llm-unit-tests.md)
-- [[How to build automated adversarial red teaming engines to discover safety guardrail bypasses?]] (`#180`): [How to build automated adversarial red teaming engines to discover safety guardrail bypasses?](../evaluation-and-testing/how-to-build-automated-adversarial-red-teaming-engines-to-discover-safety-guardrail-bypasses.md)
-- [[How to prepare for an AI Engineer coding interview (raw SDK vs frameworks)?]] (`#191`): [How to prepare for an AI Engineer coding interview (raw SDK vs frameworks)?](../interview-experience/how-to-prepare-for-an-ai-engineer-coding-interview-raw-sdk-vs-frameworks.md)
+- (`#173`): [What is assertion testing in LLM unit tests?](../evaluation-and-testing/what-is-assertion-testing-in-llm-unit-tests.md)
+- (`#180`): [How to build automated adversarial red teaming engines to discover safety guardrail bypasses?](../evaluation-and-testing/how-to-build-automated-adversarial-red-teaming-engines-to-discover-safety-guardrail-bypasses.md)
+- (`#191`): [How to prepare for an AI Engineer coding interview (raw SDK vs frameworks)?](../interview-experience/how-to-prepare-for-an-ai-engineer-coding-interview-raw-sdk-vs-frameworks.md)
 
 <!-- RELATED:END -->
 

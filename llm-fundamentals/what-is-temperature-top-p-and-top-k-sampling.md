@@ -56,9 +56,9 @@ def top_p_sampling(logits: torch.Tensor, top_p: float = 0.9, temp: float = 0.7) 
 
 ## Related Concepts
 
-- [[How do you enforce structured JSON outputs from an LLM?]] (`#17`): [How do you enforce structured JSON outputs from an LLM?](../prompt-engineering/how-do-you-enforce-structured-json-outputs-from-an-llm.md)
-- [[How to handle live coding failures and non-deterministic model outputs during interviews?]] (`#197`): [How to handle live coding failures and non-deterministic model outputs during interviews?](../interview-experience/how-to-handle-live-coding-failures-and-non-deterministic-model-outputs-during-interviews.md)
-- [[What is a logit and how is it converted to token probabilities via Softmax?]] (`#103`): [What is a logit and how is it converted to token probabilities via Softmax?](../llm-fundamentals/what-is-a-logit-and-how-is-it-converted-to-token-probabilities-via-softmax.md)
+- (`#17`): [How do you enforce structured JSON outputs from an LLM?](../prompt-engineering/how-do-you-enforce-structured-json-outputs-from-an-llm.md)
+- (`#197`): [How to handle live coding failures and non-deterministic model outputs during interviews?](../interview-experience/how-to-handle-live-coding-failures-and-non-deterministic-model-outputs-during-interviews.md)
+- (`#103`): [What is a logit and how is it converted to token probabilities via Softmax?](../llm-fundamentals/what-is-a-logit-and-how-is-it-converted-to-token-probabilities-via-softmax.md)
 
 <!-- RELATED:END -->
 

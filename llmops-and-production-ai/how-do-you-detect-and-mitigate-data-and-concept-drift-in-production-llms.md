@@ -59,9 +59,9 @@ print("Centroid Drift Distance:", detect_embedding_centroid_drift(base, curr))
 
 ## Related Concepts
 
-- [[How to detect semantic drift in user queries using embedding clustering over time?]] (`#167`): [How to detect semantic drift in user queries using embedding clustering over time?](../llmops-and-production-ai/how-to-detect-semantic-drift-in-user-queries-using-embedding-clustering-over-time.md)
-- [[How to build a continuous evaluation pipeline sampling production traces for human review?]] (`#168`): [How to build a continuous evaluation pipeline sampling production traces for human review?](../llmops-and-production-ai/how-to-build-a-continuous-evaluation-pipeline-sampling-production-traces-for-human-review.md)
-- [[How does semantic caching reduce LLM API latency and cost?]] (`#32`): [How does semantic caching reduce LLM API latency and cost?](../ai-system-design/how-does-semantic-caching-reduce-llm-api-latency-and-cost.md)
+- (`#167`): [How to detect semantic drift in user queries using embedding clustering over time?](../llmops-and-production-ai/how-to-detect-semantic-drift-in-user-queries-using-embedding-clustering-over-time.md)
+- (`#168`): [How to build a continuous evaluation pipeline sampling production traces for human review?](../llmops-and-production-ai/how-to-build-a-continuous-evaluation-pipeline-sampling-production-traces-for-human-review.md)
+- (`#32`): [How does semantic caching reduce LLM API latency and cost?](../ai-system-design/how-does-semantic-caching-reduce-llm-api-latency-and-cost.md)
 
 <!-- RELATED:END -->
 

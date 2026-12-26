@@ -66,9 +66,9 @@ class LinearAttention(nn.Module):
 
 ## Related Concepts
 
-- [[How do state space models (SSMs) like Mamba compare to Transformer self-attention?]] (`#109`): [How do state space models (SSMs) like Mamba compare to Transformer self-attention?](../llm-fundamentals/how-do-state-space-models-ssms-like-mamba-compare-to-transformer-self-attention.md)
-- [[How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?]] (`#159`): [How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?](../ai-system-design/how-does-vllm-pagedattention-manage-virtual-memory-pages-to-eliminate-kv-cache-fragmentation.md)
-- [[What is an attention mask and why is it needed during batch processing?]] (`#104`): [What is an attention mask and why is it needed during batch processing?](../llm-fundamentals/what-is-an-attention-mask-and-why-is-it-needed-during-batch-processing.md)
+- (`#109`): [How do state space models (SSMs) like Mamba compare to Transformer self-attention?](../llm-fundamentals/how-do-state-space-models-ssms-like-mamba-compare-to-transformer-self-attention.md)
+- (`#159`): [How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?](../ai-system-design/how-does-vllm-pagedattention-manage-virtual-memory-pages-to-eliminate-kv-cache-fragmentation.md)
+- (`#104`): [What is an attention mask and why is it needed during batch processing?](../llm-fundamentals/what-is-an-attention-mask-and-why-is-it-needed-during-batch-processing.md)
 
 <!-- RELATED:END -->
 

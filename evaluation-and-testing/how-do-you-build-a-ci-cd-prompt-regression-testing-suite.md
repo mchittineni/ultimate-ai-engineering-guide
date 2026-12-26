@@ -78,9 +78,9 @@ jobs:
 
 ## Related Concepts
 
-- [[What is prompt versioning and why is it essential?]] (`#81`): [What is prompt versioning and why is it essential?](../llmops-and-production-ai/what-is-prompt-versioning-and-why-is-it-essential.md)
-- [[How do you set up automated prompt regression pipelines in GitHub Actions CI/CD?]] (`#166`): [How do you set up automated prompt regression pipelines in GitHub Actions CI/CD?](../llmops-and-production-ai/how-do-you-set-up-automated-prompt-regression-pipelines-in-github-actions-ci-cd.md)
-- [[What is assertion testing in LLM unit tests?]] (`#173`): [What is assertion testing in LLM unit tests?](../evaluation-and-testing/what-is-assertion-testing-in-llm-unit-tests.md)
+- (`#81`): [What is prompt versioning and why is it essential?](../llmops-and-production-ai/what-is-prompt-versioning-and-why-is-it-essential.md)
+- (`#166`): [How do you set up automated prompt regression pipelines in GitHub Actions CI/CD?](../llmops-and-production-ai/how-do-you-set-up-automated-prompt-regression-pipelines-in-github-actions-ci-cd.md)
+- (`#173`): [What is assertion testing in LLM unit tests?](../evaluation-and-testing/what-is-assertion-testing-in-llm-unit-tests.md)
 
 <!-- RELATED:END -->
 

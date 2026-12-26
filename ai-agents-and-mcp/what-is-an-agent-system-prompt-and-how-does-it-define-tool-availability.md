@@ -65,9 +65,9 @@ print(generate_agent_system_prompt("Senior DevOps Engineer", tools))
 
 ## Related Concepts
 
-- [[What is an agent tool schema and how do parameters get validated before invocation?]] (`#131`): [What is an agent tool schema and how do parameters get validated before invocation?](../ai-agents-and-mcp/what-is-an-agent-tool-schema-and-how-do-parameters-get-validated-before-invocation.md)
-- [[What is semantic versioning for prompts and model configurations in production deployments?]] (`#164`): [What is semantic versioning for prompts and model configurations in production deployments?](../llmops-and-production-ai/what-is-semantic-versioning-for-prompts-and-model-configurations-in-production-deployments.md)
-- [[How to prepare for an AI Engineer coding interview (raw SDK vs frameworks)?]] (`#191`): [How to prepare for an AI Engineer coding interview (raw SDK vs frameworks)?](../interview-experience/how-to-prepare-for-an-ai-engineer-coding-interview-raw-sdk-vs-frameworks.md)
+- (`#131`): [What is an agent tool schema and how do parameters get validated before invocation?](../ai-agents-and-mcp/what-is-an-agent-tool-schema-and-how-do-parameters-get-validated-before-invocation.md)
+- (`#164`): [What is semantic versioning for prompts and model configurations in production deployments?](../llmops-and-production-ai/what-is-semantic-versioning-for-prompts-and-model-configurations-in-production-deployments.md)
+- (`#191`): [How to prepare for an AI Engineer coding interview (raw SDK vs frameworks)?](../interview-experience/how-to-prepare-for-an-ai-engineer-coding-interview-raw-sdk-vs-frameworks.md)
 
 <!-- RELATED:END -->
 

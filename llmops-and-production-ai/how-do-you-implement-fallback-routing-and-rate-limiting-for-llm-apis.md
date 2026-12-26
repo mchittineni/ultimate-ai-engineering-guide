@@ -77,9 +77,9 @@ print("Result:", result)
 
 ## Related Concepts
 
-- [[How do you design a multi-tenant LLM gateway with rate limits?]] (`#79`): [How do you design a multi-tenant LLM gateway with rate limits?](../ai-system-design/how-do-you-design-a-multi-tenant-llm-gateway-with-rate-limits.md)
-- [[What is graceful degradation in AI services when model providers experience downtime?]] (`#155`): [What is graceful degradation in AI services when model providers experience downtime?](../ai-system-design/what-is-graceful-degradation-in-ai-services-when-model-providers-experience-downtime.md)
-- [[What is fallback configuration when primary LLM providers return 5xx errors?]] (`#165`): [What is fallback configuration when primary LLM providers return 5xx errors?](../llmops-and-production-ai/what-is-fallback-configuration-when-primary-llm-providers-return-5xx-errors.md)
+- (`#79`): [How do you design a multi-tenant LLM gateway with rate limits?](../ai-system-design/how-do-you-design-a-multi-tenant-llm-gateway-with-rate-limits.md)
+- (`#155`): [What is graceful degradation in AI services when model providers experience downtime?](../ai-system-design/what-is-graceful-degradation-in-ai-services-when-model-providers-experience-downtime.md)
+- (`#165`): [What is fallback configuration when primary LLM providers return 5xx errors?](../llmops-and-production-ai/what-is-fallback-configuration-when-primary-llm-providers-return-5xx-errors.md)
 
 <!-- RELATED:END -->
 

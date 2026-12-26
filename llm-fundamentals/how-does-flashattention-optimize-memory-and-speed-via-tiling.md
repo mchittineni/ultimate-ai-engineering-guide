@@ -63,9 +63,9 @@ def online_softmax_chunk(prev_max, prev_sum, new_chunk_logits):
 
 ## Related Concepts
 
-- [[What is GPU VRAM bandwidth and why is decoding memory-bound?]] (`#78`): [What is GPU VRAM bandwidth and why is decoding memory-bound?](../ai-system-design/what-is-gpu-vram-bandwidth-and-why-is-decoding-memory-bound.md)
-- [[What is the difference between prefill phase and decoding phase?]] (`#77`): [What is the difference between prefill phase and decoding phase?](../ai-system-design/what-is-the-difference-between-prefill-phase-and-decoding-phase.md)
-- [[How do state space models (SSMs) like Mamba compare to Transformer self-attention?]] (`#109`): [How do state space models (SSMs) like Mamba compare to Transformer self-attention?](../llm-fundamentals/how-do-state-space-models-ssms-like-mamba-compare-to-transformer-self-attention.md)
+- (`#78`): [What is GPU VRAM bandwidth and why is decoding memory-bound?](../ai-system-design/what-is-gpu-vram-bandwidth-and-why-is-decoding-memory-bound.md)
+- (`#77`): [What is the difference between prefill phase and decoding phase?](../ai-system-design/what-is-the-difference-between-prefill-phase-and-decoding-phase.md)
+- (`#109`): [How do state space models (SSMs) like Mamba compare to Transformer self-attention?](../llm-fundamentals/how-do-state-space-models-ssms-like-mamba-compare-to-transformer-self-attention.md)
 
 <!-- RELATED:END -->
 

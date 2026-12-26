@@ -56,9 +56,9 @@ User Query: What is the weather in Seattle?
 
 ## Related Concepts
 
-- [[What is indirect prompt injection and how does it occur when parsing web pages/documents?]] (`#181`): [What is indirect prompt injection and how does it occur when parsing web pages/documents?](../ai-safety-and-governance/what-is-indirect-prompt-injection-and-how-does-it-occur-when-parsing-web-pages-documents.md)
-- [[What is a system prompt and how does it steer model behavior?]] (`#56`): [What is a system prompt and how does it steer model behavior?](../prompt-engineering/what-is-a-system-prompt-and-how-does-it-steer-model-behavior.md)
-- [[What is system prompt exfiltration and how to prevent it?]] (`#91`): [What is system prompt exfiltration and how to prevent it?](../ai-safety-and-governance/what-is-system-prompt-exfiltration-and-how-to-prevent-it.md)
+- (`#181`): [What is indirect prompt injection and how does it occur when parsing web pages/documents?](../ai-safety-and-governance/what-is-indirect-prompt-injection-and-how-does-it-occur-when-parsing-web-pages-documents.md)
+- (`#56`): [What is a system prompt and how does it steer model behavior?](../prompt-engineering/what-is-a-system-prompt-and-how-does-it-steer-model-behavior.md)
+- (`#91`): [What is system prompt exfiltration and how to prevent it?](../ai-safety-and-governance/what-is-system-prompt-exfiltration-and-how-to-prevent-it.md)
 
 <!-- RELATED:END -->
 

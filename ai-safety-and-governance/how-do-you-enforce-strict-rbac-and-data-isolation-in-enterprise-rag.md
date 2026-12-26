@@ -74,9 +74,9 @@ The security-critical property is not the syntax but where the tenant and role v
 
 ## Related Concepts
 
-- [[How to enforce Role-Based Access Control (RBAC) filtering in multi-tenant RAG vector search?]] (`#188`): [How to enforce Role-Based Access Control (RBAC) filtering in multi-tenant RAG vector search?](../ai-safety-and-governance/how-to-enforce-role-based-access-control-rbac-filtering-in-multi-tenant-rag-vector-search.md)
-- [[How do you design a multi-tenant LLM gateway with rate limits?]] (`#79`): [How do you design a multi-tenant LLM gateway with rate limits?](../ai-system-design/how-do-you-design-a-multi-tenant-llm-gateway-with-rate-limits.md)
-- [[What is document metadata filtering in vector databases?]] (`#123`): [What is document metadata filtering in vector databases?](../rag-and-vector-databases/what-is-document-metadata-filtering-in-vector-databases.md)
+- (`#188`): [How to enforce Role-Based Access Control (RBAC) filtering in multi-tenant RAG vector search?](../ai-safety-and-governance/how-to-enforce-role-based-access-control-rbac-filtering-in-multi-tenant-rag-vector-search.md)
+- (`#79`): [How do you design a multi-tenant LLM gateway with rate limits?](../ai-system-design/how-do-you-design-a-multi-tenant-llm-gateway-with-rate-limits.md)
+- (`#123`): [What is document metadata filtering in vector databases?](../rag-and-vector-databases/what-is-document-metadata-filtering-in-vector-databases.md)
 
 <!-- RELATED:END -->
 

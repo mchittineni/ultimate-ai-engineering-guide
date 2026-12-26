@@ -57,9 +57,9 @@ def hyde_retrieval(user_query: str, llm_fn, embedder_fn, vector_db):
 
 ## Related Concepts
 
-- [[How does Agentic Search handle real-time pagination and query refinement?]] (`#137`): [How does Agentic Search handle real-time pagination and query refinement?](../ai-agents-and-mcp/how-does-agentic-search-handle-real-time-pagination-and-query-refinement.md)
-- [[What is meta-prompting and how can an LLM generate or optimize its own prompts?]] (`#113`): [What is meta-prompting and how can an LLM generate or optimize its own prompts?](../prompt-engineering/what-is-meta-prompting-and-how-can-an-llm-generate-or-optimize-its-own-prompts.md)
-- [[What is semantic search and how does it differ from traditional keyword search?]] (`#122`): [What is semantic search and how does it differ from traditional keyword search?](../rag-and-vector-databases/what-is-semantic-search-and-how-does-it-differ-from-traditional-keyword-search.md)
+- (`#137`): [How does Agentic Search handle real-time pagination and query refinement?](../ai-agents-and-mcp/how-does-agentic-search-handle-real-time-pagination-and-query-refinement.md)
+- (`#113`): [What is meta-prompting and how can an LLM generate or optimize its own prompts?](../prompt-engineering/what-is-meta-prompting-and-how-can-an-llm-generate-or-optimize-its-own-prompts.md)
+- (`#122`): [What is semantic search and how does it differ from traditional keyword search?](../rag-and-vector-databases/what-is-semantic-search-and-how-does-it-differ-from-traditional-keyword-search.md)
 
 <!-- RELATED:END -->
 

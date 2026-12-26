@@ -65,9 +65,9 @@ print("Dequantized approximation:", w_int8.float() * scale)
 
 ## Related Concepts
 
-- [[What is GPU VRAM bandwidth and why is decoding memory-bound?]] (`#78`): [What is GPU VRAM bandwidth and why is decoding memory-bound?](../ai-system-design/what-is-gpu-vram-bandwidth-and-why-is-decoding-memory-bound.md)
-- [[How does GGUF format enable quantization and CPU/GPU offloading in llama.cpp?]] (`#147`): [How does GGUF format enable quantization and CPU/GPU offloading in llama.cpp?](../fine-tuning-and-adaptation/how-does-gguf-format-enable-quantization-and-cpu-gpu-offloading-in-llama-cpp.md)
-- [[What is mixed precision training (FP16 vs BF16) and why is BF16 preferred on modern GPUs?]] (`#144`): [What is mixed precision training (FP16 vs BF16) and why is BF16 preferred on modern GPUs?](../fine-tuning-and-adaptation/what-is-mixed-precision-training-fp16-vs-bf16-and-why-is-bf16-preferred-on-modern-gpus.md)
+- (`#78`): [What is GPU VRAM bandwidth and why is decoding memory-bound?](../ai-system-design/what-is-gpu-vram-bandwidth-and-why-is-decoding-memory-bound.md)
+- (`#147`): [How does GGUF format enable quantization and CPU/GPU offloading in llama.cpp?](../fine-tuning-and-adaptation/how-does-gguf-format-enable-quantization-and-cpu-gpu-offloading-in-llama-cpp.md)
+- (`#144`): [What is mixed precision training (FP16 vs BF16) and why is BF16 preferred on modern GPUs?](../fine-tuning-and-adaptation/what-is-mixed-precision-training-fp16-vs-bf16-and-why-is-bf16-preferred-on-modern-gpus.md)
 
 <!-- RELATED:END -->
 

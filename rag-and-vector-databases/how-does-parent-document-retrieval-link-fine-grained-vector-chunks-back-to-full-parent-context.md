@@ -63,9 +63,9 @@ class ParentDocumentRetriever:
 
 ## Related Concepts
 
-- [[What is single-representation vs multi-representation document retrieval?]] (`#124`): [What is single-representation vs multi-representation document retrieval?](../rag-and-vector-databases/what-is-single-representation-vs-multi-representation-document-retrieval.md)
-- [[What is prefix caching (prompt caching) and how does it eliminate redundant KV computation?]] (`#152`): [What is prefix caching (prompt caching) and how does it eliminate redundant KV computation?](../ai-system-design/what-is-prefix-caching-prompt-caching-and-how-does-it-eliminate-redundant-kv-computation.md)
-- [[How to build an automated RAG evaluation harness measuring Context Precision and Recall?]] (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
+- (`#124`): [What is single-representation vs multi-representation document retrieval?](../rag-and-vector-databases/what-is-single-representation-vs-multi-representation-document-retrieval.md)
+- (`#152`): [What is prefix caching (prompt caching) and how does it eliminate redundant KV computation?](../ai-system-design/what-is-prefix-caching-prompt-caching-and-how-does-it-eliminate-redundant-kv-computation.md)
+- (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
 
 <!-- RELATED:END -->
 

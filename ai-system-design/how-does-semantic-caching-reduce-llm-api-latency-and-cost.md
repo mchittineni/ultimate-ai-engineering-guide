@@ -61,9 +61,9 @@ def get_cached_response(query_vec, cache_db, threshold=0.92):
 
 ## Related Concepts
 
-- [[How do you monitor LLM token usage, latency, and costs in production?]] (`#36`): [How do you monitor LLM token usage, latency, and costs in production?](../llmops-and-production-ai/how-do-you-monitor-llm-token-usage-latency-and-costs-in-production.md)
-- [[What is Cosine Similarity vs Euclidean Distance in vector search?]] (`#62`): [What is Cosine Similarity vs Euclidean Distance in vector search?](../rag-and-vector-databases/what-is-cosine-similarity-vs-euclidean-distance-in-vector-search.md)
-- [[What is prefix caching (prompt caching) and how does it eliminate redundant KV computation?]] (`#152`): [What is prefix caching (prompt caching) and how does it eliminate redundant KV computation?](../ai-system-design/what-is-prefix-caching-prompt-caching-and-how-does-it-eliminate-redundant-kv-computation.md)
+- (`#36`): [How do you monitor LLM token usage, latency, and costs in production?](../llmops-and-production-ai/how-do-you-monitor-llm-token-usage-latency-and-costs-in-production.md)
+- (`#62`): [What is Cosine Similarity vs Euclidean Distance in vector search?](../rag-and-vector-databases/what-is-cosine-similarity-vs-euclidean-distance-in-vector-search.md)
+- (`#152`): [What is prefix caching (prompt caching) and how does it eliminate redundant KV computation?](../ai-system-design/what-is-prefix-caching-prompt-caching-and-how-does-it-eliminate-redundant-kv-computation.md)
 
 <!-- RELATED:END -->
 

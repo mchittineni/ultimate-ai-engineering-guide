@@ -68,9 +68,9 @@ print("Cross-encoder pair sequence:", format_cross_encoder_input(query, doc))
 
 ## Related Concepts
 
-- [[What is single-representation vs multi-representation document retrieval?]] (`#124`): [What is single-representation vs multi-representation document retrieval?](../rag-and-vector-databases/what-is-single-representation-vs-multi-representation-document-retrieval.md)
-- [[What is context precision vs context recall in RAG?]] (`#86`): [What is context precision vs context recall in RAG?](../evaluation-and-testing/what-is-context-precision-vs-context-recall-in-rag.md)
-- [[What is the difference between encoder-only, decoder-only, and encoder-decoder LLMs?]] (`#12`): [What is the difference between encoder-only, decoder-only, and encoder-decoder LLMs?](../llm-fundamentals/what-is-the-difference-between-encoder-only-decoder-only-and-encoder-decoder-llms.md)
+- (`#124`): [What is single-representation vs multi-representation document retrieval?](../rag-and-vector-databases/what-is-single-representation-vs-multi-representation-document-retrieval.md)
+- (`#86`): [What is context precision vs context recall in RAG?](../evaluation-and-testing/what-is-context-precision-vs-context-recall-in-rag.md)
+- (`#12`): [What is the difference between encoder-only, decoder-only, and encoder-decoder LLMs?](../llm-fundamentals/what-is-the-difference-between-encoder-only-decoder-only-and-encoder-decoder-llms.md)
 
 <!-- RELATED:END -->
 

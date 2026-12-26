@@ -345,9 +345,7 @@ def related_ids(questions: list[Question], curated: dict[int, list[int]]) -> dic
 
 
 def render_block(targets: list[Question]) -> str:
-    items = "\n".join(
-        f"- [[{t.title}]] (`#{t.id}`): [{t.title}](../{t.topic_dir}/{t.filename})" for t in targets
-    )
+    items = "\n".join(f"- (`#{t.id}`): [{t.title}](../{t.topic_dir}/{t.filename})" for t in targets)
     return f"{START}\n\n## Related Concepts\n\n{items}\n\n{END}\n"
 
 

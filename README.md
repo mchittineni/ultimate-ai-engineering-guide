@@ -459,7 +459,7 @@ Every question in this repository adheres to a strict four-part structure:
 # 1. Validate content and schema integrity
 python3 scripts/validate_content.py
 
-# 2. Inject cross-topic [[wikilinks]]
+# 2. Generate cross-topic links
 python3 scripts/inject_wikilinks.py
 
 # 3. Regenerate index files and README stats

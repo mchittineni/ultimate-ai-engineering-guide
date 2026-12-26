@@ -57,9 +57,9 @@ print(f"Prefill FLOPs: {flops:.2e}, Decode Memory Transfers: {mem:.2e} Bytes")
 
 ## Related Concepts
 
-- [[What is KV Cache and how does it speed up inference?]] (`#1`): [What is KV Cache and how does it speed up inference?](../llm-fundamentals/what-is-kv-cache-and-how-does-it-speed-up-inference.md)
-- [[What is SLA/SLO monitoring for Time-to-First-Token (TTFT) and throughput (Tokens/sec)?]] (`#163`): [What is SLA/SLO monitoring for Time-to-First-Token (TTFT) and throughput (Tokens/sec)?](../llmops-and-production-ai/what-is-sla-slo-monitoring-for-time-to-first-token-ttft-and-throughput-tokens-sec.md)
-- [[How does Chunked Prefill prevent decoding latency spikes during concurrent batch processing?]] (`#156`): [How does Chunked Prefill prevent decoding latency spikes during concurrent batch processing?](../ai-system-design/how-does-chunked-prefill-prevent-decoding-latency-spikes-during-concurrent-batch-processing.md)
+- (`#1`): [What is KV Cache and how does it speed up inference?](../llm-fundamentals/what-is-kv-cache-and-how-does-it-speed-up-inference.md)
+- (`#163`): [What is SLA/SLO monitoring for Time-to-First-Token (TTFT) and throughput (Tokens/sec)?](../llmops-and-production-ai/what-is-sla-slo-monitoring-for-time-to-first-token-ttft-and-throughput-tokens-sec.md)
+- (`#156`): [How does Chunked Prefill prevent decoding latency spikes during concurrent batch processing?](../ai-system-design/how-does-chunked-prefill-prevent-decoding-latency-spikes-during-concurrent-batch-processing.md)
 
 <!-- RELATED:END -->
 

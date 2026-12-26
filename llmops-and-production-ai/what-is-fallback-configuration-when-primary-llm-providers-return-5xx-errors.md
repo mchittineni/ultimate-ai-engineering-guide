@@ -53,9 +53,9 @@ def execute_with_provider_fallback(prompt: str, primary_provider_fn, fallback_pr
 
 ## Related Concepts
 
-- [[What is graceful degradation in AI services when model providers experience downtime?]] (`#155`): [What is graceful degradation in AI services when model providers experience downtime?](../ai-system-design/what-is-graceful-degradation-in-ai-services-when-model-providers-experience-downtime.md)
-- [[How to design an enterprise-grade LLM Gateway with dynamic fallback, tenant rate limiting, and cost allocation?]] (`#169`): [How to design an enterprise-grade LLM Gateway with dynamic fallback, tenant rate limiting, and cost allocation?](../llmops-and-production-ai/how-to-design-an-enterprise-grade-llm-gateway-with-dynamic-fallback-tenant-rate-limiting-and-cost-allocation.md)
-- [[How to lead an ambiguous AI system design interview from requirements to architecture?]] (`#196`): [How to lead an ambiguous AI system design interview from requirements to architecture?](../interview-experience/how-to-lead-an-ambiguous-ai-system-design-interview-from-requirements-to-architecture.md)
+- (`#155`): [What is graceful degradation in AI services when model providers experience downtime?](../ai-system-design/what-is-graceful-degradation-in-ai-services-when-model-providers-experience-downtime.md)
+- (`#169`): [How to design an enterprise-grade LLM Gateway with dynamic fallback, tenant rate limiting, and cost allocation?](../llmops-and-production-ai/how-to-design-an-enterprise-grade-llm-gateway-with-dynamic-fallback-tenant-rate-limiting-and-cost-allocation.md)
+- (`#196`): [How to lead an ambiguous AI system design interview from requirements to architecture?](../interview-experience/how-to-lead-an-ambiguous-ai-system-design-interview-from-requirements-to-architecture.md)
 
 <!-- RELATED:END -->
 

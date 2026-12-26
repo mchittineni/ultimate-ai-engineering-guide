@@ -67,9 +67,9 @@ def tree_of_thoughts_bfs(initial_state, generate_thoughts_fn, evaluate_state_fn,
 
 ## Related Concepts
 
-- [[How does Plan-and-Solve prompting decompose complex tasks into explicit execution sub-goals?]] (`#136`): [How does Plan-and-Solve prompting decompose complex tasks into explicit execution sub-goals?](../ai-agents-and-mcp/how-does-plan-and-solve-prompting-decompose-complex-tasks-into-explicit-execution-sub-goals.md)
-- [[What is the difference between greedy decoding and beam search?]] (`#52`): [What is the difference between greedy decoding and beam search?](../llm-fundamentals/what-is-the-difference-between-greedy-decoding-and-beam-search.md)
-- [[How does Graph-of-Thoughts (GoT) extend Tree-of-Thoughts for arbitrary network reasoning?]] (`#119`): [How does Graph-of-Thoughts (GoT) extend Tree-of-Thoughts for arbitrary network reasoning?](../prompt-engineering/how-does-graph-of-thoughts-got-extend-tree-of-thoughts-for-arbitrary-network-reasoning.md)
+- (`#136`): [How does Plan-and-Solve prompting decompose complex tasks into explicit execution sub-goals?](../ai-agents-and-mcp/how-does-plan-and-solve-prompting-decompose-complex-tasks-into-explicit-execution-sub-goals.md)
+- (`#52`): [What is the difference between greedy decoding and beam search?](../llm-fundamentals/what-is-the-difference-between-greedy-decoding-and-beam-search.md)
+- (`#119`): [How does Graph-of-Thoughts (GoT) extend Tree-of-Thoughts for arbitrary network reasoning?](../prompt-engineering/how-does-graph-of-thoughts-got-extend-tree-of-thoughts-for-arbitrary-network-reasoning.md)
 
 <!-- RELATED:END -->
 

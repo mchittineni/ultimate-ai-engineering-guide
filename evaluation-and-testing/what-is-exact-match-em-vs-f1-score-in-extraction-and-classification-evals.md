@@ -71,9 +71,9 @@ print("Metrics:", calculate_em_and_f1("San Francisco, CA", "San Francisco, Calif
 
 ## Related Concepts
 
-- [[What is BLEU and ROUGE scoring and why are they inadequate for modern LLM evaluation?]] (`#172`): [What is BLEU and ROUGE scoring and why are they inadequate for modern LLM evaluation?](../evaluation-and-testing/what-is-bleu-and-rouge-scoring-and-why-are-they-inadequate-for-modern-llm-evaluation.md)
-- [[What is assertion testing in LLM unit tests?]] (`#173`): [What is assertion testing in LLM unit tests?](../evaluation-and-testing/what-is-assertion-testing-in-llm-unit-tests.md)
-- [[How to build an automated RAG evaluation harness measuring Context Precision and Recall?]] (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
+- (`#172`): [What is BLEU and ROUGE scoring and why are they inadequate for modern LLM evaluation?](../evaluation-and-testing/what-is-bleu-and-rouge-scoring-and-why-are-they-inadequate-for-modern-llm-evaluation.md)
+- (`#173`): [What is assertion testing in LLM unit tests?](../evaluation-and-testing/what-is-assertion-testing-in-llm-unit-tests.md)
+- (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
 
 <!-- RELATED:END -->
 

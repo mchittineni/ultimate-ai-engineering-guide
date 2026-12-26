@@ -58,9 +58,9 @@ Containerized AI application for real-time contract compliance auditing.
 
 ## Related Concepts
 
-- [[How do you set up automated prompt regression pipelines in GitHub Actions CI/CD?]] (`#166`): [How do you set up automated prompt regression pipelines in GitHub Actions CI/CD?](../llmops-and-production-ai/how-do-you-set-up-automated-prompt-regression-pipelines-in-github-actions-ci-cd.md)
-- [[How to build an automated RAG evaluation harness measuring Context Precision and Recall?]] (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
-- [[How to demonstrate production-grade AI engineering rigor over toy notebook demos?]] (`#198`): [How to demonstrate production-grade AI engineering rigor over toy notebook demos?](../interview-experience/how-to-demonstrate-production-grade-ai-engineering-rigor-over-toy-notebook-demos.md)
+- (`#166`): [How do you set up automated prompt regression pipelines in GitHub Actions CI/CD?](../llmops-and-production-ai/how-do-you-set-up-automated-prompt-regression-pipelines-in-github-actions-ci-cd.md)
+- (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
+- (`#198`): [How to demonstrate production-grade AI engineering rigor over toy notebook demos?](../interview-experience/how-to-demonstrate-production-grade-ai-engineering-rigor-over-toy-notebook-demos.md)
 
 <!-- RELATED:END -->
 

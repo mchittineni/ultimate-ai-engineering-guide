@@ -65,9 +65,9 @@ except ValueError as exc:
 
 ## Related Concepts
 
-- [[What is the 'Lost in the Middle' phenomenon in LLM retrieval?]] (`#63`): [What is the 'Lost in the Middle' phenomenon in LLM retrieval?](../rag-and-vector-databases/what-is-the-lost-in-the-middle-phenomenon-in-llm-retrieval.md)
-- [[What is context window truncation and how do you handle overflow gracefully?]] (`#115`): [What is context window truncation and how do you handle overflow gracefully?](../prompt-engineering/what-is-context-window-truncation-and-how-do-you-handle-overflow-gracefully.md)
-- [[How does contextual compression reduce context window token usage during RAG?]] (`#128`): [How does contextual compression reduce context window token usage during RAG?](../rag-and-vector-databases/how-does-contextual-compression-reduce-context-window-token-usage-during-rag.md)
+- (`#63`): [What is the 'Lost in the Middle' phenomenon in LLM retrieval?](../rag-and-vector-databases/what-is-the-lost-in-the-middle-phenomenon-in-llm-retrieval.md)
+- (`#115`): [What is context window truncation and how do you handle overflow gracefully?](../prompt-engineering/what-is-context-window-truncation-and-how-do-you-handle-overflow-gracefully.md)
+- (`#128`): [How does contextual compression reduce context window token usage during RAG?](../rag-and-vector-databases/how-does-contextual-compression-reduce-context-window-token-usage-during-rag.md)
 
 <!-- RELATED:END -->
 

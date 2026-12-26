@@ -50,9 +50,9 @@ ORDER BY v.severity DESC LIMIT 5
 
 ## Related Concepts
 
-- [[How does RAPTOR perform hierarchical tree-organized retrieval?]] (`#129`): [How does RAPTOR perform hierarchical tree-organized retrieval?](../rag-and-vector-databases/how-does-raptor-perform-hierarchical-tree-organized-retrieval.md)
-- [[How does Graph-of-Thoughts (GoT) extend Tree-of-Thoughts for arbitrary network reasoning?]] (`#119`): [How does Graph-of-Thoughts (GoT) extend Tree-of-Thoughts for arbitrary network reasoning?](../prompt-engineering/how-does-graph-of-thoughts-got-extend-tree-of-thoughts-for-arbitrary-network-reasoning.md)
-- [[How does Agentic Search handle real-time pagination and query refinement?]] (`#137`): [How does Agentic Search handle real-time pagination and query refinement?](../ai-agents-and-mcp/how-does-agentic-search-handle-real-time-pagination-and-query-refinement.md)
+- (`#129`): [How does RAPTOR perform hierarchical tree-organized retrieval?](../rag-and-vector-databases/how-does-raptor-perform-hierarchical-tree-organized-retrieval.md)
+- (`#119`): [How does Graph-of-Thoughts (GoT) extend Tree-of-Thoughts for arbitrary network reasoning?](../prompt-engineering/how-does-graph-of-thoughts-got-extend-tree-of-thoughts-for-arbitrary-network-reasoning.md)
+- (`#137`): [How does Agentic Search handle real-time pagination and query refinement?](../ai-agents-and-mcp/how-does-agentic-search-handle-real-time-pagination-and-query-refinement.md)
 
 <!-- RELATED:END -->
 

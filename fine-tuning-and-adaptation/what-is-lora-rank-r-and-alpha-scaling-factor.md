@@ -72,9 +72,9 @@ class LoRALayer(nn.Module):
 
 ## Related Concepts
 
-- [[What is LoRA and QLoRA for efficient fine-tuning?]] (`#6`): [What is LoRA and QLoRA for efficient fine-tuning?](../fine-tuning-and-adaptation/what-is-lora-and-qlora-for-efficient-fine-tuning.md)
-- [[What is weight merging in LoRA and why does it eliminate inference latency penalties?]] (`#145`): [What is weight merging in LoRA and why does it eliminate inference latency penalties?](../fine-tuning-and-adaptation/what-is-weight-merging-in-lora-and-why-does-it-eliminate-inference-latency-penalties.md)
-- [[How does DoRA (Weight-Decomposed Low-Rank Adaptation) improve directional weight updates over LoRA?]] (`#146`): [How does DoRA (Weight-Decomposed Low-Rank Adaptation) improve directional weight updates over LoRA?](../fine-tuning-and-adaptation/how-does-dora-weight-decomposed-low-rank-adaptation-improve-directional-weight-updates-over-lora.md)
+- (`#6`): [What is LoRA and QLoRA for efficient fine-tuning?](../fine-tuning-and-adaptation/what-is-lora-and-qlora-for-efficient-fine-tuning.md)
+- (`#145`): [What is weight merging in LoRA and why does it eliminate inference latency penalties?](../fine-tuning-and-adaptation/what-is-weight-merging-in-lora-and-why-does-it-eliminate-inference-latency-penalties.md)
+- (`#146`): [How does DoRA (Weight-Decomposed Low-Rank Adaptation) improve directional weight updates over LoRA?](../fine-tuning-and-adaptation/how-does-dora-weight-decomposed-low-rank-adaptation-improve-directional-weight-updates-over-lora.md)
 
 <!-- RELATED:END -->
 

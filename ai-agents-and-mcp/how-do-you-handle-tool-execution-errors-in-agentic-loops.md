@@ -53,9 +53,9 @@ def safe_tool_executor(tool_fn, tool_args: dict) -> str:
 
 ## Related Concepts
 
-- [[How do you implement fallback routing and rate limiting for LLM APIs?]] (`#37`): [How do you implement fallback routing and rate limiting for LLM APIs?](../llmops-and-production-ai/how-do-you-implement-fallback-routing-and-rate-limiting-for-llm-apis.md)
-- [[What is an agent state machine and how does state persist across multi-step execution?]] (`#132`): [What is an agent state machine and how does state persist across multi-step execution?](../ai-agents-and-mcp/what-is-an-agent-state-machine-and-how-does-state-persist-across-multi-step-execution.md)
-- [[What is an OpenTelemetry span in LLM tracing?]] (`#82`): [What is an OpenTelemetry span in LLM tracing?](../llmops-and-production-ai/what-is-an-opentelemetry-span-in-llm-tracing.md)
+- (`#37`): [How do you implement fallback routing and rate limiting for LLM APIs?](../llmops-and-production-ai/how-do-you-implement-fallback-routing-and-rate-limiting-for-llm-apis.md)
+- (`#132`): [What is an agent state machine and how does state persist across multi-step execution?](../ai-agents-and-mcp/what-is-an-agent-state-machine-and-how-does-state-persist-across-multi-step-execution.md)
+- (`#82`): [What is an OpenTelemetry span in LLM tracing?](../llmops-and-production-ai/what-is-an-opentelemetry-span-in-llm-tracing.md)
 
 <!-- RELATED:END -->
 

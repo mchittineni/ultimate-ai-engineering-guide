@@ -65,9 +65,9 @@ def get_answer_good(client, prompt: str, max_tokens: int = 500) -> str:
 
 ## Related Concepts
 
-- [[How do you enforce structured JSON outputs from an LLM?]] (`#17`): [How do you enforce structured JSON outputs from an LLM?](../prompt-engineering/how-do-you-enforce-structured-json-outputs-from-an-llm.md)
-- [[How do you handle tool execution errors in agentic loops?]] (`#68`): [How do you handle tool execution errors in agentic loops?](../ai-agents-and-mcp/how-do-you-handle-tool-execution-errors-in-agentic-loops.md)
-- [[How to prepare for an AI Engineer coding interview (raw SDK vs frameworks)?]] (`#191`): [How to prepare for an AI Engineer coding interview (raw SDK vs frameworks)?](../interview-experience/how-to-prepare-for-an-ai-engineer-coding-interview-raw-sdk-vs-frameworks.md)
+- (`#17`): [How do you enforce structured JSON outputs from an LLM?](../prompt-engineering/how-do-you-enforce-structured-json-outputs-from-an-llm.md)
+- (`#68`): [How do you handle tool execution errors in agentic loops?](../ai-agents-and-mcp/how-do-you-handle-tool-execution-errors-in-agentic-loops.md)
+- (`#191`): [How to prepare for an AI Engineer coding interview (raw SDK vs frameworks)?](../interview-experience/how-to-prepare-for-an-ai-engineer-coding-interview-raw-sdk-vs-frameworks.md)
 
 <!-- RELATED:END -->
 

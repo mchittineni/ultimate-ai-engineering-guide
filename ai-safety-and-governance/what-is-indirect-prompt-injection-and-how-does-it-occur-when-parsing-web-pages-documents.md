@@ -75,9 +75,9 @@ Note what this deliberately does _not_ do: strip keywords like `SYSTEM:` or `INS
 
 ## Related Concepts
 
-- [[What is document parsing and why do table formats break standard text splitters?]] (`#125`): [What is document parsing and why do table formats break standard text splitters?](../rag-and-vector-databases/what-is-document-parsing-and-why-do-table-formats-break-standard-text-splitters.md)
-- [[How does Agentic Search handle real-time pagination and query refinement?]] (`#137`): [How does Agentic Search handle real-time pagination and query refinement?](../ai-agents-and-mcp/how-does-agentic-search-handle-real-time-pagination-and-query-refinement.md)
-- [[How to prevent Data Exfiltration via Markdown image tags and hidden web beacons in LLM outputs?]] (`#186`): [How to prevent Data Exfiltration via Markdown image tags and hidden web beacons in LLM outputs?](../ai-safety-and-governance/how-to-prevent-data-exfiltration-via-markdown-image-tags-and-hidden-web-beacons-in-llm-outputs.md)
+- (`#125`): [What is document parsing and why do table formats break standard text splitters?](../rag-and-vector-databases/what-is-document-parsing-and-why-do-table-formats-break-standard-text-splitters.md)
+- (`#137`): [How does Agentic Search handle real-time pagination and query refinement?](../ai-agents-and-mcp/how-does-agentic-search-handle-real-time-pagination-and-query-refinement.md)
+- (`#186`): [How to prevent Data Exfiltration via Markdown image tags and hidden web beacons in LLM outputs?](../ai-safety-and-governance/how-to-prevent-data-exfiltration-via-markdown-image-tags-and-hidden-web-beacons-in-llm-outputs.md)
 
 <!-- RELATED:END -->
 

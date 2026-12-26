@@ -63,9 +63,9 @@ def check_tenant_tpm_limit(redis_client, tenant_id: str, estimated_tokens: int, 
 
 ## Related Concepts
 
-- [[What is cost attribution modeling per user, team, and organization in LLM applications?]] (`#162`): [What is cost attribution modeling per user, team, and organization in LLM applications?](../llmops-and-production-ai/what-is-cost-attribution-modeling-per-user-team-and-organization-in-llm-applications.md)
-- [[How do you implement fallback routing and rate limiting for LLM APIs?]] (`#37`): [How do you implement fallback routing and rate limiting for LLM APIs?](../llmops-and-production-ai/how-do-you-implement-fallback-routing-and-rate-limiting-for-llm-apis.md)
-- [[How do you enforce strict RBAC and data isolation in enterprise RAG?]] (`#95`): [How do you enforce strict RBAC and data isolation in enterprise RAG?](../ai-safety-and-governance/how-do-you-enforce-strict-rbac-and-data-isolation-in-enterprise-rag.md)
+- (`#162`): [What is cost attribution modeling per user, team, and organization in LLM applications?](../llmops-and-production-ai/what-is-cost-attribution-modeling-per-user-team-and-organization-in-llm-applications.md)
+- (`#37`): [How do you implement fallback routing and rate limiting for LLM APIs?](../llmops-and-production-ai/how-do-you-implement-fallback-routing-and-rate-limiting-for-llm-apis.md)
+- (`#95`): [How do you enforce strict RBAC and data isolation in enterprise RAG?](../ai-safety-and-governance/how-do-you-enforce-strict-rbac-and-data-isolation-in-enterprise-rag.md)
 
 <!-- RELATED:END -->
 

@@ -70,9 +70,9 @@ class ContinuousBatcher:
 
 ## Related Concepts
 
-- [[What is an attention mask and why is it needed during batch processing?]] (`#104`): [What is an attention mask and why is it needed during batch processing?](../llm-fundamentals/what-is-an-attention-mask-and-why-is-it-needed-during-batch-processing.md)
-- [[What is gradient accumulation and how does it simulate larger batch sizes on small GPUs?]] (`#143`): [What is gradient accumulation and how does it simulate larger batch sizes on small GPUs?](../fine-tuning-and-adaptation/what-is-gradient-accumulation-and-how-does-it-simulate-larger-batch-sizes-on-small-gpus.md)
-- [[What is the difference between prefill phase and decoding phase?]] (`#77`): [What is the difference between prefill phase and decoding phase?](../ai-system-design/what-is-the-difference-between-prefill-phase-and-decoding-phase.md)
+- (`#104`): [What is an attention mask and why is it needed during batch processing?](../llm-fundamentals/what-is-an-attention-mask-and-why-is-it-needed-during-batch-processing.md)
+- (`#143`): [What is gradient accumulation and how does it simulate larger batch sizes on small GPUs?](../fine-tuning-and-adaptation/what-is-gradient-accumulation-and-how-does-it-simulate-larger-batch-sizes-on-small-gpus.md)
+- (`#77`): [What is the difference between prefill phase and decoding phase?](../ai-system-design/what-is-the-difference-between-prefill-phase-and-decoding-phase.md)
 
 <!-- RELATED:END -->
 

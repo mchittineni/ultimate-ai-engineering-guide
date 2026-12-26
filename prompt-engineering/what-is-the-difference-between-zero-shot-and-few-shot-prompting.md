@@ -61,9 +61,9 @@ Sentiment:"""
 
 ## Related Concepts
 
-- [[What is the difference between pre-training, fine-tuning, and in-context learning?]] (`#27`): [What is the difference between pre-training, fine-tuning, and in-context learning?](../fine-tuning-and-adaptation/what-is-the-difference-between-pre-training-fine-tuning-and-in-context-learning.md)
-- [[How does Active Prompting dynamically select the best exemplars for few-shot learning?]] (`#117`): [How does Active Prompting dynamically select the best exemplars for few-shot learning?](../prompt-engineering/how-does-active-prompting-dynamically-select-the-best-exemplars-for-few-shot-learning.md)
-- [[How do you design few-shot examples to prevent label bias?]] (`#59`): [How do you design few-shot examples to prevent label bias?](../prompt-engineering/how-do-you-design-few-shot-examples-to-prevent-label-bias.md)
+- (`#27`): [What is the difference between pre-training, fine-tuning, and in-context learning?](../fine-tuning-and-adaptation/what-is-the-difference-between-pre-training-fine-tuning-and-in-context-learning.md)
+- (`#117`): [How does Active Prompting dynamically select the best exemplars for few-shot learning?](../prompt-engineering/how-does-active-prompting-dynamically-select-the-best-exemplars-for-few-shot-learning.md)
+- (`#59`): [How do you design few-shot examples to prevent label bias?](../prompt-engineering/how-do-you-design-few-shot-examples-to-prevent-label-bias.md)
 
 <!-- RELATED:END -->
 

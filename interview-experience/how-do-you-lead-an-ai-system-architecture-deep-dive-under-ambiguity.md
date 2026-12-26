@@ -52,9 +52,9 @@ Whiteboard architecture blueprint structure to present:
 
 ## Related Concepts
 
-- [[How to lead an ambiguous AI system design interview from requirements to architecture?]] (`#196`): [How to lead an ambiguous AI system design interview from requirements to architecture?](../interview-experience/how-to-lead-an-ambiguous-ai-system-design-interview-from-requirements-to-architecture.md)
-- [[How do you design a multi-tenant LLM gateway with rate limits?]] (`#79`): [How do you design a multi-tenant LLM gateway with rate limits?](../ai-system-design/how-do-you-design-a-multi-tenant-llm-gateway-with-rate-limits.md)
-- [[How to design a global multi-region AI inference architecture with sub-100ms TTFT SLAs?]] (`#160`): [How to design a global multi-region AI inference architecture with sub-100ms TTFT SLAs?](../ai-system-design/how-to-design-a-global-multi-region-ai-inference-architecture-with-sub-100ms-ttft-slas.md)
+- (`#196`): [How to lead an ambiguous AI system design interview from requirements to architecture?](../interview-experience/how-to-lead-an-ambiguous-ai-system-design-interview-from-requirements-to-architecture.md)
+- (`#79`): [How do you design a multi-tenant LLM gateway with rate limits?](../ai-system-design/how-do-you-design-a-multi-tenant-llm-gateway-with-rate-limits.md)
+- (`#160`): [How to design a global multi-region AI inference architecture with sub-100ms TTFT SLAs?](../ai-system-design/how-to-design-a-global-multi-region-ai-inference-architecture-with-sub-100ms-ttft-slas.md)
 
 <!-- RELATED:END -->
 

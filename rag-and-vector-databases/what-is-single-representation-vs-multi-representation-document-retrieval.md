@@ -60,9 +60,9 @@ class MultiRepresentationDocStore:
 
 ## Related Concepts
 
-- [[How does Parent-Document Retrieval link fine-grained vector chunks back to full parent context?]] (`#126`): [How does Parent-Document Retrieval link fine-grained vector chunks back to full parent context?](../rag-and-vector-databases/how-does-parent-document-retrieval-link-fine-grained-vector-chunks-back-to-full-parent-context.md)
-- [[How does RAPTOR perform hierarchical tree-organized retrieval?]] (`#129`): [How does RAPTOR perform hierarchical tree-organized retrieval?](../rag-and-vector-databases/how-does-raptor-perform-hierarchical-tree-organized-retrieval.md)
-- [[How to build an automated RAG evaluation harness measuring Context Precision and Recall?]] (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
+- (`#126`): [How does Parent-Document Retrieval link fine-grained vector chunks back to full parent context?](../rag-and-vector-databases/how-does-parent-document-retrieval-link-fine-grained-vector-chunks-back-to-full-parent-context.md)
+- (`#129`): [How does RAPTOR perform hierarchical tree-organized retrieval?](../rag-and-vector-databases/how-does-raptor-perform-hierarchical-tree-organized-retrieval.md)
+- (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
 
 <!-- RELATED:END -->
 

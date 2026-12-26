@@ -65,9 +65,9 @@ How each role tackles a customer support automation requirement:
 
 ## Related Concepts
 
-- [[What are the core differences between AI Engineer, ML Engineer, and FDE roles?]] (`#193`): [What are the core differences between AI Engineer, ML Engineer, and FDE roles?](../interview-experience/what-are-the-core-differences-between-ai-engineer-ml-engineer-and-fde-roles.md)
-- [[What is LLMOps and how does it differ from traditional MLOps?]] (`#35`): [What is LLMOps and how does it differ from traditional MLOps?](../llmops-and-production-ai/what-is-llmops-and-how-does-it-differ-from-traditional-mlops.md)
-- [[How to demonstrate production-grade AI engineering rigor over toy notebook demos?]] (`#198`): [How to demonstrate production-grade AI engineering rigor over toy notebook demos?](../interview-experience/how-to-demonstrate-production-grade-ai-engineering-rigor-over-toy-notebook-demos.md)
+- (`#193`): [What are the core differences between AI Engineer, ML Engineer, and FDE roles?](../interview-experience/what-are-the-core-differences-between-ai-engineer-ml-engineer-and-fde-roles.md)
+- (`#35`): [What is LLMOps and how does it differ from traditional MLOps?](../llmops-and-production-ai/what-is-llmops-and-how-does-it-differ-from-traditional-mlops.md)
+- (`#198`): [How to demonstrate production-grade AI engineering rigor over toy notebook demos?](../interview-experience/how-to-demonstrate-production-grade-ai-engineering-rigor-over-toy-notebook-demos.md)
 
 <!-- RELATED:END -->
 

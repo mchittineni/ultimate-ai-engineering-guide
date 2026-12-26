@@ -30,6 +30,10 @@ def apply(body: str, block: str) -> str:
 class ApplyBlockTests(unittest.TestCase):
     BLOCK = links.render_block([question(2, "topic-b", "Other")])
 
+    def test_related_link_contains_the_title_once(self):
+        self.assertIn("- (`#2`): [Other](../topic-b/", self.BLOCK)
+        self.assertEqual(self.BLOCK.count("Other"), 1)
+
     def test_inserted_above_footer(self):
         out = apply(f"\n# x\n\ntext\n\n{FOOTER}", self.BLOCK)
         self.assertEqual(out, f"{FRONTMATTER}\n# x\n\ntext\n\n{self.BLOCK}\n{FOOTER}")

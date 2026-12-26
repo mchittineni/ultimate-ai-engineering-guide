@@ -60,9 +60,9 @@ my_ai_service/
 
 ## Related Concepts
 
-- [[How do you set up automated prompt regression pipelines in GitHub Actions CI/CD?]] (`#166`): [How do you set up automated prompt regression pipelines in GitHub Actions CI/CD?](../llmops-and-production-ai/how-do-you-set-up-automated-prompt-regression-pipelines-in-github-actions-ci-cd.md)
-- [[How to structure an AI portfolio project to catch the eye of hiring managers?]] (`#192`): [How to structure an AI portfolio project to catch the eye of hiring managers?](../interview-experience/how-to-structure-an-ai-portfolio-project-to-catch-the-eye-of-hiring-managers.md)
-- [[What are the core differences between AI Engineer, ML Engineer, and FDE roles?]] (`#193`): [What are the core differences between AI Engineer, ML Engineer, and FDE roles?](../interview-experience/what-are-the-core-differences-between-ai-engineer-ml-engineer-and-fde-roles.md)
+- (`#166`): [How do you set up automated prompt regression pipelines in GitHub Actions CI/CD?](../llmops-and-production-ai/how-do-you-set-up-automated-prompt-regression-pipelines-in-github-actions-ci-cd.md)
+- (`#192`): [How to structure an AI portfolio project to catch the eye of hiring managers?](../interview-experience/how-to-structure-an-ai-portfolio-project-to-catch-the-eye-of-hiring-managers.md)
+- (`#193`): [What are the core differences between AI Engineer, ML Engineer, and FDE roles?](../interview-experience/what-are-the-core-differences-between-ai-engineer-ml-engineer-and-fde-roles.md)
 
 <!-- RELATED:END -->
 

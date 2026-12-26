@@ -57,9 +57,9 @@ print("System Payload Structure:", payload[0])
 
 ## Related Concepts
 
-- [[What is an agent system prompt and how does it define tool availability?]] (`#135`): [What is an agent system prompt and how does it define tool availability?](../ai-agents-and-mcp/what-is-an-agent-system-prompt-and-how-does-it-define-tool-availability.md)
-- [[What is system prompt exfiltration and how to prevent it?]] (`#91`): [What is system prompt exfiltration and how to prevent it?](../ai-safety-and-governance/what-is-system-prompt-exfiltration-and-how-to-prevent-it.md)
-- [[What is prompt versioning and why is it essential?]] (`#81`): [What is prompt versioning and why is it essential?](../llmops-and-production-ai/what-is-prompt-versioning-and-why-is-it-essential.md)
+- (`#135`): [What is an agent system prompt and how does it define tool availability?](../ai-agents-and-mcp/what-is-an-agent-system-prompt-and-how-does-it-define-tool-availability.md)
+- (`#91`): [What is system prompt exfiltration and how to prevent it?](../ai-safety-and-governance/what-is-system-prompt-exfiltration-and-how-to-prevent-it.md)
+- (`#81`): [What is prompt versioning and why is it essential?](../llmops-and-production-ai/what-is-prompt-versioning-and-why-is-it-essential.md)
 
 <!-- RELATED:END -->
 

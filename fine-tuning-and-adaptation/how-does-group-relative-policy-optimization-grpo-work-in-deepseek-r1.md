@@ -64,9 +64,9 @@ print("GRPO Relative Advantages:", advantages)
 
 ## Related Concepts
 
-- [[How does Chain-of-Thought (CoT) prompting improve LLM reasoning?]] (`#16`): [How does Chain-of-Thought (CoT) prompting improve LLM reasoning?](../prompt-engineering/how-does-chain-of-thought-cot-prompting-improve-llm-reasoning.md)
-- [[What is the alignment tax and how does it impact model reasoning?]] (`#46`): [What is the alignment tax and how does it impact model reasoning?](../ai-safety-and-governance/what-is-the-alignment-tax-and-how-does-it-impact-model-reasoning.md)
-- [[How does Direct Preference Optimization (DPO) differ from RLHF?]] (`#29`): [How does Direct Preference Optimization (DPO) differ from RLHF?](../fine-tuning-and-adaptation/how-does-direct-preference-optimization-dpo-differ-from-rlhf.md)
+- (`#16`): [How does Chain-of-Thought (CoT) prompting improve LLM reasoning?](../prompt-engineering/how-does-chain-of-thought-cot-prompting-improve-llm-reasoning.md)
+- (`#46`): [What is the alignment tax and how does it impact model reasoning?](../ai-safety-and-governance/what-is-the-alignment-tax-and-how-does-it-impact-model-reasoning.md)
+- (`#29`): [How does Direct Preference Optimization (DPO) differ from RLHF?](../fine-tuning-and-adaptation/how-does-direct-preference-optimization-dpo-differ-from-rlhf.md)
 
 <!-- RELATED:END -->
 

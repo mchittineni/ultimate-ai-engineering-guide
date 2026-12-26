@@ -128,9 +128,9 @@ print(guardrail.inspect_output("Ask me about task-list and risk-adjusted returns
 
 ## Related Concepts
 
-- [[How does Llama Guard taxonomy classify unsafe inputs and outputs across safety categories?]] (`#187`): [How does Llama Guard taxonomy classify unsafe inputs and outputs across safety categories?](../ai-safety-and-governance/how-does-llama-guard-taxonomy-classify-unsafe-inputs-and-outputs-across-safety-categories.md)
-- [[How do you build an automated red teaming harness against jailbreaks?]] (`#90`): [How do you build an automated red teaming harness against jailbreaks?](../evaluation-and-testing/how-do-you-build-an-automated-red-teaming-harness-against-jailbreaks.md)
-- [[What is prompt leaking and how do you prevent it?]] (`#57`): [What is prompt leaking and how do you prevent it?](../prompt-engineering/what-is-prompt-leaking-and-how-do-you-prevent-it.md)
+- (`#187`): [How does Llama Guard taxonomy classify unsafe inputs and outputs across safety categories?](../ai-safety-and-governance/how-does-llama-guard-taxonomy-classify-unsafe-inputs-and-outputs-across-safety-categories.md)
+- (`#90`): [How do you build an automated red teaming harness against jailbreaks?](../evaluation-and-testing/how-do-you-build-an-automated-red-teaming-harness-against-jailbreaks.md)
+- (`#57`): [What is prompt leaking and how do you prevent it?](../prompt-engineering/what-is-prompt-leaking-and-how-do-you-prevent-it.md)
 
 <!-- RELATED:END -->
 

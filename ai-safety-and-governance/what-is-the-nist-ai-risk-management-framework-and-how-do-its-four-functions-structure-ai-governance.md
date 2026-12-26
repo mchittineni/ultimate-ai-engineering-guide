@@ -120,9 +120,9 @@ for r in risks:
 
 ## Related Concepts
 
-- [[How does the EU AI Act classify AI systems into risk tiers?]] (`#204`): [How does the EU AI Act classify AI systems into risk tiers?](../ai-safety-and-governance/how-does-the-eu-ai-act-classify-ai-systems-into-risk-tiers.md)
-- [[What is hallucination and what are its primary causes?]] (`#93`): [What is hallucination and what are its primary causes?](../ai-safety-and-governance/what-is-hallucination-and-what-are-its-primary-causes.md)
-- [[What is model inversion and membership inference, and how do you defend against them?]] (`#201`): [What is model inversion and membership inference, and how do you defend against them?](../ai-safety-and-governance/what-is-model-inversion-and-membership-inference-and-how-do-you-defend-against-them.md)
+- (`#204`): [How does the EU AI Act classify AI systems into risk tiers?](../ai-safety-and-governance/how-does-the-eu-ai-act-classify-ai-systems-into-risk-tiers.md)
+- (`#93`): [What is hallucination and what are its primary causes?](../ai-safety-and-governance/what-is-hallucination-and-what-are-its-primary-causes.md)
+- (`#201`): [What is model inversion and membership inference, and how do you defend against them?](../ai-safety-and-governance/what-is-model-inversion-and-membership-inference-and-how-do-you-defend-against-them.md)
 
 <!-- RELATED:END -->
 

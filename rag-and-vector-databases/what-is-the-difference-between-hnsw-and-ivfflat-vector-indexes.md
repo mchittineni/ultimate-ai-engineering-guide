@@ -81,9 +81,9 @@ index_ivf.nprobe = 10 # Number of clusters inspected at query time
 
 ## Related Concepts
 
-- [[What is Cosine Similarity vs Euclidean Distance in vector search?]] (`#62`): [What is Cosine Similarity vs Euclidean Distance in vector search?](../rag-and-vector-databases/what-is-cosine-similarity-vs-euclidean-distance-in-vector-search.md)
-- [[How does semantic caching reduce LLM API latency and cost?]] (`#32`): [How does semantic caching reduce LLM API latency and cost?](../ai-system-design/how-does-semantic-caching-reduce-llm-api-latency-and-cost.md)
-- [[What is an embedding model and how does vector dimension affect search quality?]] (`#121`): [What is an embedding model and how does vector dimension affect search quality?](../rag-and-vector-databases/what-is-an-embedding-model-and-how-does-vector-dimension-affect-search-quality.md)
+- (`#62`): [What is Cosine Similarity vs Euclidean Distance in vector search?](../rag-and-vector-databases/what-is-cosine-similarity-vs-euclidean-distance-in-vector-search.md)
+- (`#32`): [How does semantic caching reduce LLM API latency and cost?](../ai-system-design/how-does-semantic-caching-reduce-llm-api-latency-and-cost.md)
+- (`#121`): [What is an embedding model and how does vector dimension affect search quality?](../rag-and-vector-databases/what-is-an-embedding-model-and-how-does-vector-dimension-affect-search-quality.md)
 
 <!-- RELATED:END -->
 

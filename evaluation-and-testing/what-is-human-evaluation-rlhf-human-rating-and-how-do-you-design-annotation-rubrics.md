@@ -56,9 +56,9 @@ Given User Query and Candidate Outputs A and B:
 
 ## Related Concepts
 
-- [[How does Active Prompting dynamically select the best exemplars for few-shot learning?]] (`#117`): [How does Active Prompting dynamically select the best exemplars for few-shot learning?](../prompt-engineering/how-does-active-prompting-dynamically-select-the-best-exemplars-for-few-shot-learning.md)
-- [[How does ORPO perform SFT and alignment in a single step without reference models?]] (`#149`): [How does ORPO perform SFT and alignment in a single step without reference models?](../fine-tuning-and-adaptation/how-does-orpo-perform-sft-and-alignment-in-a-single-step-without-reference-models.md)
-- [[How to implement Elo rating systems to benchmark model performance?]] (`#179`): [How to implement Elo rating systems to benchmark model performance?](../evaluation-and-testing/how-to-implement-elo-rating-systems-to-benchmark-model-performance.md)
+- (`#117`): [How does Active Prompting dynamically select the best exemplars for few-shot learning?](../prompt-engineering/how-does-active-prompting-dynamically-select-the-best-exemplars-for-few-shot-learning.md)
+- (`#149`): [How does ORPO perform SFT and alignment in a single step without reference models?](../fine-tuning-and-adaptation/how-does-orpo-perform-sft-and-alignment-in-a-single-step-without-reference-models.md)
+- (`#179`): [How to implement Elo rating systems to benchmark model performance?](../evaluation-and-testing/how-to-implement-elo-rating-systems-to-benchmark-model-performance.md)
 
 <!-- RELATED:END -->
 

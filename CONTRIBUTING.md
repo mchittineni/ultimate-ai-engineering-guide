@@ -14,7 +14,7 @@ Every question and answer in this repository follows a strict quality standard:
    - `## Detail` (Deep explanation, architectural mechanics, or math)
    - `## Example` (Code snippet, architectural flow, or benchmark table)
    - `## Interview tips` (Probing questions, traps, or real-world stories)
-   - `## Related Concepts` (cross-topic `[[wikilinks]]` — generated, see below)
+   - `## Related Concepts` (generated cross-topic links, see below)
    - `---` followed by `[⬅ Back to <Topic>](./README.md) · [All topics](../README.md)`
 3. **Working code**: every code example should actually run and produce the output its comments claim. If a snippet is illustrative rather than production-ready, say so in the surrounding prose.
 

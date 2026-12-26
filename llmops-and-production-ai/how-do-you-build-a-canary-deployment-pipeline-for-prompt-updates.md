@@ -79,9 +79,9 @@ print(f"canary share: {share:.4f}")  # canary share: 0.0505
 
 ## Related Concepts
 
-- [[What is prompt versioning and why is it essential?]] (`#81`): [What is prompt versioning and why is it essential?](../llmops-and-production-ai/what-is-prompt-versioning-and-why-is-it-essential.md)
-- [[How do you build a CI/CD prompt regression testing suite?]] (`#41`): [How do you build a CI/CD prompt regression testing suite?](../evaluation-and-testing/how-do-you-build-a-ci-cd-prompt-regression-testing-suite.md)
-- [[How do you set up automated prompt regression pipelines in GitHub Actions CI/CD?]] (`#166`): [How do you set up automated prompt regression pipelines in GitHub Actions CI/CD?](../llmops-and-production-ai/how-do-you-set-up-automated-prompt-regression-pipelines-in-github-actions-ci-cd.md)
+- (`#81`): [What is prompt versioning and why is it essential?](../llmops-and-production-ai/what-is-prompt-versioning-and-why-is-it-essential.md)
+- (`#41`): [How do you build a CI/CD prompt regression testing suite?](../evaluation-and-testing/how-do-you-build-a-ci-cd-prompt-regression-testing-suite.md)
+- (`#166`): [How do you set up automated prompt regression pipelines in GitHub Actions CI/CD?](../llmops-and-production-ai/how-do-you-set-up-automated-prompt-regression-pipelines-in-github-actions-ci-cd.md)
 
 <!-- RELATED:END -->
 

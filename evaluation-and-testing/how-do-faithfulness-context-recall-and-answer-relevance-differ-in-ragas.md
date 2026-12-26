@@ -113,9 +113,9 @@ Pin your Ragas version in the eval suite. The metric objects were renamed and re
 
 ## Related Concepts
 
-- [[What is faithfulness vs answer relevance in LLM evals?]] (`#87`): [What is faithfulness vs answer relevance in LLM evals?](../evaluation-and-testing/what-is-faithfulness-vs-answer-relevance-in-llm-evals.md)
-- [[What is Retrieval-Augmented Generation (RAG) and why is it used?]] (`#19`): [What is Retrieval-Augmented Generation (RAG) and why is it used?](../rag-and-vector-databases/what-is-retrieval-augmented-generation-rag-and-why-is-it-used.md)
-- [[How to measure model hallucination rate using NLI (Natural Language Inference) entailment models?]] (`#176`): [How to measure model hallucination rate using NLI (Natural Language Inference) entailment models?](../evaluation-and-testing/how-to-measure-model-hallucination-rate-using-nli-natural-language-inference-entailment-models.md)
+- (`#87`): [What is faithfulness vs answer relevance in LLM evals?](../evaluation-and-testing/what-is-faithfulness-vs-answer-relevance-in-llm-evals.md)
+- (`#19`): [What is Retrieval-Augmented Generation (RAG) and why is it used?](../rag-and-vector-databases/what-is-retrieval-augmented-generation-rag-and-why-is-it-used.md)
+- (`#176`): [How to measure model hallucination rate using NLI (Natural Language Inference) entailment models?](../evaluation-and-testing/how-to-measure-model-hallucination-rate-using-nli-natural-language-inference-entailment-models.md)
 
 <!-- RELATED:END -->
 

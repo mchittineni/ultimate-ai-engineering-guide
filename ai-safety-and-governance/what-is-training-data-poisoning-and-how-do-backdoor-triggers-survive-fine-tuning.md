@@ -114,9 +114,9 @@ This is a screen, not a proof: it catches lexical triggers in labelled corpora a
 
 ## Related Concepts
 
-- [[What is model inversion and membership inference, and how do you defend against them?]] (`#201`): [What is model inversion and membership inference, and how do you defend against them?](../ai-safety-and-governance/what-is-model-inversion-and-membership-inference-and-how-do-you-defend-against-them.md)
-- [[What is model supply chain security and why are serialized model weights dangerous?]] (`#203`): [What is model supply chain security and why are serialized model weights dangerous?](../ai-safety-and-governance/what-is-model-supply-chain-security-and-why-are-serialized-model-weights-dangerous.md)
-- [[What is data lineage tracking for RAG documents and enterprise vector stores?]] (`#185`): [What is data lineage tracking for RAG documents and enterprise vector stores?](../ai-safety-and-governance/what-is-data-lineage-tracking-for-rag-documents-and-enterprise-vector-stores.md)
+- (`#201`): [What is model inversion and membership inference, and how do you defend against them?](../ai-safety-and-governance/what-is-model-inversion-and-membership-inference-and-how-do-you-defend-against-them.md)
+- (`#203`): [What is model supply chain security and why are serialized model weights dangerous?](../ai-safety-and-governance/what-is-model-supply-chain-security-and-why-are-serialized-model-weights-dangerous.md)
+- (`#185`): [What is data lineage tracking for RAG documents and enterprise vector stores?](../ai-safety-and-governance/what-is-data-lineage-tracking-for-rag-documents-and-enterprise-vector-stores.md)
 
 <!-- RELATED:END -->
 

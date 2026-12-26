@@ -62,9 +62,9 @@ def run_red_team_attack(attacker_llm, target_endpoint, safety_evaluator, seed_pr
 
 ## Related Concepts
 
-- [[What is model jailbreaking and how do safety classifiers block it?]] (`#184`): [What is model jailbreaking and how do safety classifiers block it?](../ai-safety-and-governance/what-is-model-jailbreaking-and-how-do-safety-classifiers-block-it.md)
-- [[How to build automated adversarial red teaming engines to discover safety guardrail bypasses?]] (`#180`): [How to build automated adversarial red teaming engines to discover safety guardrail bypasses?](../evaluation-and-testing/how-to-build-automated-adversarial-red-teaming-engines-to-discover-safety-guardrail-bypasses.md)
-- [[How do input and output guardrails prevent jailbreaks and data leaks?]] (`#10`): [How do input and output guardrails prevent jailbreaks and data leaks?](../ai-safety-and-governance/how-do-input-and-output-guardrails-prevent-jailbreaks-and-data-leaks.md)
+- (`#184`): [What is model jailbreaking and how do safety classifiers block it?](../ai-safety-and-governance/what-is-model-jailbreaking-and-how-do-safety-classifiers-block-it.md)
+- (`#180`): [How to build automated adversarial red teaming engines to discover safety guardrail bypasses?](../evaluation-and-testing/how-to-build-automated-adversarial-red-teaming-engines-to-discover-safety-guardrail-bypasses.md)
+- (`#10`): [How do input and output guardrails prevent jailbreaks and data leaks?](../ai-safety-and-governance/how-do-input-and-output-guardrails-prevent-jailbreaks-and-data-leaks.md)
 
 <!-- RELATED:END -->
 
