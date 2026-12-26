@@ -63,7 +63,7 @@ print("Loaded Prompt Version:", registry.get("support", "1.0.0"))
 
 ## Interview tips
 
-- Discuss prompt registries (LangSmith, Phoenix, Humanloop) used to manage prompt deployment pipelines.
+- Discuss prompt registries (LangSmith, Phoenix, Langfuse) used to manage prompt deployment pipelines.
 - Explain associating prompt version tags with OpenTelemetry span traces.
 
 <!-- RELATED:START -->
