@@ -51,7 +51,7 @@ Know the history, because plenty of older material and tutorials still teach the
 
 ## Example
 
-Conceptual implementation of a MCP server in Python:
+Conceptual implementation of an MCP server in Python:
 
 ```python
 from mcp.server import MCPServer
@@ -65,7 +65,7 @@ def execute_sql_query(query: str) -> str:
     # Sanitize and run query
     if not query.strip().upper().startswith(("SELECT", "WITH")):
         return "Error: Read-only access permitted."
-    return f"Query Results for '{query}': [{'id': 1, 'status': 'active'}]""
+    return f"Query Results for '{query}': [{'id': 1, 'status': 'active'}]"
 
 @mcp.resource("schema://main")
 def get_database_schema() -> str:
