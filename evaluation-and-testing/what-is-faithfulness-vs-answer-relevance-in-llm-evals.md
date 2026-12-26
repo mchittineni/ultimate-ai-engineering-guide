@@ -60,9 +60,9 @@ print("Faithfulness Score:", evaluate_faithfulness(claims, context)) # 0.5 (1 cl
 
 ## Related Concepts
 
-- [[What is hallucination and what are its primary causes?]] (`#93`): [What is hallucination and what are its primary causes?](../ai-safety-and-governance/what-is-hallucination-and-what-are-its-primary-causes.md)
-- [[How do Faithfulness, Context Recall, and Answer Relevance differ in Ragas?]] (`#9`): [How do Faithfulness, Context Recall, and Answer Relevance differ in Ragas?](../evaluation-and-testing/how-do-faithfulness-context-recall-and-answer-relevance-differ-in-ragas.md)
-- [[How to measure model hallucination rate using NLI (Natural Language Inference) entailment models?]] (`#176`): [How to measure model hallucination rate using NLI (Natural Language Inference) entailment models?](../evaluation-and-testing/how-to-measure-model-hallucination-rate-using-nli-natural-language-inference-entailment-models.md)
+- (`#93`): [What is hallucination and what are its primary causes?](../ai-safety-and-governance/what-is-hallucination-and-what-are-its-primary-causes.md)
+- (`#9`): [How do Faithfulness, Context Recall, and Answer Relevance differ in Ragas?](../evaluation-and-testing/how-do-faithfulness-context-recall-and-answer-relevance-differ-in-ragas.md)
+- (`#176`): [How to measure model hallucination rate using NLI (Natural Language Inference) entailment models?](../evaluation-and-testing/how-to-measure-model-hallucination-rate-using-nli-natural-language-inference-entailment-models.md)
 
 <!-- RELATED:END -->
 

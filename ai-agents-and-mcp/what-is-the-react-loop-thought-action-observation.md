@@ -65,9 +65,9 @@ print("Parsed ReAct Step:", parse_react_step(sample_llm_step))
 
 ## Related Concepts
 
-- [[How does ReAct (Reasoning and Acting) prompting work?]] (`#3`): [How does ReAct (Reasoning and Acting) prompting work?](../prompt-engineering/how-does-react-reasoning-and-acting-prompting-work.md)
-- [[How does Chain-of-Thought (CoT) prompting improve LLM reasoning?]] (`#16`): [How does Chain-of-Thought (CoT) prompting improve LLM reasoning?](../prompt-engineering/how-does-chain-of-thought-cot-prompting-improve-llm-reasoning.md)
-- [[How do you prevent infinite agentic loops and runaway execution?]] (`#70`): [How do you prevent infinite agentic loops and runaway execution?](../ai-agents-and-mcp/how-do-you-prevent-infinite-agentic-loops-and-runaway-execution.md)
+- (`#3`): [How does ReAct (Reasoning and Acting) prompting work?](../prompt-engineering/how-does-react-reasoning-and-acting-prompting-work.md)
+- (`#16`): [How does Chain-of-Thought (CoT) prompting improve LLM reasoning?](../prompt-engineering/how-does-chain-of-thought-cot-prompting-improve-llm-reasoning.md)
+- (`#70`): [How do you prevent infinite agentic loops and runaway execution?](../ai-agents-and-mcp/how-do-you-prevent-infinite-agentic-loops-and-runaway-execution.md)
 
 <!-- RELATED:END -->
 

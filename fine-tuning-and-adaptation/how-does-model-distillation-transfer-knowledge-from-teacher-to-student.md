@@ -57,9 +57,9 @@ def generate_distillation_dataset(teacher_model, prompts: list[str]) -> list[dic
 
 ## Related Concepts
 
-- [[What is the difference between encoder-only, decoder-only, and encoder-decoder LLMs?]] (`#12`): [What is the difference between encoder-only, decoder-only, and encoder-decoder LLMs?](../llm-fundamentals/what-is-the-difference-between-encoder-only-decoder-only-and-encoder-decoder-llms.md)
-- [[What is an LLM router and how does it dynamically direct queries based on complexity?]] (`#153`): [What is an LLM router and how does it dynamically direct queries based on complexity?](../ai-system-design/what-is-an-llm-router-and-how-does-it-dynamically-direct-queries-based-on-complexity.md)
-- [[What is quantization and how do INT8 and INT4 reduce LLM footprint?]] (`#28`): [What is quantization and how do INT8 and INT4 reduce LLM footprint?](../fine-tuning-and-adaptation/what-is-quantization-and-how-do-int8-and-int4-reduce-llm-footprint.md)
+- (`#12`): [What is the difference between encoder-only, decoder-only, and encoder-decoder LLMs?](../llm-fundamentals/what-is-the-difference-between-encoder-only-decoder-only-and-encoder-decoder-llms.md)
+- (`#153`): [What is an LLM router and how does it dynamically direct queries based on complexity?](../ai-system-design/what-is-an-llm-router-and-how-does-it-dynamically-direct-queries-based-on-complexity.md)
+- (`#28`): [What is quantization and how do INT8 and INT4 reduce LLM footprint?](../fine-tuning-and-adaptation/what-is-quantization-and-how-do-int8-and-int4-reduce-llm-footprint.md)
 
 <!-- RELATED:END -->
 

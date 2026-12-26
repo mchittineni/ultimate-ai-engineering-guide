@@ -60,9 +60,9 @@ template: |
 
 ## Related Concepts
 
-- [[What is a system prompt and how does it steer model behavior?]] (`#56`): [What is a system prompt and how does it steer model behavior?](../prompt-engineering/what-is-a-system-prompt-and-how-does-it-steer-model-behavior.md)
-- [[What is semantic versioning for prompts and model configurations in production deployments?]] (`#164`): [What is semantic versioning for prompts and model configurations in production deployments?](../llmops-and-production-ai/what-is-semantic-versioning-for-prompts-and-model-configurations-in-production-deployments.md)
-- [[How do you build a CI/CD prompt regression testing suite?]] (`#41`): [How do you build a CI/CD prompt regression testing suite?](../evaluation-and-testing/how-do-you-build-a-ci-cd-prompt-regression-testing-suite.md)
+- (`#56`): [What is a system prompt and how does it steer model behavior?](../prompt-engineering/what-is-a-system-prompt-and-how-does-it-steer-model-behavior.md)
+- (`#164`): [What is semantic versioning for prompts and model configurations in production deployments?](../llmops-and-production-ai/what-is-semantic-versioning-for-prompts-and-model-configurations-in-production-deployments.md)
+- (`#41`): [How do you build a CI/CD prompt regression testing suite?](../evaluation-and-testing/how-do-you-build-a-ci-cd-prompt-regression-testing-suite.md)
 
 <!-- RELATED:END -->
 

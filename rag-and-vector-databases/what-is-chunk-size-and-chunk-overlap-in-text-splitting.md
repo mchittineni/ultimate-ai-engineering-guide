@@ -62,9 +62,9 @@ print(f"Generated {len(chunks)} chunks with 50-word overlap.")
 
 ## Related Concepts
 
-- [[What is a context window and how does it limit LLM processing?]] (`#53`): [What is a context window and how does it limit LLM processing?](../llm-fundamentals/what-is-a-context-window-and-how-does-it-limit-llm-processing.md)
-- [[How does Parent-Document Retrieval link fine-grained vector chunks back to full parent context?]] (`#126`): [How does Parent-Document Retrieval link fine-grained vector chunks back to full parent context?](../rag-and-vector-databases/how-does-parent-document-retrieval-link-fine-grained-vector-chunks-back-to-full-parent-context.md)
-- [[What is context precision vs context recall in RAG?]] (`#86`): [What is context precision vs context recall in RAG?](../evaluation-and-testing/what-is-context-precision-vs-context-recall-in-rag.md)
+- (`#53`): [What is a context window and how does it limit LLM processing?](../llm-fundamentals/what-is-a-context-window-and-how-does-it-limit-llm-processing.md)
+- (`#126`): [How does Parent-Document Retrieval link fine-grained vector chunks back to full parent context?](../rag-and-vector-databases/how-does-parent-document-retrieval-link-fine-grained-vector-chunks-back-to-full-parent-context.md)
+- (`#86`): [What is context precision vs context recall in RAG?](../evaluation-and-testing/what-is-context-precision-vs-context-recall-in-rag.md)
 
 <!-- RELATED:END -->
 

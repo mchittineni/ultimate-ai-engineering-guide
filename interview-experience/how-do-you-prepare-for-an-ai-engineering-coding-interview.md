@@ -65,9 +65,9 @@ print(f"Generated {len(chunks)} overlapping chunks.")
 
 ## Related Concepts
 
-- [[How to prepare for an AI Engineer coding interview (raw SDK vs frameworks)?]] (`#191`): [How to prepare for an AI Engineer coding interview (raw SDK vs frameworks)?](../interview-experience/how-to-prepare-for-an-ai-engineer-coding-interview-raw-sdk-vs-frameworks.md)
-- [[How do you enforce structured JSON outputs from an LLM?]] (`#17`): [How do you enforce structured JSON outputs from an LLM?](../prompt-engineering/how-do-you-enforce-structured-json-outputs-from-an-llm.md)
-- [[How does LLM tool use and function calling work?]] (`#24`): [How does LLM tool use and function calling work?](../ai-agents-and-mcp/how-does-llm-tool-use-and-function-calling-work.md)
+- (`#191`): [How to prepare for an AI Engineer coding interview (raw SDK vs frameworks)?](../interview-experience/how-to-prepare-for-an-ai-engineer-coding-interview-raw-sdk-vs-frameworks.md)
+- (`#17`): [How do you enforce structured JSON outputs from an LLM?](../prompt-engineering/how-do-you-enforce-structured-json-outputs-from-an-llm.md)
+- (`#24`): [How does LLM tool use and function calling work?](../ai-agents-and-mcp/how-does-llm-tool-use-and-function-calling-work.md)
 
 <!-- RELATED:END -->
 

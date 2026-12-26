@@ -70,9 +70,9 @@ class AgentCircuitBreaker:
 
 ## Related Concepts
 
-- [[How do you architect real-time anomaly detection for rogue agent spends?]] (`#85`): [How do you architect real-time anomaly detection for rogue agent spends?](../llmops-and-production-ai/how-do-you-architect-real-time-anomaly-detection-for-rogue-agent-spends.md)
-- [[How do you budget and cap monthly LLM API costs?]] (`#83`): [How do you budget and cap monthly LLM API costs?](../llmops-and-production-ai/how-do-you-budget-and-cap-monthly-llm-api-costs.md)
-- [[What is an agent state machine and how does state persist across multi-step execution?]] (`#132`): [What is an agent state machine and how does state persist across multi-step execution?](../ai-agents-and-mcp/what-is-an-agent-state-machine-and-how-does-state-persist-across-multi-step-execution.md)
+- (`#85`): [How do you architect real-time anomaly detection for rogue agent spends?](../llmops-and-production-ai/how-do-you-architect-real-time-anomaly-detection-for-rogue-agent-spends.md)
+- (`#83`): [How do you budget and cap monthly LLM API costs?](../llmops-and-production-ai/how-do-you-budget-and-cap-monthly-llm-api-costs.md)
+- (`#132`): [What is an agent state machine and how does state persist across multi-step execution?](../ai-agents-and-mcp/what-is-an-agent-state-machine-and-how-does-state-persist-across-multi-step-execution.md)
 
 <!-- RELATED:END -->
 

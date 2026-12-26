@@ -56,9 +56,9 @@ print("pass@1 Accuracy:", calculate_pass_at_1(test_results))
 
 ## Related Concepts
 
-- [[What is catastrophic forgetting during LLM fine-tuning?]] (`#72`): [What is catastrophic forgetting during LLM fine-tuning?](../fine-tuning-and-adaptation/what-is-catastrophic-forgetting-during-llm-fine-tuning.md)
-- [[How to implement Elo rating systems to benchmark model performance?]] (`#179`): [How to implement Elo rating systems to benchmark model performance?](../evaluation-and-testing/how-to-implement-elo-rating-systems-to-benchmark-model-performance.md)
-- [[What is exact match (EM) vs F1 score in extraction and classification evals?]] (`#171`): [What is exact match (EM) vs F1 score in extraction and classification evals?](../evaluation-and-testing/what-is-exact-match-em-vs-f1-score-in-extraction-and-classification-evals.md)
+- (`#72`): [What is catastrophic forgetting during LLM fine-tuning?](../fine-tuning-and-adaptation/what-is-catastrophic-forgetting-during-llm-fine-tuning.md)
+- (`#179`): [How to implement Elo rating systems to benchmark model performance?](../evaluation-and-testing/how-to-implement-elo-rating-systems-to-benchmark-model-performance.md)
+- (`#171`): [What is exact match (EM) vs F1 score in extraction and classification evals?](../evaluation-and-testing/what-is-exact-match-em-vs-f1-score-in-extraction-and-classification-evals.md)
 
 <!-- RELATED:END -->
 

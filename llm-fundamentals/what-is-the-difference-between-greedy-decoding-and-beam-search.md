@@ -60,9 +60,9 @@ print("Top 2 initial beams:", beams)
 
 ## Related Concepts
 
-- [[How does speculative decoding speed up LLM inference?]] (`#34`): [How does speculative decoding speed up LLM inference?](../ai-system-design/how-does-speculative-decoding-speed-up-llm-inference.md)
-- [[How does Medusa multi-head decoding accelerate inference without a separate draft model?]] (`#158`): [How does Medusa multi-head decoding accelerate inference without a separate draft model?](../ai-system-design/how-does-medusa-multi-head-decoding-accelerate-inference-without-a-separate-draft-model.md)
-- [[How does Skeleton-of-Thought (SoT) speed up generation via parallel decoding?]] (`#60`): [How does Skeleton-of-Thought (SoT) speed up generation via parallel decoding?](../prompt-engineering/how-does-skeleton-of-thought-sot-speed-up-generation-via-parallel-decoding.md)
+- (`#34`): [How does speculative decoding speed up LLM inference?](../ai-system-design/how-does-speculative-decoding-speed-up-llm-inference.md)
+- (`#158`): [How does Medusa multi-head decoding accelerate inference without a separate draft model?](../ai-system-design/how-does-medusa-multi-head-decoding-accelerate-inference-without-a-separate-draft-model.md)
+- (`#60`): [How does Skeleton-of-Thought (SoT) speed up generation via parallel decoding?](../prompt-engineering/how-does-skeleton-of-thought-sot-speed-up-generation-via-parallel-decoding.md)
 
 <!-- RELATED:END -->
 

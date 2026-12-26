@@ -64,9 +64,9 @@ print("RRF Combined Results:", reciprocal_rank_fusion(dense, sparse))
 
 ## Related Concepts
 
-- [[How does Reciprocal Rank Fusion (RRF) combine scores from sparse and dense retrievers?]] (`#127`): [How does Reciprocal Rank Fusion (RRF) combine scores from sparse and dense retrievers?](../rag-and-vector-databases/how-does-reciprocal-rank-fusion-rrf-combine-scores-from-sparse-and-dense-retrievers.md)
-- [[How do dense and sparse vector embeddings differ?]] (`#20`): [How do dense and sparse vector embeddings differ?](../rag-and-vector-databases/how-do-dense-and-sparse-vector-embeddings-differ.md)
-- [[How to build an automated RAG evaluation harness measuring Context Precision and Recall?]] (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
+- (`#127`): [How does Reciprocal Rank Fusion (RRF) combine scores from sparse and dense retrievers?](../rag-and-vector-databases/how-does-reciprocal-rank-fusion-rrf-combine-scores-from-sparse-and-dense-retrievers.md)
+- (`#20`): [How do dense and sparse vector embeddings differ?](../rag-and-vector-databases/how-do-dense-and-sparse-vector-embeddings-differ.md)
+- (`#178`): [How to build an automated RAG evaluation harness measuring Context Precision and Recall?](../evaluation-and-testing/how-to-build-an-automated-rag-evaluation-harness-measuring-context-precision-and-recall.md)
 
 <!-- RELATED:END -->
 

@@ -67,9 +67,9 @@ def dpo_loss(policy_win_logps, policy_lose_logps, ref_win_logps, ref_lose_logps,
 
 ## Related Concepts
 
-- [[What is human evaluation (RLHF human rating) and how do you design annotation rubrics?]] (`#175`): [What is human evaluation (RLHF human rating) and how do you design annotation rubrics?](../evaluation-and-testing/what-is-human-evaluation-rlhf-human-rating-and-how-do-you-design-annotation-rubrics.md)
-- [[What is the alignment tax and how does it impact model reasoning?]] (`#46`): [What is the alignment tax and how does it impact model reasoning?](../ai-safety-and-governance/what-is-the-alignment-tax-and-how-does-it-impact-model-reasoning.md)
-- [[How does ORPO perform SFT and alignment in a single step without reference models?]] (`#149`): [How does ORPO perform SFT and alignment in a single step without reference models?](../fine-tuning-and-adaptation/how-does-orpo-perform-sft-and-alignment-in-a-single-step-without-reference-models.md)
+- (`#175`): [What is human evaluation (RLHF human rating) and how do you design annotation rubrics?](../evaluation-and-testing/what-is-human-evaluation-rlhf-human-rating-and-how-do-you-design-annotation-rubrics.md)
+- (`#46`): [What is the alignment tax and how does it impact model reasoning?](../ai-safety-and-governance/what-is-the-alignment-tax-and-how-does-it-impact-model-reasoning.md)
+- (`#149`): [How does ORPO perform SFT and alignment in a single step without reference models?](../fine-tuning-and-adaptation/how-does-orpo-perform-sft-and-alignment-in-a-single-step-without-reference-models.md)
 
 <!-- RELATED:END -->
 

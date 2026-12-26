@@ -63,9 +63,9 @@ class SoftPromptWrapper(nn.Module):
 
 ## Related Concepts
 
-- [[What is weight merging in LoRA and why does it eliminate inference latency penalties?]] (`#145`): [What is weight merging in LoRA and why does it eliminate inference latency penalties?](../fine-tuning-and-adaptation/what-is-weight-merging-in-lora-and-why-does-it-eliminate-inference-latency-penalties.md)
-- [[How does DoRA (Weight-Decomposed Low-Rank Adaptation) improve directional weight updates over LoRA?]] (`#146`): [How does DoRA (Weight-Decomposed Low-Rank Adaptation) improve directional weight updates over LoRA?](../fine-tuning-and-adaptation/how-does-dora-weight-decomposed-low-rank-adaptation-improve-directional-weight-updates-over-lora.md)
-- [[How to answer scenario questions about trade-offs between RAG and Fine-Tuning?]] (`#194`): [How to answer scenario questions about trade-offs between RAG and Fine-Tuning?](../interview-experience/how-to-answer-scenario-questions-about-trade-offs-between-rag-and-fine-tuning.md)
+- (`#145`): [What is weight merging in LoRA and why does it eliminate inference latency penalties?](../fine-tuning-and-adaptation/what-is-weight-merging-in-lora-and-why-does-it-eliminate-inference-latency-penalties.md)
+- (`#146`): [How does DoRA (Weight-Decomposed Low-Rank Adaptation) improve directional weight updates over LoRA?](../fine-tuning-and-adaptation/how-does-dora-weight-decomposed-low-rank-adaptation-improve-directional-weight-updates-over-lora.md)
+- (`#194`): [How to answer scenario questions about trade-offs between RAG and Fine-Tuning?](../interview-experience/how-to-answer-scenario-questions-about-trade-offs-between-rag-and-fine-tuning.md)
 
 <!-- RELATED:END -->
 

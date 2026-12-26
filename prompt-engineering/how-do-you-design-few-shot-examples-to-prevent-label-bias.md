@@ -58,9 +58,9 @@ def format_balanced_few_shot(examples: list[dict], target_query: str) -> str:
 
 ## Related Concepts
 
-- [[What is synthetic evaluation dataset generation and when should you use it?]] (`#174`): [What is synthetic evaluation dataset generation and when should you use it?](../evaluation-and-testing/what-is-synthetic-evaluation-dataset-generation-and-when-should-you-use-it.md)
-- [[How do you mitigate positional bias and self-preference in LLM-as-a-Judge?]] (`#42`): [How do you mitigate positional bias and self-preference in LLM-as-a-Judge?](../evaluation-and-testing/how-do-you-mitigate-positional-bias-and-self-preference-in-llm-as-a-judge.md)
-- [[How does Active Prompting dynamically select the best exemplars for few-shot learning?]] (`#117`): [How does Active Prompting dynamically select the best exemplars for few-shot learning?](../prompt-engineering/how-does-active-prompting-dynamically-select-the-best-exemplars-for-few-shot-learning.md)
+- (`#174`): [What is synthetic evaluation dataset generation and when should you use it?](../evaluation-and-testing/what-is-synthetic-evaluation-dataset-generation-and-when-should-you-use-it.md)
+- (`#42`): [How do you mitigate positional bias and self-preference in LLM-as-a-Judge?](../evaluation-and-testing/how-do-you-mitigate-positional-bias-and-self-preference-in-llm-as-a-judge.md)
+- (`#117`): [How does Active Prompting dynamically select the best exemplars for few-shot learning?](../prompt-engineering/how-does-active-prompting-dynamically-select-the-best-exemplars-for-few-shot-learning.md)
 
 <!-- RELATED:END -->
 

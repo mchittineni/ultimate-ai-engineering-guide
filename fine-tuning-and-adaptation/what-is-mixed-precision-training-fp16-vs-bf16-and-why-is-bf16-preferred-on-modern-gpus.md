@@ -65,9 +65,9 @@ print("Forward/Backward executed in BF16 mixed precision.")
 
 ## Related Concepts
 
-- [[What is tokenization and why can't LLMs process raw string characters directly?]] (`#101`): [What is tokenization and why can't LLMs process raw string characters directly?](../llm-fundamentals/what-is-tokenization-and-why-cant-llms-process-raw-string-characters-directly.md)
-- [[What is gradient accumulation and how does it simulate larger batch sizes on small GPUs?]] (`#143`): [What is gradient accumulation and how does it simulate larger batch sizes on small GPUs?](../fine-tuning-and-adaptation/what-is-gradient-accumulation-and-how-does-it-simulate-larger-batch-sizes-on-small-gpus.md)
-- [[How does GGUF format enable quantization and CPU/GPU offloading in llama.cpp?]] (`#147`): [How does GGUF format enable quantization and CPU/GPU offloading in llama.cpp?](../fine-tuning-and-adaptation/how-does-gguf-format-enable-quantization-and-cpu-gpu-offloading-in-llama-cpp.md)
+- (`#101`): [What is tokenization and why can't LLMs process raw string characters directly?](../llm-fundamentals/what-is-tokenization-and-why-cant-llms-process-raw-string-characters-directly.md)
+- (`#143`): [What is gradient accumulation and how does it simulate larger batch sizes on small GPUs?](../fine-tuning-and-adaptation/what-is-gradient-accumulation-and-how-does-it-simulate-larger-batch-sizes-on-small-gpus.md)
+- (`#147`): [How does GGUF format enable quantization and CPU/GPU offloading in llama.cpp?](../fine-tuning-and-adaptation/how-does-gguf-format-enable-quantization-and-cpu-gpu-offloading-in-llama-cpp.md)
 
 <!-- RELATED:END -->
 

@@ -97,9 +97,9 @@ model.print_trainable_parameters()
 
 ## Related Concepts
 
-- [[What is quantization and how do INT8 and INT4 reduce LLM footprint?]] (`#28`): [What is quantization and how do INT8 and INT4 reduce LLM footprint?](../fine-tuning-and-adaptation/what-is-quantization-and-how-do-int8-and-int4-reduce-llm-footprint.md)
-- [[What is LoRA rank r and alpha scaling factor?]] (`#73`): [What is LoRA rank r and alpha scaling factor?](../fine-tuning-and-adaptation/what-is-lora-rank-r-and-alpha-scaling-factor.md)
-- [[How do soft prompts and prompt tuning differ from discrete text prompts?]] (`#120`): [How do soft prompts and prompt tuning differ from discrete text prompts?](../prompt-engineering/how-do-soft-prompts-and-prompt-tuning-differ-from-discrete-text-prompts.md)
+- (`#28`): [What is quantization and how do INT8 and INT4 reduce LLM footprint?](../fine-tuning-and-adaptation/what-is-quantization-and-how-do-int8-and-int4-reduce-llm-footprint.md)
+- (`#73`): [What is LoRA rank r and alpha scaling factor?](../fine-tuning-and-adaptation/what-is-lora-rank-r-and-alpha-scaling-factor.md)
+- (`#120`): [How do soft prompts and prompt tuning differ from discrete text prompts?](../prompt-engineering/how-do-soft-prompts-and-prompt-tuning-differ-from-discrete-text-prompts.md)
 
 <!-- RELATED:END -->
 

@@ -56,9 +56,9 @@ print("MQA Key Tensor Shape:", k_mqa.shape)
 
 ## Related Concepts
 
-- [[How does PagedAttention in vLLM solve memory fragmentation?]] (`#33`): [How does PagedAttention in vLLM solve memory fragmentation?](../ai-system-design/how-does-pagedattention-in-vllm-solve-memory-fragmentation.md)
-- [[What is GPU VRAM bandwidth and why is decoding memory-bound?]] (`#78`): [What is GPU VRAM bandwidth and why is decoding memory-bound?](../ai-system-design/what-is-gpu-vram-bandwidth-and-why-is-decoding-memory-bound.md)
-- [[How does sliding window attention (SWA) reduce memory usage in long-context models?]] (`#108`): [How does sliding window attention (SWA) reduce memory usage in long-context models?](../llm-fundamentals/how-does-sliding-window-attention-swa-reduce-memory-usage-in-long-context-models.md)
+- (`#33`): [How does PagedAttention in vLLM solve memory fragmentation?](../ai-system-design/how-does-pagedattention-in-vllm-solve-memory-fragmentation.md)
+- (`#78`): [What is GPU VRAM bandwidth and why is decoding memory-bound?](../ai-system-design/what-is-gpu-vram-bandwidth-and-why-is-decoding-memory-bound.md)
+- (`#108`): [How does sliding window attention (SWA) reduce memory usage in long-context models?](../llm-fundamentals/how-does-sliding-window-attention-swa-reduce-memory-usage-in-long-context-models.md)
 
 <!-- RELATED:END -->
 

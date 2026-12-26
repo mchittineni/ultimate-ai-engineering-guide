@@ -60,9 +60,9 @@ print(validate_and_execute({"query": "SELECT * FROM users", "limit": 50}))
 
 ## Related Concepts
 
-- [[What is an agent system prompt and how does it define tool availability?]] (`#135`): [What is an agent system prompt and how does it define tool availability?](../ai-agents-and-mcp/what-is-an-agent-system-prompt-and-how-does-it-define-tool-availability.md)
-- [[How do sandbox execution environments secure Code Interpreter tools?]] (`#140`): [How do sandbox execution environments secure Code Interpreter tools?](../ai-agents-and-mcp/how-do-sandbox-execution-environments-secure-code-interpreter-tools.md)
-- [[How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?]] (`#190`): [How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?](../ai-safety-and-governance/how-to-audit-and-secure-model-context-protocol-mcp-servers-against-unauthorized-tool-invocation.md)
+- (`#135`): [What is an agent system prompt and how does it define tool availability?](../ai-agents-and-mcp/what-is-an-agent-system-prompt-and-how-does-it-define-tool-availability.md)
+- (`#140`): [How do sandbox execution environments secure Code Interpreter tools?](../ai-agents-and-mcp/how-do-sandbox-execution-environments-secure-code-interpreter-tools.md)
+- (`#190`): [How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?](../ai-safety-and-governance/how-to-audit-and-secure-model-context-protocol-mcp-servers-against-unauthorized-tool-invocation.md)
 
 <!-- RELATED:END -->
 

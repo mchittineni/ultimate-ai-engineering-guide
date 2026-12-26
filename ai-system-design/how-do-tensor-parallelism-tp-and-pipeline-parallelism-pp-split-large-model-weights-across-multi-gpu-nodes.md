@@ -66,9 +66,9 @@ class TensorParallelColumnLinear(nn.Module):
 
 ## Related Concepts
 
-- [[How do Mixture of Experts (MoE) architectures scale parameter count efficiently?]] (`#106`): [How do Mixture of Experts (MoE) architectures scale parameter count efficiently?](../llm-fundamentals/how-do-mixture-of-experts-moe-architectures-scale-parameter-count-efficiently.md)
-- [[How does DeepSpeed ZeRO stage 1, 2, and 3 partition optimizer states, gradients, and parameters?]] (`#150`): [How does DeepSpeed ZeRO stage 1, 2, and 3 partition optimizer states, gradients, and parameters?](../fine-tuning-and-adaptation/how-does-deepspeed-zero-stage-1-2-and-3-partition-optimizer-states-gradients-and-parameters.md)
-- [[How to lead an ambiguous AI system design interview from requirements to architecture?]] (`#196`): [How to lead an ambiguous AI system design interview from requirements to architecture?](../interview-experience/how-to-lead-an-ambiguous-ai-system-design-interview-from-requirements-to-architecture.md)
+- (`#106`): [How do Mixture of Experts (MoE) architectures scale parameter count efficiently?](../llm-fundamentals/how-do-mixture-of-experts-moe-architectures-scale-parameter-count-efficiently.md)
+- (`#150`): [How does DeepSpeed ZeRO stage 1, 2, and 3 partition optimizer states, gradients, and parameters?](../fine-tuning-and-adaptation/how-does-deepspeed-zero-stage-1-2-and-3-partition-optimizer-states-gradients-and-parameters.md)
+- (`#196`): [How to lead an ambiguous AI system design interview from requirements to architecture?](../interview-experience/how-to-lead-an-ambiguous-ai-system-design-interview-from-requirements-to-architecture.md)
 
 <!-- RELATED:END -->
 

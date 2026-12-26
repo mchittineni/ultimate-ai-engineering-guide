@@ -68,9 +68,9 @@ def add(a, b): return a + b"""
 
 ## Related Concepts
 
-- [[What is an agent system prompt and how does it define tool availability?]] (`#135`): [What is an agent system prompt and how does it define tool availability?](../ai-agents-and-mcp/what-is-an-agent-system-prompt-and-how-does-it-define-tool-availability.md)
-- [[What is model jailbreaking and how do safety classifiers block it?]] (`#184`): [What is model jailbreaking and how do safety classifiers block it?](../ai-safety-and-governance/what-is-model-jailbreaking-and-how-do-safety-classifiers-block-it.md)
-- [[What is prompt priming and how does it set expectations for LLM responses?]] (`#111`): [What is prompt priming and how does it set expectations for LLM responses?](../prompt-engineering/what-is-prompt-priming-and-how-does-it-set-expectations-for-llm-responses.md)
+- (`#135`): [What is an agent system prompt and how does it define tool availability?](../ai-agents-and-mcp/what-is-an-agent-system-prompt-and-how-does-it-define-tool-availability.md)
+- (`#184`): [What is model jailbreaking and how do safety classifiers block it?](../ai-safety-and-governance/what-is-model-jailbreaking-and-how-do-safety-classifiers-block-it.md)
+- (`#111`): [What is prompt priming and how does it set expectations for LLM responses?](../prompt-engineering/what-is-prompt-priming-and-how-does-it-set-expectations-for-llm-responses.md)
 
 <!-- RELATED:END -->
 

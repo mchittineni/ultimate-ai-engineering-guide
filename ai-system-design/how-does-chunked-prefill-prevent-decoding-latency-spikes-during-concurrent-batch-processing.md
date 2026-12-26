@@ -66,9 +66,9 @@ def assemble_chunked_batch(prefill_queue: list[list[int]], active_decodes: list[
 
 ## Related Concepts
 
-- [[What is an attention mask and why is it needed during batch processing?]] (`#104`): [What is an attention mask and why is it needed during batch processing?](../llm-fundamentals/what-is-an-attention-mask-and-why-is-it-needed-during-batch-processing.md)
-- [[How does sliding window attention (SWA) reduce memory usage in long-context models?]] (`#108`): [How does sliding window attention (SWA) reduce memory usage in long-context models?](../llm-fundamentals/how-does-sliding-window-attention-swa-reduce-memory-usage-in-long-context-models.md)
-- [[How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?]] (`#159`): [How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?](../ai-system-design/how-does-vllm-pagedattention-manage-virtual-memory-pages-to-eliminate-kv-cache-fragmentation.md)
+- (`#104`): [What is an attention mask and why is it needed during batch processing?](../llm-fundamentals/what-is-an-attention-mask-and-why-is-it-needed-during-batch-processing.md)
+- (`#108`): [How does sliding window attention (SWA) reduce memory usage in long-context models?](../llm-fundamentals/how-does-sliding-window-attention-swa-reduce-memory-usage-in-long-context-models.md)
+- (`#159`): [How does vLLM PagedAttention manage Virtual Memory Pages to eliminate KV cache fragmentation?](../ai-system-design/how-does-vllm-pagedattention-manage-virtual-memory-pages-to-eliminate-kv-cache-fragmentation.md)
 
 <!-- RELATED:END -->
 

@@ -61,9 +61,9 @@ print("Recommended pattern for high QPS:", evaluate_architecture_tradeoff("low_l
 
 ## Related Concepts
 
-- [[How to answer scenario questions about trade-offs between RAG and Fine-Tuning?]] (`#194`): [How to answer scenario questions about trade-offs between RAG and Fine-Tuning?](../interview-experience/how-to-answer-scenario-questions-about-trade-offs-between-rag-and-fine-tuning.md)
-- [[What is an LLM router and how does it dynamically direct queries based on complexity?]] (`#153`): [What is an LLM router and how does it dynamically direct queries based on complexity?](../ai-system-design/what-is-an-llm-router-and-how-does-it-dynamically-direct-queries-based-on-complexity.md)
-- [[How does model distillation transfer knowledge from teacher to student?]] (`#74`): [How does model distillation transfer knowledge from teacher to student?](../fine-tuning-and-adaptation/how-does-model-distillation-transfer-knowledge-from-teacher-to-student.md)
+- (`#194`): [How to answer scenario questions about trade-offs between RAG and Fine-Tuning?](../interview-experience/how-to-answer-scenario-questions-about-trade-offs-between-rag-and-fine-tuning.md)
+- (`#153`): [What is an LLM router and how does it dynamically direct queries based on complexity?](../ai-system-design/what-is-an-llm-router-and-how-does-it-dynamically-direct-queries-based-on-complexity.md)
+- (`#74`): [How does model distillation transfer knowledge from teacher to student?](../fine-tuning-and-adaptation/how-does-model-distillation-transfer-knowledge-from-teacher-to-student.md)
 
 <!-- RELATED:END -->
 

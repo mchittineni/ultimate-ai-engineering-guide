@@ -61,9 +61,9 @@ print("Original Dim:", len(full_vector), "| Truncated Dim:", len(truncated_vecto
 
 ## Related Concepts
 
-- [[What is tokenization and why can't LLMs process raw string characters directly?]] (`#101`): [What is tokenization and why can't LLMs process raw string characters directly?](../llm-fundamentals/what-is-tokenization-and-why-cant-llms-process-raw-string-characters-directly.md)
-- [[How does GGUF format enable quantization and CPU/GPU offloading in llama.cpp?]] (`#147`): [How does GGUF format enable quantization and CPU/GPU offloading in llama.cpp?](../fine-tuning-and-adaptation/how-does-gguf-format-enable-quantization-and-cpu-gpu-offloading-in-llama-cpp.md)
-- [[How to detect semantic drift in user queries using embedding clustering over time?]] (`#167`): [How to detect semantic drift in user queries using embedding clustering over time?](../llmops-and-production-ai/how-to-detect-semantic-drift-in-user-queries-using-embedding-clustering-over-time.md)
+- (`#101`): [What is tokenization and why can't LLMs process raw string characters directly?](../llm-fundamentals/what-is-tokenization-and-why-cant-llms-process-raw-string-characters-directly.md)
+- (`#147`): [How does GGUF format enable quantization and CPU/GPU offloading in llama.cpp?](../fine-tuning-and-adaptation/how-does-gguf-format-enable-quantization-and-cpu-gpu-offloading-in-llama-cpp.md)
+- (`#167`): [How to detect semantic drift in user queries using embedding clustering over time?](../llmops-and-production-ai/how-to-detect-semantic-drift-in-user-queries-using-embedding-clustering-over-time.md)
 
 <!-- RELATED:END -->
 

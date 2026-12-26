@@ -61,9 +61,9 @@ JSON-RPC schema difference in MCP:
 
 ## Related Concepts
 
-- [[What is an agent tool schema and how do parameters get validated before invocation?]] (`#131`): [What is an agent tool schema and how do parameters get validated before invocation?](../ai-agents-and-mcp/what-is-an-agent-tool-schema-and-how-do-parameters-get-validated-before-invocation.md)
-- [[How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?]] (`#190`): [How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?](../ai-safety-and-governance/how-to-audit-and-secure-model-context-protocol-mcp-servers-against-unauthorized-tool-invocation.md)
-- [[What is the Model Context Protocol (MCP) and how does it work?]] (`#5`): [What is the Model Context Protocol (MCP) and how does it work?](../ai-agents-and-mcp/what-is-the-model-context-protocol-mcp-and-how-does-it-work.md)
+- (`#131`): [What is an agent tool schema and how do parameters get validated before invocation?](../ai-agents-and-mcp/what-is-an-agent-tool-schema-and-how-do-parameters-get-validated-before-invocation.md)
+- (`#190`): [How to audit and secure Model Context Protocol (MCP) servers against unauthorized tool invocation?](../ai-safety-and-governance/how-to-audit-and-secure-model-context-protocol-mcp-servers-against-unauthorized-tool-invocation.md)
+- (`#5`): [What is the Model Context Protocol (MCP) and how does it work?](../ai-agents-and-mcp/what-is-the-model-context-protocol-mcp-and-how-does-it-work.md)
 
 <!-- RELATED:END -->
 

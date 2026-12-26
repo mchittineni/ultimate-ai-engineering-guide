@@ -100,9 +100,9 @@ This still only catches _verbatim_ reproduction. A model asked to paraphrase or 
 
 ## Related Concepts
 
-- [[What is prompt leaking and how do you prevent it?]] (`#57`): [What is prompt leaking and how do you prevent it?](../prompt-engineering/what-is-prompt-leaking-and-how-do-you-prevent-it.md)
-- [[What is a system prompt and how does it steer model behavior?]] (`#56`): [What is a system prompt and how does it steer model behavior?](../prompt-engineering/what-is-a-system-prompt-and-how-does-it-steer-model-behavior.md)
-- [[What is prompt injection and how does it differ from SQL injection?]] (`#43`): [What is prompt injection and how does it differ from SQL injection?](../ai-safety-and-governance/what-is-prompt-injection-and-how-does-it-differ-from-sql-injection.md)
+- (`#57`): [What is prompt leaking and how do you prevent it?](../prompt-engineering/what-is-prompt-leaking-and-how-do-you-prevent-it.md)
+- (`#56`): [What is a system prompt and how does it steer model behavior?](../prompt-engineering/what-is-a-system-prompt-and-how-does-it-steer-model-behavior.md)
+- (`#43`): [What is prompt injection and how does it differ from SQL injection?](../ai-safety-and-governance/what-is-prompt-injection-and-how-does-it-differ-from-sql-injection.md)
 
 <!-- RELATED:END -->
 

@@ -57,9 +57,9 @@ Provide your evaluation in valid JSON with fields "explanation" and "score" (int
 
 ## Related Concepts
 
-- [[How do you mitigate positional bias and self-preference in LLM-as-a-Judge?]] (`#42`): [How do you mitigate positional bias and self-preference in LLM-as-a-Judge?](../evaluation-and-testing/how-do-you-mitigate-positional-bias-and-self-preference-in-llm-as-a-judge.md)
-- [[How to build a continuous evaluation pipeline sampling production traces for human review?]] (`#168`): [How to build a continuous evaluation pipeline sampling production traces for human review?](../llmops-and-production-ai/how-to-build-a-continuous-evaluation-pipeline-sampling-production-traces-for-human-review.md)
-- [[How to mitigate Verbosity Bias and Position Bias in LLM-as-a-Judge evaluations?]] (`#177`): [How to mitigate Verbosity Bias and Position Bias in LLM-as-a-Judge evaluations?](../evaluation-and-testing/how-to-mitigate-verbosity-bias-and-position-bias-in-llm-as-a-judge-evaluations.md)
+- (`#42`): [How do you mitigate positional bias and self-preference in LLM-as-a-Judge?](../evaluation-and-testing/how-do-you-mitigate-positional-bias-and-self-preference-in-llm-as-a-judge.md)
+- (`#168`): [How to build a continuous evaluation pipeline sampling production traces for human review?](../llmops-and-production-ai/how-to-build-a-continuous-evaluation-pipeline-sampling-production-traces-for-human-review.md)
+- (`#177`): [How to mitigate Verbosity Bias and Position Bias in LLM-as-a-Judge evaluations?](../evaluation-and-testing/how-to-mitigate-verbosity-bias-and-position-bias-in-llm-as-a-judge-evaluations.md)
 
 <!-- RELATED:END -->
 

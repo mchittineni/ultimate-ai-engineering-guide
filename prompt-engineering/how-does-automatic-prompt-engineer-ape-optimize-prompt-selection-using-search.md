@@ -70,9 +70,9 @@ def ape_search_loop(candidate_prompts: list[str], eval_dataset: list[dict]) -> t
 
 ## Related Concepts
 
-- [[What is meta-prompting and how can an LLM generate or optimize its own prompts?]] (`#113`): [What is meta-prompting and how can an LLM generate or optimize its own prompts?](../prompt-engineering/what-is-meta-prompting-and-how-can-an-llm-generate-or-optimize-its-own-prompts.md)
-- [[How do you set up automated prompt regression pipelines in GitHub Actions CI/CD?]] (`#166`): [How do you set up automated prompt regression pipelines in GitHub Actions CI/CD?](../llmops-and-production-ai/how-do-you-set-up-automated-prompt-regression-pipelines-in-github-actions-ci-cd.md)
-- [[How to mitigate Verbosity Bias and Position Bias in LLM-as-a-Judge evaluations?]] (`#177`): [How to mitigate Verbosity Bias and Position Bias in LLM-as-a-Judge evaluations?](../evaluation-and-testing/how-to-mitigate-verbosity-bias-and-position-bias-in-llm-as-a-judge-evaluations.md)
+- (`#113`): [What is meta-prompting and how can an LLM generate or optimize its own prompts?](../prompt-engineering/what-is-meta-prompting-and-how-can-an-llm-generate-or-optimize-its-own-prompts.md)
+- (`#166`): [How do you set up automated prompt regression pipelines in GitHub Actions CI/CD?](../llmops-and-production-ai/how-do-you-set-up-automated-prompt-regression-pipelines-in-github-actions-ci-cd.md)
+- (`#177`): [How to mitigate Verbosity Bias and Position Bias in LLM-as-a-Judge evaluations?](../evaluation-and-testing/how-to-mitigate-verbosity-bias-and-position-bias-in-llm-as-a-judge-evaluations.md)
 
 <!-- RELATED:END -->
 

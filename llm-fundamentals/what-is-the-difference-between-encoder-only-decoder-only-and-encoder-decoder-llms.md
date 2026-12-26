@@ -54,9 +54,9 @@ print("\nDecoder Attention Mask:\n", decoder_mask)
 
 ## Related Concepts
 
-- [[How does model distillation transfer knowledge from teacher to student?]] (`#74`): [How does model distillation transfer knowledge from teacher to student?](../fine-tuning-and-adaptation/how-does-model-distillation-transfer-knowledge-from-teacher-to-student.md)
-- [[What is an embedding model and how does vector dimension affect search quality?]] (`#121`): [What is an embedding model and how does vector dimension affect search quality?](../rag-and-vector-databases/what-is-an-embedding-model-and-how-does-vector-dimension-affect-search-quality.md)
-- [[What is the difference between pre-training, fine-tuning, and in-context learning?]] (`#27`): [What is the difference between pre-training, fine-tuning, and in-context learning?](../fine-tuning-and-adaptation/what-is-the-difference-between-pre-training-fine-tuning-and-in-context-learning.md)
+- (`#74`): [How does model distillation transfer knowledge from teacher to student?](../fine-tuning-and-adaptation/how-does-model-distillation-transfer-knowledge-from-teacher-to-student.md)
+- (`#121`): [What is an embedding model and how does vector dimension affect search quality?](../rag-and-vector-databases/what-is-an-embedding-model-and-how-does-vector-dimension-affect-search-quality.md)
+- (`#27`): [What is the difference between pre-training, fine-tuning, and in-context learning?](../fine-tuning-and-adaptation/what-is-the-difference-between-pre-training-fine-tuning-and-in-context-learning.md)
 
 <!-- RELATED:END -->
 
