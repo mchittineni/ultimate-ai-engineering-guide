@@ -1,0 +1,31 @@
+name: Documentation
+description: Report missing, unclear or incorrect guide documentation
+title: "[Docs]: "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the Ultimate AI Engineering Guide.
+  - type: input
+    id: page
+    attributes:
+      label: Documentation page or section
+      description: Link to the page or name the section that needs attention.
+      placeholder: Guide chapter or README section
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is missing or unclear?
+      description: Describe the gap, error or confusing wording.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested improvement
+      description: Share wording, an example or a source that would help.
+    validations:
+      required: false
