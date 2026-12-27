@@ -51,7 +51,7 @@ Know the history, because plenty of older material and tutorials still teach the
 
 ## Example
 
-Conceptual implementation of an MCP server in Python:
+Conceptual implementation of an MCP server in Python, tested against mcp 2.4.1:
 
 ```python
 from mcp.server import MCPServer
