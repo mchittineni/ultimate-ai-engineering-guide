@@ -65,7 +65,7 @@ def execute_sql_query(query: str) -> str:
     # Sanitize and run query
     if not query.strip().upper().startswith(("SELECT", "WITH")):
         return "Error: Read-only access permitted."
-    return f"Query Results for '{query}': [{'id': 1, 'status': 'active'}]"
+    return f"Query Results for '{query}': [{{'id': 1, 'status': 'active'}}]"
 
 @mcp.resource("schema://main")
 def get_database_schema() -> str:
