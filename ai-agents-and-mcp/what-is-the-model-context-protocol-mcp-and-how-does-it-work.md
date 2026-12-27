@@ -51,21 +51,21 @@ Know the history, because plenty of older material and tutorials still teach the
 
 ## Example
 
-Conceptual implementation of a FastMCP Server in Python:
+Conceptual implementation of an MCP server in Python, tested against mcp 2.4.1:
 
 ```python
-from mcp.server.fastmcp import FastMCP
+from mcp.server import MCPServer
 
-# Initialize FastMCP Server named "DatabaseExplorer"
-mcp = FastMCP("DatabaseExplorer")
+# Initialize MCP server named "DatabaseExplorer"
+mcp = MCPServer("DatabaseExplorer")
 
 @mcp.tool()
 def execute_sql_query(query: str) -> str:
     """Executes a read-only SQL query against the customer database."""
     # Sanitize and run query
-    if "DROP" in query.upper() or "DELETE" in query.upper():
+    if not query.strip().upper().startswith(("SELECT", "WITH")):
         return "Error: Read-only access permitted."
-    return f"Query Results for '{query}': [{'id': 1, 'status': 'active'}]"
+    return f"Query Results for '{query}': [{{'id': 1, 'status': 'active'}}]"
 
 @mcp.resource("schema://main")
 def get_database_schema() -> str:
@@ -75,6 +75,8 @@ def get_database_schema() -> str:
 if __name__ == "__main__":
     mcp.run(transport="stdio")
 ```
+
+The prefix check above is only illustrative. String filtering is not a security control: `SELECT 1; DROP TABLE t` passes it. A real server should connect with a read-only database role.
 
 ## Interview tips
 
