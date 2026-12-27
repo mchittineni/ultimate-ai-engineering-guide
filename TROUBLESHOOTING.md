@@ -2,7 +2,7 @@
 
 This guide covers common problems when reading or contributing to the Ultimate AI Engineering Guide.
 
-The live site is https://mchittineni.github.io/ultimate-ai-engineering-guide/ . It has no backend and no build step, so if a page does not load, check that link first.
+The [live site](https://mchittineni.github.io/ultimate-ai-engineering-guide/) has no backend and no build step, so if a page does not load, check that link first.
 
 ## A question link does not open
 
