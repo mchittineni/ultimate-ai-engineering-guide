@@ -7,12 +7,24 @@ body:
     attributes:
       value: |
         Thanks for helping improve the Ultimate AI Engineering Guide.
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      description: Which part of the guide does this concern?
+      options:
+        - AI Engineering
+        - HLD
+        - LLD
+        - MLLD
+    validations:
+      required: true
   - type: input
     id: page
     attributes:
       label: Documentation page or section
       description: Link to the page or name the section that needs attention.
-      placeholder: Guide chapter or README section
+      placeholder: https://mchittineni.github.io/ultimate-ai-engineering-guide/
     validations:
       required: true
   - type: textarea
