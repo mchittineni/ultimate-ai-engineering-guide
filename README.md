@@ -474,6 +474,12 @@ open docs/index.html
 
 ---
 
+## FAQ
+
+Common questions about using and contributing to the guide are answered in [FAQ.md](FAQ.md).
+
+---
+
 ## 🤝 Contributing
 
 Contributions are welcome! Please read [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines on adding new questions, running local validation tools, and maintaining index freshness.
