@@ -27,7 +27,7 @@ Complex RAG and agent pipelines consist of multiple chained asynchronous calls. 
 
 ### Key LLM Span Attributes (Semantic Conventions)
 
-- `gen_ai.system`: Provider name (e.g. `openai`, `anthropic`, `vllm`).
+- `gen_ai.provider.name`: Provider name (e.g. `openai`, `anthropic`, `vllm`). This replaced the retired `gen_ai.system` attribute.
 - `gen_ai.request.model`: Target model ID (e.g. `gpt-4o`).
 - `gen_ai.usage.input_tokens`: Prompt token count.
 - `gen_ai.usage.output_tokens`: Completion token count.
@@ -43,7 +43,7 @@ tracer = trace.get_tracer("llm.pipeline.tracer")
 
 def execute_llm_step(prompt: str):
     with tracer.start_as_current_span("llm_completion_step") as span:
-        span.set_attribute("gen_ai.system", "openai")
+        span.set_attribute("gen_ai.provider.name", "openai")
         span.set_attribute("gen_ai.request.model", "gpt-4o")
 
         # Simulate LLM call execution
