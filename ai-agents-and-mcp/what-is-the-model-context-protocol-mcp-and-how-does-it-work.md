@@ -76,6 +76,8 @@ if __name__ == "__main__":
     mcp.run(transport="stdio")
 ```
 
+The prefix check above is only illustrative. String filtering is not a security control: `SELECT 1; DROP TABLE t` passes it. A real server should connect with a read-only database role.
+
 ## Interview tips
 
 - Emphasize that MCP decouples tool execution from model runtime: the AI host doesn't need to know how to connect to Postgres; it just speaks MCP to the server.
