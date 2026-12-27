@@ -1,0 +1,31 @@
+name: "📚 Project documentation"
+description: Report missing, unclear or incorrect project documentation such as the README or CONTRIBUTING.md
+title: "[docs]: "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the Ultimate AI Engineering Guide. This form is for project documentation such as the README and CONTRIBUTING.md. For a question page, please use the Fix or improve an answer form instead.
+  - type: input
+    id: page
+    attributes:
+      label: Documentation file or section
+      description: Name the project documentation file or section that needs attention.
+      placeholder: README or CONTRIBUTING.md
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is missing or unclear?
+      description: Describe the gap, error or confusing wording.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested improvement
+      description: Share wording, an example or a source that would help.
+    validations:
+      required: false
