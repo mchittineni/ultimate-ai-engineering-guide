@@ -480,7 +480,6 @@ Common questions about using and contributing to the guide are answered in [FAQ.
 
 ---
 
-
 ## 🤝 Contributing
 
 Contributions are welcome! Please read [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines on adding new questions, running local validation tools, and maintaining index freshness.
