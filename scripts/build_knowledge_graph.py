@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Generate an interactive HTML knowledge graph for GitHub Pages.
+"""Generate the interactive 2D Weave HTML for GitHub Pages.
 
 Parses all Markdown questions and topic indexes, extracts connections (categories,
-shared tags, and explicit cross-file relative links), and builds an interactive 3D/2D
-Force Graph using Force-Graph for GitHub Pages static site deployment.
+shared tags, and explicit cross-file relative links), and builds the flat 2D Weave
+view for GitHub Pages static site deployment.
 
 Usage:
     python3 scripts/build_knowledge_graph.py [--output docs/index.html]

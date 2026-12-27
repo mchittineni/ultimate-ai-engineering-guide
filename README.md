@@ -9,7 +9,7 @@ Role tracks: **AI Engineer** (junior → senior) · **Gen AI Engineer** · **LLM
 Every answer gives you a short answer you can say out loud, the detail and trade-offs behind it, a runnable example, and the follow-ups to expect.
 
 [![Validate](https://github.com/mchittineni/ultimate-ai-engineering-guide/actions/workflows/validate-and-format.yml/badge.svg)](https://github.com/mchittineni/ultimate-ai-engineering-guide/actions/workflows/validate-and-format.yml)
-[![Knowledge Graph](https://img.shields.io/badge/interactive-3D%20Knowledge%20Graph-8b5cf6?style=flat&logo=webgl)](https://mchittineni.github.io/ultimate-ai-engineering-guide/)
+[![Interactive Weave](https://img.shields.io/badge/interactive-2D%20Weave-8b5cf6?style=flat)](https://mchittineni.github.io/ultimate-ai-engineering-guide/)
 ![Questions](https://img.shields.io/badge/questions-205-blue)
 ![Topics](https://img.shields.io/badge/topics-10-blueviolet)
 ![Difficulty](https://img.shields.io/badge/difficulty-🟢%20101%20·%20🟡%2062%20·%20🔴%2042-lightgrey)
@@ -19,7 +19,7 @@ Every answer gives you a short answer you can say out loud, the detail and trade
 [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/mchittineni)
 [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-24292F?style=for-the-badge&logo=githubsponsors&logoColor=EA4AAA)](https://github.com/sponsors/mchittineni)
 
-[🌐 3D Knowledge Graph](https://mchittineni.github.io/ultimate-ai-engineering-guide/) · [Pick your role](#-pick-your-role) · [Browse topics](#-browse-all-topics) · [All questions](#-all-questions) · [How answers are structured](#-how-answers-are-structured) · [Contributing](./CONTRIBUTING.md)
+[🌐 Interactive Weave](https://mchittineni.github.io/ultimate-ai-engineering-guide/) · [Pick your role](#-pick-your-role) · [Browse topics](#-browse-all-topics) · [All questions](#-all-questions) · [How answers are structured](#-how-answers-are-structured) · [Contributing](./CONTRIBUTING.md)
 
 ⭐ Star the project if it helps you land the role.
 
@@ -27,17 +27,17 @@ Every answer gives you a short answer you can say out loud, the detail and trade
 
 ---
 
-## 🌐 Interactive 3D Knowledge Graph
+## 🌐 Interactive Weave
 
-This repository features an interactive **WebGL 3D Force-Directed Knowledge Graph** published via GitHub Pages.
+This repository features an interactive **2D Weave** published via GitHub Pages, showing the questions, topics and cross-links between them as a flat view.
 
-👉 **[Launch Interactive 3D Knowledge Graph](https://mchittineni.github.io/ultimate-ai-engineering-guide/)**
+👉 **[Launch Interactive Weave](https://mchittineni.github.io/ultimate-ai-engineering-guide/)**
 
 **Features:**
 
-- 🌌 **3D Space Environment:** Rotate, pan, and zoom through 190 nodes and 350 directional concept edges in WebGL space.
-- ✨ **Animated Particle Links:** Visualizes concept flow across topics with directional light particle effects.
-- 🎯 **3D Focus & Camera Animation:** Click any node to focus the camera directly on the question or topic cluster.
+- 🌌 **2D Weave View:** Pan and zoom across the questions and their cross-links in a flat view. Counts are shown on the site itself, so they stay current as questions are added.
+- ✨ **Cross-links:** Shows how concepts connect across topics.
+- 🎯 **Focus on a Question:** Click any question to focus on it and its links.
 - 📖 **Slide-out Glassmorphism Info Panel:** Instant access to question metadata and direct links to the raw Markdown files on GitHub.
 
 ---
@@ -465,7 +465,7 @@ python3 scripts/inject_wikilinks.py
 # 3. Regenerate index files and README stats
 python3 scripts/generate_indexes.py
 
-# 4. Build 3D Knowledge Graph HTML for GitHub Pages preview
+# 4. Build the Weave HTML for GitHub Pages preview
 python3 scripts/build_knowledge_graph.py
 
 # 5. Preview locally in browser
