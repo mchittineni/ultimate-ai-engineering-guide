@@ -476,7 +476,7 @@ open docs/index.html
 
 ## FAQ
 
-Common questions about using and contributing to the guide are answered in [FAQ.md](FAQ.md).
+Common questions about using and contributing to the guide are answered in [FAQ.md](FAQ.md). If something does not work, see [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
 
 ---
 
