@@ -483,3 +483,8 @@ Contributions are welcome! Please read [CONTRIBUTING.md](./CONTRIBUTING.md) for 
 ## 📄 License
 
 This repository is licensed under the [MIT License](./LICENSE).
+
+## FAQ
+
+Common questions about using and contributing to the guide are answered in [FAQ.md](FAQ.md).
+
