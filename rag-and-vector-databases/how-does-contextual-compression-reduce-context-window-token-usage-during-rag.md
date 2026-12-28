@@ -34,20 +34,38 @@ Compressed Context:   [30 Tokens relevant from A] + [25 Tokens relevant from B] 
 
 ## Example
 
-Python concept illustrating embedding-based sentence compression:
+This example assumes the query and sentence embeddings are unit vectors, so their dot product is cosine similarity. Splitting on whitespace after sentence punctuation preserves decimals such as `$4.2`. It can still split after abbreviations such as “e.g.”, so use a sentence tokenizer in production.
 
 ```python
-def compress_context_by_sentence(query_vec: list[float], chunk_text: str, embedder_fn, threshold: float = 0.6) -> str:
-    sentences = [s.strip() for s in chunk_text.split(".") if s.strip()]
-    relevant_sentences = []
+import re
 
-    for sent in sentences:
+
+def compress_context_by_sentence(
+    query_vec: list[float], chunk_text: str, embedder_fn, threshold: float = 0.6
+) -> str:
+    chunk_text = chunk_text.strip()
+    if not chunk_text:
+        return ""
+
+    relevant_sentences = []
+    for sent in re.split(r"(?<=[.!?])\s+", chunk_text):
         sent_vec = embedder_fn(sent)
-        sim = float(sum(q * s for q, s in zip(query_vec, sent_vec))) # Cosine sim
+        sim = sum(q * s for q, s in zip(query_vec, sent_vec))
         if sim >= threshold:
             relevant_sentences.append(sent)
 
-    return ". ".join(relevant_sentences) + "."
+    return " ".join(relevant_sentences)
+
+
+def embed(text):
+    return [1.0, 0.0] if "revenue" in text.lower() else [0.0, 1.0]
+
+
+chunk = "Q3 revenue was $4.2 million. The office moved in May."
+result = compress_context_by_sentence([1, 0], chunk, embed)
+assert result == "Q3 revenue was $4.2 million."
+assert compress_context_by_sentence([1, 0], "The office moved in May.", embed) == ""
+print(result)  # Q3 revenue was $4.2 million.
 ```
 
 ## Interview tips
