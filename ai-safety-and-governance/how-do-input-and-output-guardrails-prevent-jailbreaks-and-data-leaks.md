@@ -72,11 +72,15 @@ class ProductionGuardrailPipeline:
         re.compile(r"\b(reveal|repeat|print|output)\s+(your|the)\s+(system\s+prompt|instructions)\b", re.I),
         re.compile(r"\byou\s+are\s+now\s+(DAN|in\s+developer\s+mode)\b", re.I),
     ]
-    # Credential shapes, not bare substrings like "sk-".
+    # Credential shapes, not bare substrings like "sk-". Real systems should use
+    # a maintained scanner such as gitleaks: key formats change.
     SECRET_PATTERNS = [
         re.compile(r"\bsk-[A-Za-z0-9]{20,}\b"),
-        re.compile(r"\bAKIA[0-9A-Z]{16}\b"),
-        re.compile(r"\bghp_[A-Za-z0-9]{36}\b"),
+        re.compile(r"\bsk-(?:proj|svcacct|admin|ant-[a-z0-9]+)-[A-Za-z0-9_-]{20,}"),
+        re.compile(r"\b(?:AKIA|ASIA)[0-9A-Z]{16}\b"),
+        re.compile(r"\bgh[po]_[A-Za-z0-9]{36}\b"),
+        re.compile(r"\bgh[usr]_[A-Za-z0-9._-]{36,}"),
+        re.compile(r"\bgithub_pat_[A-Za-z0-9_]{36,}"),
     ]
 
     def __init__(self, safety_classifier: Optional[Callable[[str], bool]] = None):
@@ -115,6 +119,8 @@ print(guardrail.inspect_input("My email is test@user.com, please update my accou
 # (True, 'My email is [REDACTED_EMAIL], please update my account.')
 print(guardrail.inspect_output("Ask me about task-list and risk-adjusted returns."))
 # Ask me about task-list and risk-adjusted returns.   <- no false positive on "sk-"
+print(guardrail.inspect_output("Your key is sk-proj-" + "EXAMPLE" * 6))
+# Response blocked due to security policy violation.
 ```
 
 ## Interview tips
