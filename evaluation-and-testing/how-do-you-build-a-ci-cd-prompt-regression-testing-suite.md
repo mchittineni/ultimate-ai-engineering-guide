@@ -41,7 +41,7 @@ In traditional software, modifying code triggers unit tests. In LLM engineering,
 
 ## Example
 
-Example GitHub Actions workflow snippet executing a prompt evaluation suite (using `promptfoo` or custom pytest script):
+Example GitHub Actions workflow snippet executing a custom pytest prompt evaluation suite. The project must register its own `--threshold` option; pytest does not provide this option by default:
 
 ```yaml
 name: Prompt CI Evaluation
@@ -62,12 +62,34 @@ jobs:
         with:
           python-version: '3.11'
       - name: Install dependencies
-        run: pip install pytest pydantic openai
+        run: python -m pip install pytest pydantic openai
       - name: Run Golden Eval Suite
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: python -m pytest tests/eval_suite.py --threshold=0.90
 ```
+
+Put the option registration in `tests/conftest.py` so pytest loads it before parsing the command line:
+
+```python
+def pytest_addoption(parser):
+    parser.addoption("--threshold", type=float, default=0.90)
+```
+
+For a runnable, offline example, put this synthetic evaluation in `tests/eval_suite.py`. Replace the example outcomes with scores from your real golden dataset in production.
+
+```python
+def test_prompt_quality(pytestconfig):
+    threshold = pytestconfig.getoption("--threshold")
+    assert 0.0 <= threshold <= 1.0, "Threshold must be in [0, 1]"
+
+    # Synthetic pass/fail outcomes: no model or API key needed.
+    outcomes = [True] * 9 + [False]
+    accuracy = sum(outcomes) / len(outcomes)
+    assert accuracy >= threshold, f"Accuracy {accuracy:.2f} < {threshold:.2f}"
+```
+
+With pytest installed, `python -m pytest tests/eval_suite.py --threshold=0.90` passes at 90% accuracy; using `--threshold=0.91` fails. The extra dependencies and API key in the workflow are for a real model evaluator; the local test above does not use them.
 
 ## Interview tips
 
