@@ -14,6 +14,7 @@ import argparse
 import re
 import sys
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
 from lib_content import (
     DIFFICULTIES,
@@ -27,11 +28,11 @@ from lib_content import (
 )
 
 REQUIRED_TAGS = {"ai-engineering", "interview-questions"}
-LINK_RE = re.compile(r"\[[^\]]*\]\((\.[^)\s]+)\)")
+LINK_RE = re.compile(r"""\[[^\]]*\]\(\s*([^\s)]+)(?:\s+(?:"[^"]*"|'[^']*'))?\s*\)""")
 HEADING_RE = re.compile(r"^# (.+)$", re.M)
 
 
-def strip_code_blocks(text: str) -> str:
+def strip_code_blocks(text: str, *, keep_inline: bool = False) -> str:
     """Blank out fenced code blocks and inline code snippets so their contents are not linted as prose/links."""
     out, fence = [], None
     for line in text.splitlines():
@@ -45,7 +46,7 @@ def strip_code_blocks(text: str) -> str:
                 fence = None
             out.append("")
             continue
-        line_clean = re.sub(r"`[^`]*`", "", line)
+        line_clean = line if keep_inline else re.sub(r"`[^`]*`", "", line)
         out.append(line_clean)
     return "\n".join(out)
 
@@ -85,9 +86,19 @@ def check_questions(topics, errors: list[str]) -> None:
                 errors.append(
                     f"{rel}: difficulty '{q.difficulty}' not one of {', '.join(DIFFICULTIES)}"
                 )
-            missing_tags = REQUIRED_TAGS - set(q.tags)
+            missing_tags = (REQUIRED_TAGS | {topic.directory}) - set(q.tags)
             if missing_tags:
                 errors.append(f"{rel}: missing required tag(s): {', '.join(sorted(missing_tags))}")
+
+            prose = strip_code_blocks(q.body)
+            lines = {line.strip() for line in prose.splitlines()}
+            if not any(line.startswith("**Short answer:**") for line in lines):
+                errors.append(f"{rel}: missing short answer")
+            for section in ("## Detail", "## Example", "## Interview tips"):
+                if section not in lines:
+                    errors.append(f"{rel}: missing {section}")
+            if not any("](./README.md)" in line and "](../README.md)" in line for line in lines):
+                errors.append(f"{rel}: missing topic or all-topics footer link")
 
             expected_slug = slugify(q.title)
             if q.title and q.slug != expected_slug:
@@ -115,17 +126,45 @@ def check_questions(topics, errors: list[str]) -> None:
                     break
 
 
+def heading_ids(path: Path) -> set[str]:
+    """Collect GitHub-style fragments, including suffixes on duplicate headings."""
+    ids = set()
+    text = strip_code_blocks(read_text_safe(path), keep_inline=True)
+    for title in re.findall(r"^#{1,6}[ \t]+(.+)$", text, re.M):
+        title = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", title)
+        base = re.sub(r"[^\w -]", "", title.strip().lower()).replace(" ", "-")
+        anchor = base
+        index = 0
+        while anchor in ids:
+            index += 1
+            anchor = f"{base}-{index}"
+        ids.add(anchor)
+    return ids
+
+
 def check_links(errors: list[str]) -> None:
+    headings: dict[Path, set[str]] = {}
+    root = REPO_ROOT.resolve()
     for md in sorted(REPO_ROOT.rglob("*.md")):
         if ".git" in md.parts or "node_modules" in md.parts:
             continue
         text = strip_code_blocks(read_text_safe(md))
         for target in LINK_RE.findall(text):
-            path_part = target.split("#", 1)[0]
-            if not path_part:
+            try:
+                url = urlsplit(target)
+            except ValueError:
+                errors.append(f"{md.relative_to(REPO_ROOT)}: invalid link -> {target}")
                 continue
-            if not (md.parent / path_part).resolve().exists():
+            if url.scheme or url.netloc:
+                continue
+            path = (md.parent / unquote(url.path)).resolve() if url.path else md.resolve()
+            if not path.is_relative_to(root) or not path.exists():
                 errors.append(f"{md.relative_to(REPO_ROOT)}: broken link -> {target}")
+            elif url.fragment and path.suffix.lower() == ".md" and path.is_file():
+                if path not in headings:
+                    headings[path] = heading_ids(path)
+                if unquote(url.fragment) not in headings[path]:
+                    errors.append(f"{md.relative_to(REPO_ROOT)}: missing heading -> {target}")
 
 
 def check_indexes(topics, errors: list[str]) -> None:
