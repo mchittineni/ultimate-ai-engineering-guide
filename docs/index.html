@@ -30,7 +30,7 @@
   --surface-2: #e4ebf1;
   --ink: #0f1620;
   --ink-soft: #43535f;
-  --ink-faint: #6b7c8a;
+  --ink-faint: #536575;
   --rule: #cbd6df;
   --rule-soft: #dde5ec;
   --accent: #1f5c8b;
@@ -332,10 +332,10 @@ svg { display: block; width: 100%; height: 100%; touch-action: none; }
     </div>
   </header>
 
-  <div id="stage">
+  <main id="stage">
     <div id="canvas-wrap">
-      <svg id="graph" role="img" aria-label="Circular knowledge graph: questions grouped by topic, cross-links drawn as bundled curves"></svg>
-      <p id="hint" class="label">Drag to pan · scroll to zoom · / to search</p>
+      <svg id="graph" role="group" aria-describedby="hint" aria-label="Circular knowledge graph: questions grouped by topic, cross-links drawn as bundled curves"></svg>
+      <p id="hint" class="label">Drag to pan · scroll to zoom · arrow keys to move · Enter to open · / to search</p>
       <div id="zoom" role="group" aria-label="Zoom">
         <button type="button" class="zoom-btn" id="zoom-in" aria-label="Zoom in">+</button>
         <button type="button" class="zoom-btn" id="zoom-out" aria-label="Zoom out">−</button>
@@ -345,7 +345,7 @@ svg { display: block; width: 100%; height: 100%; touch-action: none; }
     <aside id="detail" aria-live="polite">
       <p class="empty-state">Select a question on the rim to see its topic, difficulty and cross-links.</p>
     </aside>
-  </div>
+  </main>
 </div>
 
 <script>
@@ -488,6 +488,7 @@ for (const l of LEVELS) {
 const svg = document.getElementById('graph');
 let scene = null;
 let dots = [];
+let tabIndex = 0;
 let wires = [];
 let bands = [];
 let glowBlur = null;
@@ -500,6 +501,7 @@ function build() {
   const R = Math.max(90, Math.min(w, h) / 2 - 104);
 
   svg.setAttribute('viewBox', `0 0 ${w} ${h}`);
+  const restoreFocus = svg.contains(document.activeElement);
   svg.replaceChildren();
   dots = []; wires = []; bands = []; angleOf = new Map();
 
@@ -608,15 +610,24 @@ function build() {
     );
   }
 
-  for (const q of ORDER) {
+  for (const [index, q] of ORDER.entries()) {
     const [x, y] = pt(angleOf.get(q.id), R);
     const dot = el('circle', {
       cx: x, cy: y, r: 3.4, fill: tone(q.color), class: 'node',
-      tabindex: '0', role: 'button', 'aria-label': `#${q.num} ${q.title}`
+      tabindex: index === tabIndex ? '0' : '-1', role: 'button', 'aria-label': `#${q.num} ${q.title}`
+    });
+    dot.addEventListener('focus', () => {
+      dots[tabIndex].dot.setAttribute('tabindex', '-1');
+      tabIndex = index;
+      dot.setAttribute('tabindex', '0');
     });
     dot.addEventListener('click', () => select(q));
     dot.addEventListener('keydown', e => {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(q); }
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(q); return; }
+      const step = { ArrowLeft: -1, ArrowUp: -1, ArrowRight: 1, ArrowDown: 1 }[e.key];
+      if (!step || e.altKey || e.ctrlKey || e.metaKey) return;
+      e.preventDefault();
+      dots[(index + step + dots.length) % dots.length].dot.focus();
     });
     dot.addEventListener('mouseenter', () => hover(q));
     dot.addEventListener('mouseleave', () => hover(null));
@@ -626,6 +637,7 @@ function build() {
 
   applyTransform();
   paint();
+  if (restoreFocus) dots[tabIndex].dot.focus();
 }
 
 /* --------------------------------- Paint --------------------------------- */
@@ -914,12 +926,13 @@ addEventListener('resize', () => {
 
 build();
 
-// Deep link: /#q-181 opens that question directly.
-const raw = location.hash.replace('#', '');
-if (raw) {
-  const node = BY_ID.get(raw.replace('-', ':'));
+function syncSelection() {
+  const node = BY_ID.get(location.hash.slice(1).replace('-', ':'));
   if (node) select(node);
+  else if (selected) clearSelection();
 }
+addEventListener('hashchange', syncSelection);
+syncSelection();
 </script>
 </body>
 </html>
