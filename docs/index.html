@@ -466,7 +466,7 @@ function chip(label, count, color, onToggle) {
     const next = b.getAttribute('aria-pressed') !== 'true';
     b.setAttribute('aria-pressed', String(next));
     onToggle(next);
-    paint();
+    refresh();
   });
   return b;
 }
@@ -633,7 +633,7 @@ let hovered = null;
 function hover(q) { hovered = q; paint(); }
 
 function paint() {
-  const focus = hovered || selected;
+  const focus = query ? null : hovered || selected;
   const focusId = focus && focus.id;
   const related = focus ? new Set(focus.links) : null;
 
@@ -746,26 +746,36 @@ function clearSelection() {
 const search = document.getElementById('search');
 search.addEventListener('input', e => {
   query = e.target.value.toLowerCase().trim();
-  paint();
-
-  if (!query) { renderResults([]); return; }
-  renderResults(Q.filter(inScope).slice(0, 12));
+  refresh();
 });
 
-function renderResults(list) {
-  if (!list.length) {
-    if (!selected) clearSelection();
+function refresh() {
+  if (!query) {
+    if (selected) select(selected);
+    else clearSelection();
     return;
   }
+  paint();
+  renderResults(Q.filter(inScope));
+}
+
+function renderResults(list) {
   detail.replaceChildren();
   detail.classList.add('open');
   const lab = document.createElement('div');
   lab.className = 'label';
-  lab.textContent = list.length + ' matches';
   detail.appendChild(lab);
+  if (!list.length) {
+    lab.textContent = 'No questions match';
+    return;
+  }
+
+  const shown = list.slice(0, 12);
+  const total = list.length === 1 ? '1 match' : list.length + ' matches';
+  lab.textContent = list.length > shown.length ? `Showing ${shown.length} of ${total}` : total;
   const ul = document.createElement('ul');
   ul.id = 'results';
-  for (const q of list) {
+  for (const q of shown) {
     const li = document.createElement('li');
     const b = document.createElement('button');
     b.type = 'button';
@@ -838,8 +848,8 @@ document.addEventListener('keydown', e => {
   const typing = t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable);
   if (e.key === '/' && !typing) { e.preventDefault(); search.focus(); return; }
   if (e.key === 'Escape') {
-    if (selected) { clearSelection(); return; }
-    if (search.value) { search.value = ''; query = ''; paint(); clearSelection(); }
+    if (search.value) { search.value = ''; query = ''; refresh(); return; }
+    if (selected) clearSelection();
   }
 });
 
