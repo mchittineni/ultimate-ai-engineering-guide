@@ -55,11 +55,15 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Install dependencies
+        run: python -m pip install pytest
       - name: Run Prompt Eval Harness
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: python3 -m pytest tests/test_prompt_evals.py
 ```
+
+`setup-python` selects the Python runtime, but does not install pytest. This example assumes `tests/test_prompt_evals.py` is checked in. If your evaluator imports an SDK or other libraries, install those in the same step (preferably from a pinned evaluation requirements file). For offline unit tests, mock model responses rather than calling a live model endpoint.
 
 ## Interview tips
 
