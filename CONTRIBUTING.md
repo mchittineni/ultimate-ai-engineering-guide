@@ -49,7 +49,7 @@ Rules enforced by the validator:
 - `id` — unique across the whole repository. Take the next number after the current maximum.
 - `category` — must match the topic's display title exactly (e.g. `"LLM Fundamentals"`, not the directory name).
 - `difficulty` — exactly one of `Beginner`, `Intermediate`, `Advanced`.
-- `tags` — must include `ai-engineering` and `interview-questions`; the topic slug tag is conventional.
+- `tags` — must include `ai-engineering` and `interview-questions`; the topic slug tag is required.
 
 ## 🛠️ Local Setup & Validation
 
