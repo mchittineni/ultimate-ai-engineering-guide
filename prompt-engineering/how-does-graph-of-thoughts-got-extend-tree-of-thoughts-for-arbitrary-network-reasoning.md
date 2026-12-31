@@ -56,7 +56,7 @@ def aggregate_thoughts(node_a: ThoughtNode, node_b: ThoughtNode) -> ThoughtNode:
 ## Interview tips
 
 - Emphasize latency vs accuracy trade-offs: GoT requires multiple LLM invocations and graph management logic, but achieves higher accuracy on complex sorting, document merging, and multi-hop tasks.
-- Connect GoT principles to multi-agent DAG architectures (LangGraph).
+- Connect GoT principles to multi-agent graph architectures (LangGraph).
 
 <!-- RELATED:START -->
 
