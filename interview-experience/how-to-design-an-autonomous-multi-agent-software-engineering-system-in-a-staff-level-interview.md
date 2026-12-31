@@ -11,7 +11,7 @@ tags:
 
 # How to design an autonomous multi-agent software engineering system in a staff-level interview?
 
-**Short answer:** Design an autonomous multi-agent software engineering system by architecting a DAG-based state graph (LangGraph) connecting specialized agents (Planner, Coder, Reviewer, Tester) with persistent state checkpointing, isolated micro-VM sandboxes (E2B) for Code Interpreters, Model Context Protocol (MCP) tool bindings, human-in-the-loop (HITL) approval gates, and cycle deadlock prevention.
+**Short answer:** Design an autonomous multi-agent software engineering system by architecting a state graph with a bounded review loop (LangGraph) connecting specialized agents (Planner, Coder, Reviewer, Tester) with persistent state checkpointing, isolated micro-VM sandboxes (E2B) for Code Interpreters, Model Context Protocol (MCP) tool bindings, human-in-the-loop (HITL) approval gates, and cycle deadlock prevention.
 
 ## Detail
 

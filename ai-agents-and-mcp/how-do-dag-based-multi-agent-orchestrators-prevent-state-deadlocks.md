@@ -11,7 +11,7 @@ tags:
 
 # How do DAG-based Multi-Agent Orchestrators prevent state deadlocks?
 
-**Short answer:** Directed Acyclic Graph (DAG) multi-agent orchestrators (e.g. LangGraph) prevent state deadlocks by enforcing acyclic node dependencies, explicit conditional edge branching rules, maximum iteration bounds, deterministic state reducer functions, and async channel timeouts.
+**Short answer:** A DAG avoids loops by design, so a strictly DAG-based orchestrator cannot deadlock in a review cycle; cyclic state-graph orchestrators such as LangGraph deliberately allow loops ([Create and control loops](https://docs.langchain.com/oss/python/langgraph/graph-api-control-flow#create-and-control-loops)) and prevent deadlocks with explicit conditional edges to `END`, a `recursion_limit`, deterministic state reducer functions, and async channel timeouts.
 
 ## Detail
 
@@ -24,16 +24,18 @@ Cyclic Deadlock Vector:
         └────────────────────────────────────────────────────────────────────────────────┘
                                   (Stuck in Infinite Review Cycle)
 
-DAG-Protected Execution:
-[Researcher Agent] ──► Submits Draft ──► [Reviewer Agent] ──► Check Iteration Count >= 3
-                                                                   │
-                                                                   ▼ (Threshold Exceeded)
-                                                         Force Escalation / Output Draft
+Bounded-Cycle Execution (LangGraph):
+[Researcher Agent] ──► Submits Draft ──► [Reviewer Agent] ──► Approve good draft ──► END
+                                                  │
+                                                  └──► Reject & increment review_count
+                                                         │
+                                                         ▼ (review_count >= 3 or recursion_limit)
+                                                   Conditional edge to END (escalate / output draft)
 ```
 
 ### Core Deadlock Prevention Mechanics
 
-1. **Cycle Detection & Iteration Counters:** Attaching step counters to state edges to break cycles after $N$ attempts.
+1. **Bounded Cycles & Iteration Counters:** Letting the graph loop with an explicit exit condition (a conditional edge to `END` when the draft is approved or the counter reaches $N$, plus `recursion_limit` as a hard backstop) rather than assuming a DAG forbids cycles.
 2. **Deterministic Reducers:** Using functional state updates (`state_update = reducer(current_state, event)`) to prevent race conditions during concurrent parallel agent execution.
 3. **Channel Timeouts:** Terminating worker agent nodes if they fail to publish an event within an async timeout window.
 
@@ -45,6 +47,10 @@ Python state reducer pattern in a multi-agent graph node:
 def reviewer_agent_node(state: dict) -> dict:
     review_count = state.get("review_count", 0) + 1
 
+    if state.get("draft_quality") == "good":
+        # Approve early: the conditional edge routes to END before the limit
+        return {"status": "APPROVED", "review_count": review_count}
+
     if review_count >= 3:
         # Prevent infinite loop: force state transition to final approval
         return {
@@ -53,7 +59,7 @@ def reviewer_agent_node(state: dict) -> dict:
             "notes": "Max review iterations reached. Escalating to user."
         }
 
-    # Standard review logic
+    # Standard review logic: route back to the researcher for another iteration
     return {"status": "NEEDS_REVISION", "review_count": review_count}
 ```
 

@@ -11,7 +11,7 @@ tags:
 
 # How to implement Elo rating systems to benchmark model performance?
 
-**Short answer:** Elo rating systems (like LMSYS Chatbot Arena) benchmark LLMs by conducting thousands of randomized pairwise head-to-head comparisons, updating numerical model skill ratings ($R_A, R_B$) dynamically after each match based on expected win probability formulas.
+**Short answer:** Elo rating systems benchmark LLMs by conducting thousands of randomized pairwise head-to-head comparisons and updating numerical model skill ratings ($R_A, R_B$) after each match from expected win probabilities. LMSYS Chatbot Arena used online Elo this way at first, then switched to a Bradley-Terry model in December 2023 for more stable ratings and confidence intervals ([LMSYS leaderboard update](https://lmsys.org/blog/2023-12-07-leaderboard/)).
 
 ## Detail
 
@@ -54,8 +54,8 @@ print("Elo Update after Model A Win:", update_elo_ratings(r_a=1500, r_b=1500, ou
 
 ## Interview tips
 
-- Discuss LMSYS Chatbot Arena as the industry standard benchmark for human preference evaluation.
-- Explain Bradley-Terry statistical models used for maximum likelihood estimation of Elo confidence intervals.
+- Discuss LMSYS Chatbot Arena as the industry standard benchmark for human preference evaluation, and say that since December 2023 it fits a Bradley-Terry model instead of updating online Elo after each match: online Elo depends on match order, while Bradley-Terry fits all matches jointly and gives more stable ratings and confidence intervals ([LMSYS: Transition from Online Elo to Bradley-Terry](https://lmsys.org/blog/2023-12-07-leaderboard/)).
+- Keep the Elo formula for the online update, and explain that Bradley-Terry maximum likelihood estimation is the joint alternative used to rank models and estimate confidence intervals.
 
 <!-- RELATED:START -->
 
