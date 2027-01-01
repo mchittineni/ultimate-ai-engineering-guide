@@ -46,22 +46,44 @@ Python conceptual representation of memory management:
 
 ```python
 class AgentMemory:
-    def __init__(self, token_limit: int = 4000):
+    def __init__(self, summarize, token_limit: int = 4000):
+        self.summarize = summarize # turns -> str, a background LLM call in production
         self.short_term = [] # active turns
         self.token_limit = token_limit
 
+    def _count_tokens(self, turns: list) -> float:
+        return sum(len(m["content"].split()) * 1.3 for m in turns) # estimated
+
     def add_turn(self, role: str, content: str):
-        self.short_term.append({"role": role, "content": content})
+        turn = {"role": role, "content": content}
+        if self._count_tokens([turn]) > self.token_limit:
+            raise ValueError("Turn is longer than the token limit, shorten it first")
+        self.short_term.append(turn)
         self._check_and_compress()
 
     def _check_and_compress(self):
-        # Calculate total tokens (estimated)
-        total_tokens = sum(len(m["content"].split()) * 1.3 for m in self.short_term)
-        if total_tokens > self.token_limit:
+        if self._count_tokens(self.short_term) > self.token_limit:
             # Compress oldest 50% into a single system summary turn
-            old_turns = self.short_term[:len(self.short_term)//2]
-            summary_text = f"Summary of past interactions: {len(old_turns)} turns compressed."
-            self.short_term = [{"role": "system", "content": summary_text}] + self.short_term[len(self.short_term)//2:]
+            middle = len(self.short_term) // 2
+            old_turns, recent_turns = self.short_term[:middle], self.short_term[middle:]
+            summary_text = f"Summary of past interactions: {self.summarize(old_turns)}"
+            self.short_term = [{"role": "system", "content": summary_text}] + recent_turns
+
+def first_sentences(turns: list) -> str:
+    # Stand-in for an LLM summary: keeps the first sentence of each turn
+    return " ".join(m["content"].split(".")[0] + "." for m in turns)
+
+memory = AgentMemory(first_sentences, token_limit=30)
+memory.add_turn("user", "My name is Priya. I need help planning a trip to Japan in the spring.")
+memory.add_turn("assistant", "Happy to help. Which cities would you like to visit on the trip?")
+print(memory.short_term[0]["content"])
+# Summary of past interactions: My name is Priya.
+
+try:
+    memory.add_turn("user", "word " * 200)
+except ValueError as error:
+    print(error)
+# Turn is longer than the token limit, shorten it first
 ```
 
 ## Interview tips

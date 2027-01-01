@@ -39,9 +39,11 @@ Incoming User Query
 Python concept illustrating intent-based LLM routing:
 
 ```python
+import re
+
 def route_user_query(prompt: str) -> str:
     COMPLEX_KEYWORDS = {"code", "python", "refactor", "proof", "math", "architect"}
-    words = set(prompt.lower().split())
+    words = set(re.findall(r"[a-z]+", prompt.lower())) # "code?" -> "code"
 
     # Check if query contains high-complexity technical triggers
     if words.intersection(COMPLEX_KEYWORDS) or len(prompt.split()) > 200:
@@ -51,6 +53,8 @@ def route_user_query(prompt: str) -> str:
 
 print("Routing Simple Query:", route_user_query("What is the capital of France?"))
 print("Routing Complex Query:", route_user_query("Write a Python script to compute async graph deadlocks."))
+print("Routing Query With Punctuation:", route_user_query("Can you check my code?"))
+# Routing Query With Punctuation: models/flagship-reasoning-model
 ```
 
 ## Interview tips

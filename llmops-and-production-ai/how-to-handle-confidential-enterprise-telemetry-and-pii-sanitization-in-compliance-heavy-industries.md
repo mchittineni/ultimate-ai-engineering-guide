@@ -43,14 +43,17 @@ import re
 class PIIRedactor:
     def __init__(self):
         self.email_pattern = r'[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}'
-        self.mapping = {}
+        self.mapping = {} # token -> original
+        self.tokens = {} # original -> token
 
     def sanitize(self, text: str) -> str:
         def replace_email(match):
             original = match.group(0)
-            token = f"<EMAIL_{len(self.mapping)}>"
-            self.mapping[token] = original
-            return token
+            if original not in self.tokens:
+                token = f"<EMAIL_{len(self.mapping)}>"
+                self.tokens[original] = token
+                self.mapping[token] = original
+            return self.tokens[original]
 
         return re.sub(self.email_pattern, replace_email, text)
 
@@ -64,6 +67,13 @@ redactor = PIIRedactor()
 clean_prompt = redactor.sanitize("Contact john.doe@acme.com for billing.")
 print("Sanitized Prompt:", clean_prompt)
 print("Restored Output:", redactor.restore(f"Response sent to {clean_prompt}"))
+
+repeated = PIIRedactor()
+repeated_prompt = repeated.sanitize("Mail a@x.com, then cc a@x.com")
+print("Same Person, Same Token:", repeated_prompt)
+# Same Person, Same Token: Mail <EMAIL_0>, then cc <EMAIL_0>
+print("Restored Output:", repeated.restore(repeated_prompt))
+# Restored Output: Mail a@x.com, then cc a@x.com
 ```
 
 ## Interview tips
