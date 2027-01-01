@@ -928,6 +928,7 @@ function paint() {
 const detail = document.getElementById('detail');
 
 function select(q) {
+  const focusHeading = detail.contains(document.activeElement);
   selected = q;
   detail.replaceChildren();
   detail.classList.add('open');
@@ -950,6 +951,7 @@ function select(q) {
   detail.appendChild(pill);
 
   const h = document.createElement('h2');
+  h.tabIndex = -1;
   h.textContent = q.title;
   detail.appendChild(h);
 
@@ -998,6 +1000,7 @@ function select(q) {
 
   history.replaceState(null, '', '#' + q.id.replace(':', '-'));
   paint();
+  if (focusHeading) h.focus({ preventScroll: true });
 }
 
 function clearSelection() {
