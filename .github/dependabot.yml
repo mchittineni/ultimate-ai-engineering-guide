@@ -4,9 +4,12 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
+      interval: semiannually
     groups:
       github-actions:
+        patterns: ["*"]
+      security:
+        applies-to: security-updates
         patterns: ["*"]
     commit-message:
       prefix: ci
@@ -15,9 +18,12 @@ updates:
   - package-ecosystem: npm
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
     groups:
       npm-tools:
+        patterns: ["*"]
+      security:
+        applies-to: security-updates
         patterns: ["*"]
     commit-message:
       prefix: ci
